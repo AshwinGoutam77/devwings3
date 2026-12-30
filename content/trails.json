@@ -1,0 +1,1180 @@
+{
+ "/services": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ]
+ ],
+ "/product-engineering": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ]
+ ],
+ "/digital-experience": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ]
+ ],
+ "/seo-performance-growth": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "SEO & Performance Growth",
+   "/seo-performance-growth"
+  ]
+ ],
+ "/ai-automation": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "AI & Automation Systems",
+   "/ai-automation"
+  ]
+ ],
+ "/services/custom-software": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "Custom Software Development",
+   "/services/custom-software"
+  ]
+ ],
+ "/services/saas-development": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "SaaS Product Development",
+   "/services/saas-development"
+  ]
+ ],
+ "/services/mvp-development": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "MVP & Product Development",
+   "/services/mvp-development"
+  ]
+ ],
+ "/services/web-applications": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "Web Application Development",
+   "/services/web-applications"
+  ]
+ ],
+ "/services/mobile-apps": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "Mobile App Development",
+   "/services/mobile-apps"
+  ]
+ ],
+ "/services/project-recovery": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "Project Recovery & Takeover",
+   "/services/project-recovery"
+  ]
+ ],
+ "/services/dedicated-teams": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Product Engineering",
+   "/product-engineering"
+  ],
+  [
+   "Dedicated Development Teams",
+   "/services/dedicated-teams"
+  ]
+ ],
+ "/services/websites": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Website Design & Development",
+   "/services/websites"
+  ]
+ ],
+ "/services/website-redesign": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Website Redesign & Migration",
+   "/services/website-redesign"
+  ]
+ ],
+ "/services/ecommerce": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Ecommerce Development",
+   "/services/ecommerce"
+  ]
+ ],
+ "/services/ui-ux-design": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "UI/UX & Product Design",
+   "/services/ui-ux-design"
+  ]
+ ],
+ "/services/branding-design": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Brand Identity & Digital Design",
+   "/services/branding-design"
+  ]
+ ],
+ "/services/maintenance-support": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Website Maintenance & Support",
+   "/services/maintenance-support"
+  ]
+ ],
+ "/services/conversion-optimization": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Conversion Rate Optimization",
+   "/services/conversion-optimization"
+  ]
+ ],
+ "/services/seo-ai-search": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "SEO & Performance Growth",
+   "/seo-performance-growth"
+  ],
+  [
+   "SEO & AI Search Optimization",
+   "/services/seo-ai-search"
+  ]
+ ],
+ "/services/paid-ads": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "SEO & Performance Growth",
+   "/seo-performance-growth"
+  ],
+  [
+   "Paid Advertising & PPC",
+   "/services/paid-ads"
+  ]
+ ],
+ "/services/social-media": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "SEO & Performance Growth",
+   "/seo-performance-growth"
+  ],
+  [
+   "Social Media Strategy & Management",
+   "/services/social-media"
+  ]
+ ],
+ "/services/video-content": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "SEO & Performance Growth",
+   "/seo-performance-growth"
+  ],
+  [
+   "Video & Content Production",
+   "/services/video-content"
+  ]
+ ],
+ "/services/ai-agents": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "AI & Automation Systems",
+   "/ai-automation"
+  ],
+  [
+   "AI Agents & Intelligent Workflows",
+   "/services/ai-agents"
+  ]
+ ],
+ "/services/ai-development": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "AI & Automation Systems",
+   "/ai-automation"
+  ],
+  [
+   "Custom AI Application Development",
+   "/services/ai-development"
+  ]
+ ],
+ "/services/llm-rag-integration": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "AI & Automation Systems",
+   "/ai-automation"
+  ],
+  [
+   "LLM, RAG & Knowledge Assistants",
+   "/services/llm-rag-integration"
+  ]
+ ],
+ "/services/business-automation": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "AI & Automation Systems",
+   "/ai-automation"
+  ],
+  [
+   "Business Workflow Automation",
+   "/services/business-automation"
+  ]
+ ],
+ "/solutions": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ]
+ ],
+ "/solutions/business-portals": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ],
+  [
+   "Business Portals & Customer Platforms",
+   "/solutions/business-portals"
+  ]
+ ],
+ "/solutions/system-integration": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ],
+  [
+   "System Integration & API Engineering",
+   "/solutions/system-integration"
+  ]
+ ],
+ "/solutions/legacy-modernization": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ],
+  [
+   "Legacy Software Modernization",
+   "/solutions/legacy-modernization"
+  ]
+ ],
+ "/solutions/marketplace-development": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ],
+  [
+   "Marketplace & Multi-vendor Platforms",
+   "/solutions/marketplace-development"
+  ]
+ ],
+ "/solutions/data-dashboards": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All solutions",
+   "/solutions"
+  ],
+  [
+   "Data & Business Intelligence Dashboards",
+   "/solutions/data-dashboards"
+  ]
+ ],
+ "/startups-founders": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Startups & Founders",
+   "/startups-founders"
+  ]
+ ],
+ "/businesses-brands": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Businesses & Brands",
+   "/businesses-brands"
+  ]
+ ],
+ "/scale-ups-enterprise": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Scale-ups & Enterprise",
+   "/scale-ups-enterprise"
+  ]
+ ],
+ "/agencies-studios": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Agencies & Studios",
+   "/agencies-studios"
+  ]
+ ],
+ "/industries": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All industries",
+   "/industries"
+  ]
+ ],
+ "/industries/healthcare": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All industries",
+   "/industries"
+  ],
+  [
+   "Healthcare & Care Services",
+   "/industries/healthcare"
+  ]
+ ],
+ "/industries/education": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All industries",
+   "/industries"
+  ],
+  [
+   "Education & Learning",
+   "/industries/education"
+  ]
+ ],
+ "/industries/travel-transport": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All industries",
+   "/industries"
+  ],
+  [
+   "Travel & Transport",
+   "/industries/travel-transport"
+  ]
+ ],
+ "/industries/industrial": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All industries",
+   "/industries"
+  ],
+  [
+   "Industrial & Manufacturing",
+   "/industries/industrial"
+  ]
+ ],
+ "/services/wordpress": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "WordPress Development",
+   "/services/wordpress"
+  ]
+ ],
+ "/services/shopify": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Shopify Development",
+   "/services/shopify"
+  ]
+ ],
+ "/services/woocommerce": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "WooCommerce Development",
+   "/services/woocommerce"
+  ]
+ ],
+ "/services/webflow": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Webflow Development",
+   "/services/webflow"
+  ]
+ ],
+ "/services/framer": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Framer Development",
+   "/services/framer"
+  ]
+ ],
+ "/services/strapi": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Strapi Development",
+   "/services/strapi"
+  ]
+ ],
+ "/services/sanity": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Sanity Development",
+   "/services/sanity"
+  ]
+ ],
+ "/services/headless-wordpress": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "All services",
+   "/services"
+  ],
+  [
+   "Digital Experience Systems",
+   "/digital-experience"
+  ],
+  [
+   "Headless WordPress Development",
+   "/services/headless-wordpress"
+  ]
+ ],
+ "/technology": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ]
+ ],
+ "/technology/laravel": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "Laravel Engineering",
+   "/technology/laravel"
+  ]
+ ],
+ "/technology/react": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "React Engineering",
+   "/technology/react"
+  ]
+ ],
+ "/technology/react-native": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "React Native Engineering",
+   "/technology/react-native"
+  ]
+ ],
+ "/technology/nextjs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "Next.js Engineering",
+   "/technology/nextjs"
+  ]
+ ],
+ "/technology/nodejs": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "Node.js Engineering",
+   "/technology/nodejs"
+  ]
+ ],
+ "/technology/python-ai": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Technology approach",
+   "/technology"
+  ],
+  [
+   "Python & AI Engineering",
+   "/technology/python-ai"
+  ]
+ ],
+ "/intelligence": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ]
+ ],
+ "/intelligence/digital-presence": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "Digital Presence Intelligence",
+   "/intelligence/digital-presence"
+  ]
+ ],
+ "/intelligence/ai-opportunity": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "AI Opportunity Intelligence",
+   "/intelligence/ai-opportunity"
+  ]
+ ],
+ "/intelligence/product-investment": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "Product Investment Intelligence",
+   "/intelligence/product-investment"
+  ]
+ ],
+ "/intelligence/ecommerce-growth": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "Ecommerce Growth Intelligence",
+   "/intelligence/ecommerce-growth"
+  ]
+ ],
+ "/intelligence/technical-due-diligence": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "Technical Due Diligence",
+   "/intelligence/technical-due-diligence"
+  ]
+ ],
+ "/intelligence/digital-transformation": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Devwings Intelligence",
+   "/intelligence"
+  ],
+  [
+   "Digital Transformation Roadmap",
+   "/intelligence/digital-transformation"
+  ]
+ ],
+ "/pricing": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Pricing & Investment Guide",
+   "/pricing"
+  ]
+ ],
+ "/engagement-models": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Engagement Models",
+   "/engagement-models"
+  ]
+ ],
+ "/process": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Our Process",
+   "/process"
+  ]
+ ],
+ "/trust-security": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Trust, Security & Ownership",
+   "/trust-security"
+  ]
+ ],
+ "/where-we-work": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Where We Work",
+   "/where-we-work"
+  ]
+ ],
+ "/faq": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "FAQ",
+   "/faq"
+  ]
+ ],
+ "/about": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "About Devwings",
+   "/about"
+  ]
+ ],
+ "/careers": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Careers",
+   "/careers"
+  ]
+ ],
+ "/contact": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Contact",
+   "/contact"
+  ]
+ ],
+ "/locations/country-template": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Country Page Template",
+   "/locations/country-template"
+  ]
+ ],
+ "/testimonials": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Client Testimonials",
+   "/testimonials"
+  ]
+ ],
+ "/work": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Our work",
+   "/work"
+  ]
+ ],
+ "/work/case-study-template": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Our work",
+   "/work"
+  ],
+  [
+   "Case Study Template",
+   "/work/case-study-template"
+  ]
+ ],
+ "/insights": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Insights Hub",
+   "/insights"
+  ]
+ ],
+ "/insights/how-to-compare-software-development-quotes": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Insights Hub",
+   "/insights"
+  ],
+  [
+   "How to compare software development quotes",
+   "/insights/how-to-compare-software-development-quotes"
+  ]
+ ],
+ "/resources": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Resources Library",
+   "/resources"
+  ]
+ ],
+ "/privacy-policy": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Privacy Policy",
+   "/privacy-policy"
+  ]
+ ],
+ "/terms-and-conditions": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "Terms & Conditions",
+   "/terms-and-conditions"
+  ]
+ ],
+ "/sitemap": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "HTML Sitemap",
+   "/sitemap"
+  ]
+ ]
+}

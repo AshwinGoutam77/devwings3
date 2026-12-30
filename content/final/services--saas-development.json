@@ -1,0 +1,306 @@
+{
+ "path": "/services/saas-development",
+ "name": "SaaS Product Development",
+ "label": "SaaS product development",
+ "h1": "SaaS development services, from first version to paying subscribers",
+ "intro": "Customers pay you every month, so they judge you every month. We help founders build the product and the machinery around it: sign-up, billing, permissions, support and change.",
+ "cta": "Discuss a SaaS Product",
+ "answer": {
+  "q": "What are SaaS development services?",
+  "a": "SaaS development services cover the planning, design, building and running of software that customers use online and pay for by subscription. Beyond the product’s features, the work includes accounts, roles, billing, data separation between customers, monitoring and regular releases."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What goes into building a SaaS product",
+   "intro": [
+    "Most founders picture the feature they are selling. Customers also expect a sign-up that works, invoices they can download, a way to invite colleagues and a quick answer when something breaks. Those parts are invisible in a demo and very visible in month two.",
+    "We build the product and its operating side together, in small releases. You get something real customers can try early, while the foundations for billing, permissions and support are already in place."
+   ],
+   "list": [
+    "Sign-up, trials, plans and subscription billing",
+    "Roles, permissions and separate customer data",
+    "An admin area for your support team",
+    "Usage tracking that shows who is about to leave"
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A subscription product with room for its second hundred customers",
+   "label": "Sample project",
+   "art": "SaasPlatform",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A founder has a tool that works for a handful of customers. Every new account is set up by hand, and billing lives in a separate sheet."
+    },
+    {
+     "title": "What we do",
+     "text": "We separate each customer’s data, add sign-up, plans, roles and billing, and give the founder an admin area to support customers."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A live product with monitoring, a release routine and a list of what to build next."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What founders often leave out of the plan",
+   "intro": [
+    "The main feature gets all the attention. These decide whether people stay."
+   ],
+   "items": [
+    {
+     "title": "Tenancy",
+     "text": "How customer data is separated. Changing this later is expensive, so it is decided first."
+    },
+    {
+     "title": "Billing",
+     "text": "Trials, upgrades mid-month, failed cards, refunds, tax. Payment providers help, but the rules are yours."
+    },
+    {
+     "title": "Roles and permissions",
+     "text": "Your first larger customer will ask for them in the second meeting."
+    },
+    {
+     "title": "Onboarding",
+     "text": "Time from sign-up to first useful result. Shorten this before adding features."
+    },
+    {
+     "title": "Internal admin",
+     "text": "Your support team needs to see what the customer sees, safely."
+    },
+    {
+     "title": "Audit history",
+     "text": "Who changed what, and when. Easy to add on day one, painful in year two."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Single-tenant or multi-tenant architecture",
+   "head": [
+    "Approach",
+    "Suits",
+    "Watch out for"
+   ],
+   "rows": [
+    [
+     "Shared database, rows tagged by customer",
+     "Many small accounts, low price",
+     "One missed filter exposes data, so tests are strict"
+    ],
+    [
+     "Shared app, separate schema per customer",
+     "Mid-size business accounts",
+     "Updates must run across every schema"
+    ],
+    [
+     "Separate database per customer",
+     "Larger or regulated buyers",
+     "Higher running cost and more to monitor"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "From idea to paying customers",
+   "items": [
+    {
+     "title": "Prove the pain",
+     "text": "Interviews and a clickable prototype. No code yet."
+    },
+    {
+     "title": "Build the thin slice",
+     "text": "One job, done well, for one kind of user. Often starts as an [MVP](/services/mvp-development)."
+    },
+    {
+     "title": "Charge early",
+     "text": "A small price tells you more than a hundred compliments."
+    },
+    {
+     "title": "Fix the leaks",
+     "text": "Watch where trial users stop, then repair that step."
+    },
+    {
+     "title": "Open up",
+     "text": "Integrations, team accounts and higher plans once people ask."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why we choose proven technology",
+   "intro": [
+    "A subscription product has to run for years with a small team. We favour well-known tools with large hiring pools, such as Laravel, Node.js, React and PostgreSQL. New technology goes where it gives your customers something they could not have before, and nowhere else. See how we choose on the [technology page](/technology)."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When SaaS is the right model",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Many customers share nearly the same problem",
+    "They will use it weekly, not once a year",
+    "You can support them without visiting"
+   ],
+   "other": [
+    "Every client needs a different version (that is [custom software](/services/custom-software))",
+    "You have one customer who wants to fund it",
+    "The value is in your advice, and the tool is a side dish"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How to choose a SaaS development company",
+   "tap": true,
+   "list": [
+    "Ask how they separate one customer’s data from another’s",
+    "Ask to see how a failed payment is handled, screen by screen",
+    "Check who carries out updates once customers are live",
+    "Look for experience with something still running, not only launched",
+    "Make sure they can explain hosting cost per customer"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Product releases after launch",
+   "intro": [
+    "We can remain your product team, or hand over gradually while you hire. Either way, monitoring and error alerts are in place before the first customer pays."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Scale-ups and enterprise",
+     "href": "/scale-ups-enterprise",
+     "text": "When your product needs to grow without a rewrite."
+    },
+    {
+     "title": "Next.js engineering",
+     "href": "/technology/nextjs",
+     "text": "Fast public pages alongside the product."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "The drivers behind a SaaS budget."
+    },
+    {
+     "title": "Mobile app development",
+     "href": "/services/mobile-apps",
+     "text": "When a product also needs an iPhone or Android app."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "SaaS development questions",
+   "faqs": [
+    {
+     "question": "How long does it take to build a SaaS product?",
+     "answer": "A narrow first release usually takes a few months. Broader products take longer, but you should have users on it well before it feels finished."
+    },
+    {
+     "question": "Can you improve a SaaS product someone else built?",
+     "answer": "Yes. We begin with a code and infrastructure review. If the product is in trouble, see [project recovery](/services/project-recovery)."
+    },
+    {
+     "question": "How much does it cost to build a SaaS product?",
+     "answer": "It depends on the number of user roles, integrations, billing rules and how much data each customer brings. A narrow first version costs far less than a full platform. Our [pricing guide](/pricing) explains the factors, and we give a range after a short assessment."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your subscription product",
+  "text": "Tell us who will pay, what they will use every week and what already exists. We will outline a sensible first release.",
+  "button": "Discuss a SaaS Product"
+ },
+ "second": {
+  "label": "See MVP Development",
+  "href": "/services/mvp-development"
+ },
+ "seo": {
+  "title": "SaaS Development Services for Founders | Devwings",
+  "description": "SaaS development services covering tenancy, billing, onboarding and scale. Build a subscription product customers can start using without a sales call.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/saas-development#page",
+   "url": "https://devwings.com/services/saas-development",
+   "name": "SaaS Development Services for Founders | Devwings",
+   "description": "SaaS development services covering tenancy, billing, onboarding and scale. Build a subscription product customers can start using without a sales call.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/saas-development#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/saas-development#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/saas-development#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/saas-development#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "SaaS Product Development",
+     "item": "https://devwings.com/services/saas-development"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/saas-development#service",
+   "name": "SaaS Product Development",
+   "serviceType": "SaaS development services",
+   "description": "SaaS development services covering tenancy, billing, onboarding and scale. Build a subscription product customers can start using without a sales call.",
+   "url": "https://devwings.com/services/saas-development",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

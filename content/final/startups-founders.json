@@ -1,0 +1,365 @@
+{
+ "path": "/startups-founders",
+ "name": "Startups & Founders",
+ "label": "Startups and founders",
+ "h1": "Startup development partner for founders building a first product",
+ "intro": "You have a limited budget and important assumptions to test. We help you decide what to build first, explain each technical choice clearly and stay with the product as it grows.",
+ "cta": "Discuss Your Requirements",
+ "sections": [
+  {
+   "type": "photoCards",
+   "title": "Where founders need us most",
+   "intro": [
+    "Building a product comes with important decisions at every stage. Getting early direction right can save time and make later growth easier."
+   ],
+   "items": [
+    {
+     "title": "Technical direction",
+     "text": "Moving quickly, but unsure about architecture, technology choices or an important product decision?"
+    },
+    {
+     "title": "Starting your MVP",
+     "text": "Have an idea, but need the right direction and priorities to get a first version built?"
+    },
+    {
+     "title": "Avoiding costly rebuilds",
+     "text": "Worried that decisions made today could limit the product or create expensive problems later?"
+    },
+    {
+     "title": "Scaling your product",
+     "text": "Have a live product that performance, architecture or development speed is holding back?"
+    }
+   ],
+   "photo": "/images/startups-founders-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "cards",
+   "title": "Where founders usually get stuck",
+   "items": [
+    {
+     "title": "“I can’t tell if the quote is fair”",
+     "text": "Ask for the assumptions behind it. We write ours down, including what we left out."
+    },
+    {
+     "title": "“I need a technical co-founder”",
+     "text": "Perhaps. You certainly need someone to make sound early decisions. We can cover that gap while you look."
+    },
+    {
+     "title": "“The developer says it’s nearly finished”",
+     "text": "Ask to use it yourself, today. If you can’t, it isn’t nearly finished."
+    },
+    {
+     "title": "“Investors want to see traction”",
+     "text": "Then the first release should be built to measure one thing well."
+    }
+   ]
+  },
+  {
+   "type": "openList",
+   "title": "How Devwings helps startups build and scale products",
+   "intro": [
+    "We help founders approach each decision with clarity, from first requirements to the engineering underneath."
+   ],
+   "items": [
+    {
+     "title": "Start with the right product scope",
+     "points": [
+      "Define the MVP scope and development priorities",
+      "Map user journeys and important product flows",
+      "Validate assumptions before committing to development",
+      "Focus on what supports the product’s core purpose"
+     ]
+    },
+    {
+     "title": "Establish a foundation that can evolve",
+     "points": [
+      "Choose technology for the product, not for the trend",
+      "Design a maintainable back end and data model",
+      "Set out a clear application structure and integrations",
+      "Plan for future features and heavier use"
+     ]
+    },
+    {
+     "title": "Build with structure and accountability",
+     "points": [
+      "Work through clearly defined milestones",
+      "Keep code and development practices tidy",
+      "Review important technical decisions throughout",
+      "Keep progress and priorities visible"
+     ]
+    },
+    {
+     "title": "Prepare for product growth",
+     "points": [
+      "Build with performance in mind",
+      "Set up analytics and product measurement",
+      "Improve the experience from ongoing feedback",
+      "Extend features as the product gains traction"
+     ]
+    }
+   ],
+   "photo": "/images/team-fixed-early.webp"
+  },
+  {
+   "type": "steps",
+   "title": "Four discussions before development starts",
+   "items": [
+    {
+     "title": "The problem",
+     "text": "Who has it, how badly, and what they do about it now."
+    },
+    {
+     "title": "The bet",
+     "text": "The single assumption that sinks the company if it’s wrong."
+    },
+    {
+     "title": "The budget",
+     "text": "What you can spend and still survive being wrong."
+    },
+    {
+     "title": "The version",
+     "text": "The smallest product that tests your main assumption. More on [MVP development](/services/mvp-development)."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How we take a product from idea to growth",
+   "intro": [
+    "We establish the technical direction before moving into structured development."
+   ],
+   "items": [
+    {
+     "title": "Assess",
+     "text": "Understand the idea, requirements, existing systems, assumptions and technical risks."
+    },
+    {
+     "title": "Define",
+     "text": "Set the MVP scope, architecture, technology direction, key integrations and roadmap."
+    },
+    {
+     "title": "Build",
+     "text": "Design, develop and test through structured milestones with regular reviews."
+    },
+    {
+     "title": "Evolve",
+     "text": "Support improvements and new capabilities as the product and its needs grow."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What we confirm in writing",
+   "tap": true,
+   "list": [
+    "What is included, and what isn’t",
+    "Which parts are likely to change",
+    "Monthly running costs after launch",
+    "Who holds each account and password",
+    "How you would replace us if you had to"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What a non-technical founder should understand",
+   "intro": [
+    "You don’t need to code. You do need to know what a repository is, why backups must be tested, and what “deployed” means. We spend time on this with every non-technical founder, because a client who understands the work makes better decisions and asks better questions."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who to hire first",
+   "head": [
+    "Your stage",
+    "Makes sense",
+    "Usually too early"
+   ],
+   "rows": [
+    [
+     "Idea",
+     "A designer for a week, conversations with customers",
+     "Full-time engineers"
+    ],
+    [
+     "First users",
+     "A small outside team with a senior lead",
+     "A large in-house team"
+    ],
+    [
+     "Growing revenue",
+     "One strong in-house engineer who works with us",
+     "Replacing everyone at once"
+    ]
+   ]
+  },
+  {
+   "type": "iconList",
+   "title": "Work directly with experienced engineers",
+   "intro": [
+    "Important product decisions deserve experienced technical input. Our senior engineers stay involved from direction to delivery."
+   ],
+   "items": [
+    {
+     "title": "Senior technical involvement",
+     "text": "Work with experienced engineers on architecture, technology and key product decisions."
+    },
+    {
+     "title": "Consistent engineering direction",
+     "text": "Keep continuity between the first assessment, the planning and the build."
+    },
+    {
+     "title": "Direct communication",
+     "text": "Discuss requirements with the people responsible for building your product."
+    },
+    {
+     "title": "Built for the long term",
+     "text": "Practical choices that keep the product maintainable."
+    }
+   ],
+   "photo": "/images/startups-founders-approch.webp"
+  },
+  {
+   "type": "band",
+   "title": "Preparing for your own technical team",
+   "intro": [
+    "When you hire your own engineers, we hand over properly and stay reachable for questions. A good handover is part of the job."
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Work we’ve helped bring to life",
+   "intro": [
+    "New platforms and rebuilt websites, at different stages and for different needs."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Useful next steps for founders",
+   "items": [
+    {
+     "title": "Product investment planner",
+     "href": "/intelligence/product-investment",
+     "text": "Think through scope and cost drivers in ten minutes."
+    },
+    {
+     "title": "Mobile apps",
+     "href": "/services/mobile-apps",
+     "text": "Decide whether you need one yet."
+    },
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "Fixed scope, team or ongoing partnership."
+    },
+    {
+     "title": "Technical due diligence",
+     "href": "/intelligence/technical-due-diligence",
+     "text": "An independent review before an investment or purchase."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Founder questions",
+   "faqs": [
+    {
+     "question": "Do you take equity instead of payment?",
+     "answer": "Our standard arrangement is paid work. It keeps incentives clear and your shares with you."
+    },
+    {
+     "question": "Will you sign an NDA?",
+     "answer": "Yes. We also suggest talking to customers openly, since secrecy hurts more startups than copying does."
+    },
+    {
+     "question": "Can you help before I have funding?",
+     "answer": "We can offer advice, a scoped plan or a prototype. We will be honest if waiting makes more sense."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Talk through your product idea",
+  "text": "Bring your idea, your budget range and your biggest doubt. You will leave with a clearer first step.",
+  "button": "Discuss Your Requirements"
+ },
+ "second": {
+  "label": "See MVP Development",
+  "href": "/services/mvp-development"
+ },
+ "seo": {
+  "title": "Startup Development Partner for Founders | Devwings",
+  "description": "A startup development partner that helps founders decide what to build, spend carefully and launch with a codebase investors and future hires can trust.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/startups-founders#page",
+   "url": "https://devwings.com/startups-founders",
+   "name": "Startup Development Partner for Founders | Devwings",
+   "description": "A startup development partner that helps founders decide what to build, spend carefully and launch with a codebase investors and future hires can trust.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/startups-founders#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/startups-founders#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Startups & Founders",
+     "item": "https://devwings.com/startups-founders"
+    }
+   ]
+  }
+ ]
+}

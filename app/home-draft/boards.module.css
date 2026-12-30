@@ -1,0 +1,53 @@
+/* Drawing styles for the interface boards. Colours come from the draft tokens on .page. */
+.field { position: relative; touch-action: pan-y; }
+.svg { display: block; width: 100%; height: auto; overflow: visible; }
+.svg path { stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.grid { fill: none; stroke: var(--b-grid); stroke-width: 1; }
+.brief { fill: var(--b-brief); stroke: var(--b-line); stroke-width: 2; stroke-dasharray: 7 6; }
+.link { fill: none; stroke: var(--b-link); stroke-width: 1.5; }
+.pulse { fill: var(--b-pulse); offset-rotate: 0deg; opacity: 0; }
+.field[data-live] .pulse { animation: travel 5.2s linear infinite; animation-delay: calc(var(--k) * 1.3s + 1.6s); }
+@keyframes travel { 0% { offset-distance: 0%; opacity: 0; } 6% { opacity: 1; } 44% { opacity: 1; } 50%, 100% { offset-distance: 100%; opacity: 0; } }
+.tag path { stroke: var(--b-line); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.tag text { font: 600 21px var(--f-display), sans-serif; letter-spacing: -0.02em; fill: currentColor; }
+.label { font: 600 15px var(--f-body), sans-serif; fill: var(--b-text); }
+
+.foot { fill: none; stroke: var(--b-line); stroke-width: 1.2; stroke-dasharray: 4 4; opacity: 0; transition: opacity var(--t-mid) var(--ease); }
+.shade { fill: var(--b-shade); transition: opacity var(--t-mid) var(--ease); }
+.side { fill: var(--side); stroke: var(--edge); stroke-width: 1; }
+.top { fill: var(--top); stroke: none; }
+.a { fill: var(--ma); } .b { fill: var(--mb); } .c { fill: var(--mc); } .s { fill: var(--ms); }
+
+.board[data-tone="white"] { --top: #fdfefc; --side: #bccabd; --edge: #a9bbac; --ma: #173a29; --mb: #b4c3b7; --mc: #7fbf2c; --ms: #e6ede3; }
+.board[data-tone="mist"] { --top: #dbe7d6; --side: #a5b9a4; --edge: #97ad97; --ma: #173a29; --mb: #9db39d; --mc: #2f7a35; --ms: #c6d6c1; }
+.board[data-tone="forest"] { --top: #12442f; --side: #0a2a1c; --edge: #0a2a1c; --ma: #f2f7ec; --mb: #4d7f65; --mc: #c2f440; --ms: #1e5a40; }
+.board[data-tone="lime"] { --top: #c2f440; --side: #8fbd1d; --edge: #8fbd1d; --ma: #10241a; --mb: #86ad25; --mc: #10241a; --ms: #aee02c; }
+
+/* on dark ground the forest board is lifted so its edge stays visible */
+.onDark .board[data-tone="forest"] { --top: #1d6045; --side: #0d3e29; --edge: #357a5b; --mb: #6fa389; --ms: #2a7456; }
+
+/* entrance: the brief's own board first, then outwards */
+.rise { animation: rise var(--t-slow) var(--ease) backwards; animation-delay: calc(var(--n) * 75ms + 120ms); }
+.board .shade { animation: show var(--t-slow) var(--ease) backwards; animation-delay: calc(var(--n) * 75ms + 120ms); }
+@keyframes rise { from { transform: translateY(46px); opacity: 0; } }
+@keyframes show { from { opacity: 0; } }
+
+/* process scene: measured, drawn, built, extended */
+.field[data-step] .rise { animation: none; transition: transform var(--t-slow) var(--ease), opacity var(--t-mid) var(--ease); transition-delay: calc(var(--n) * 45ms); }
+.field[data-step] .board .shade { animation: none; }
+.field[data-step] .side, .field[data-step] .top, .field[data-step] .rise path { transition: fill var(--t-mid) var(--ease), stroke var(--t-mid) var(--ease), opacity var(--t-mid) var(--ease); }
+.field[data-step] .link { transition: opacity var(--t-slow) var(--ease); }
+.field[data-step="0"] .board:not([data-from="0"]) .rise { opacity: 0; transform: translateY(26px); }
+.field[data-step="0"] .board:not([data-from="0"]) .shade { opacity: 0; }
+.field[data-step="0"] .link, .field[data-step="0"] .pulse, .field[data-step="1"] .pulse, .field[data-step="2"] .pulse { opacity: 0; animation: none; }
+.field[data-step="1"] .board:not([data-from="0"]) .foot { opacity: 1; }
+.field[data-step="1"] .board:not([data-from="0"]) .shade { opacity: 0; }
+.field[data-step="1"] .board:not([data-from="0"]) .side { fill: transparent; stroke: var(--b-line); }
+.field[data-step="1"] .board:not([data-from="0"]) .rise path:not(.side) { opacity: 0.16; }
+.field[data-step="1"] .board:not([data-from="0"]) .top { opacity: 0; }
+.field[data-step="2"] .board[data-from="3"] .rise { opacity: 0; transform: translateY(26px); }
+.field[data-step="2"] .board[data-from="3"] .shade { opacity: 0; }
+.field[data-step="2"] .board[data-from="3"] .foot { opacity: 1; }
+
+@media (max-width: 640px) { .tag text { font-size: 38px; } .label { font-size: 24px; } }
+@media (prefers-reduced-motion: reduce) { .rise, .board .shade, .pulse { animation: none !important; } .pulse { opacity: 0 !important; } }

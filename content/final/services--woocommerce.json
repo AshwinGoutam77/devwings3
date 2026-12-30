@@ -1,0 +1,287 @@
+{
+ "path": "/services/woocommerce",
+ "name": "WooCommerce Development",
+ "label": "WooCommerce development",
+ "h1": "WooCommerce development services for content-led stores",
+ "intro": "If people read before they buy, keeping the shop and the articles in one place makes sense. WooCommerce gives you full control. It also gives you full responsibility, and we help with that part.",
+ "cta": "Discuss WooCommerce",
+ "answer": {
+  "q": "What are WooCommerce development services?",
+  "a": "WooCommerce development services build, customise and maintain online stores on WordPress. They include theme design, product and checkout setup, payment and shipping integration, custom plugins, performance work, migration and updates. WooCommerce suits stores that want control and strong content alongside the shop."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our WooCommerce service covers",
+   "intro": [
+    "WooCommerce gives you freedom, and freedom needs looking after. We build stores with a light theme, few plugins and hosting that suits real traffic. Then we test the full order path, including discounts, tax, stock and refunds, before a customer does.",
+    "We also rescue stores that have become slow or nervous about updates. That usually means removing overlapping plugins, tidying the database and setting up a safe copy where changes are tried first."
+   ],
+   "list": [
+    "New stores, redesigns and migration to WooCommerce",
+    "Custom checkout, pricing and shipping rules",
+    "Speed work on database, theme and hosting",
+    "Tested updates and care for live stores"
+   ],
+   "photo": "/images/technology-philosophy.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A WooCommerce store ready for a busy season",
+   "label": "Sample project",
+   "art": "Scale",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A store runs well on a normal day and slows down whenever there is a sale."
+    },
+    {
+     "title": "What we do",
+     "text": "We tidy the plugins, improve hosting and database work, and test the checkout under heavy load."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A tested store, a launch checklist and a plan for the next peak."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When to choose WooCommerce",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You already run WordPress and publish often",
+    "You need pricing or product rules others don’t allow",
+    "You want your data on your own hosting"
+   ],
+   "other": [
+    "Nobody will look after updates and security",
+    "You expect sudden, very high traffic and have simple needs",
+    "Your team wants one bill and one support desk"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "WooCommerce services",
+   "items": [
+    {
+     "title": "Store builds",
+     "text": "Added to your current site or created with it."
+    },
+    {
+     "title": "Checkout rules",
+     "text": "Deposits, delivery slots, minimum orders, trade accounts."
+    },
+    {
+     "title": "Performance",
+     "text": "Faster product queries, sensible caching, tidy database."
+    },
+    {
+     "title": "Extensions",
+     "text": "Small custom plugins in place of big general ones."
+    },
+    {
+     "title": "Rescue",
+     "text": "Stores where updates have been postponed out of fear."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why WooCommerce stores become slow",
+   "intro": [
+    "Product pages are easy to cache. Baskets and accounts aren’t, because they differ for each person. As orders pile up in the database, admin screens drag as well. The fix is usually a mix of better hosting, newer order storage, fewer plugins and cleaning out old sessions. We measure first so you don’t pay for the wrong remedy."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we update a live store safely",
+   "items": [
+    {
+     "title": "Copy the store to a private site"
+    },
+    {
+     "title": "Update there, then place test orders"
+    },
+    {
+     "title": "Check payment, tax, stock and emails"
+    },
+    {
+     "title": "Back up and update the live store at a quiet hour"
+    },
+    {
+     "title": "Watch the next ten real orders"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "WooCommerce or Shopify",
+   "head": [
+    "Question",
+    "WooCommerce",
+    "Shopify"
+   ],
+   "rows": [
+    [
+     "Who runs the server?",
+     "You or your host",
+     "Shopify"
+    ],
+    [
+     "How far can you customise?",
+     "Almost anything",
+     "Within the platform’s rules"
+    ],
+    [
+     "Monthly costs",
+     "Hosting, plugins, upkeep",
+     "Plan, apps, fees"
+    ],
+    [
+     "Best with",
+     "Content-led and unusual stores",
+     "Teams that want less to manage"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Our WooCommerce launch checklist",
+   "tap": true,
+   "list": [
+    "Test orders with each payment method and tax region",
+    "Stock levels that change correctly after sales and refunds",
+    "Order emails that arrive, and read well on a phone",
+    "Caching that never shows one customer another’s basket",
+    "Backups and a tested way to restore them"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Compare before deciding",
+   "items": [
+    {
+     "title": "Shopify",
+     "href": "/services/shopify",
+     "text": "Less control, less upkeep."
+    },
+    {
+     "title": "Ecommerce development",
+     "href": "/services/ecommerce",
+     "text": "The full picture, including B2B and custom builds."
+    },
+    {
+     "title": "WordPress development",
+     "href": "/services/wordpress",
+     "text": "The site around the store."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "WooCommerce questions",
+   "faqs": [
+    {
+     "question": "Is WooCommerce free?",
+     "answer": "The core plugin is free. You still pay for hosting, some extensions, payment fees and upkeep."
+    },
+    {
+     "question": "Can WooCommerce handle thousands of products?",
+     "answer": "Yes, with good hosting and careful setup. Search and filters are normally the first things to need attention."
+    },
+    {
+     "question": "Can you move our store from Shopify to WooCommerce?",
+     "answer": "Yes. Products, customers and orders can move, with redirects for old addresses. Passwords can’t be transferred, so customers reset them once. We only suggest the move when you need the extra control."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your WooCommerce store",
+  "text": "Tell us your product count, monthly orders and the slowest page. We will suggest the first improvement.",
+  "button": "Discuss WooCommerce"
+ },
+ "second": {
+  "label": "Compare Ecommerce Options",
+  "href": "/services/ecommerce"
+ },
+ "seo": {
+  "title": "WooCommerce Development Services | Devwings",
+  "description": "WooCommerce development for brands that sell through content. Custom checkout rules, stable updates and performance that survives a busy sale day.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/woocommerce#page",
+   "url": "https://devwings.com/services/woocommerce",
+   "name": "WooCommerce Development Services | Devwings",
+   "description": "WooCommerce development for brands that sell through content. Custom checkout rules, stable updates and performance that survives a busy sale day.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/woocommerce#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/woocommerce#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/woocommerce#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/woocommerce#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "WooCommerce Development",
+     "item": "https://devwings.com/services/woocommerce"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/woocommerce#service",
+   "name": "WooCommerce Development",
+   "serviceType": "WooCommerce development services",
+   "description": "WooCommerce development for brands that sell through content. Custom checkout rules, stable updates and performance that survives a busy sale day.",
+   "url": "https://devwings.com/services/woocommerce",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

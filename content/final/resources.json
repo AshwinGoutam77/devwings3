@@ -1,0 +1,210 @@
+{
+ "path": "/resources",
+ "name": "Resources Library",
+ "label": "Resources",
+ "h1": "Software project checklists for planning, launch and handover",
+ "intro": "Free checklists for planning, launching and handing over a digital project. Use them with any supplier. There is no form to fill in.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "What should you prepare before starting a software project?",
+  "a": "Prepare a short description of the problem, who has it, what they do today, which systems are involved, any deadline and a budget range. Name one person who can make decisions. You don’t need a full specification; a good supplier will help you write it."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How to use these checklists",
+   "intro": [
+    "Each list came from a mistake somebody made, sometimes us. They’re short on purpose, so you can go through one in a meeting. Tick what is done, write a name beside what isn’t, and leave out anything that doesn’t apply.",
+    "Use them with any supplier. If a company is uncomfortable with a question on the list, that’s useful information too. When you want a second opinion on the answers, send them to us."
+   ],
+   "list": [
+    "Print them or paste them into your own tools",
+    "Assign a name to every open item",
+    "Go through them again a week before launch",
+    "Keep the finished list with your project files"
+   ],
+   "photo": "/images/about-building-products.webp"
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: before you start a software project",
+   "list": [
+    "The problem is written in one paragraph anyone can understand",
+    "You’ve spoken to at least five people who will use it",
+    "One person has the authority to decide",
+    "You know which existing systems must connect",
+    "You have a budget range and a reason for the deadline",
+    "You’ve listed what the first version will not do",
+    "You’ve set money aside for the year after launch",
+    "You know who will look after it when it’s live"
+   ],
+   "tick": true
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: before you launch a website",
+   "list": [
+    "Every form tested, and the message received by a real person",
+    "Old addresses redirect to the right new pages",
+    "Titles and descriptions written for every page",
+    "Pages checked on an old phone, not only a new one",
+    "Site opened to search engines, and the test version closed to them",
+    "Analytics recording enquiries, not only visits",
+    "Privacy policy matches what the site really collects",
+    "Backup taken, and someone has practised restoring it",
+    "Contact details identical to your business profile",
+    "One person outside the project has read every page"
+   ],
+   "tick": true
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: when you change developers",
+   "list": [
+    "Code repository transferred to your account",
+    "Domain, hosting, email, store and payment logins confirmed",
+    "Database copied and stored safely",
+    "List of paid services, with renewal dates",
+    "Notes on how to release a new version",
+    "Known problems written down without blame",
+    "Old access removed after the new team confirms theirs"
+   ],
+   "tick": true
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: before you sign with a supplier",
+   "list": [
+    "You’ve met the people who will do the work",
+    "Ownership of code is stated, with timing",
+    "Assumptions and exclusions are listed",
+    "You know how changes are priced",
+    "Leaving is described as clearly as starting"
+   ],
+   "tick": true
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: when you launch an online store",
+   "list": [
+    "Place a real order with each payment method, then refund it",
+    "Check tax, shipping and discounts for every region you sell to",
+    "Read every automatic email on a phone",
+    "Confirm stock changes after a sale, a return and a cancellation",
+    "Test the site search with misspelled product names",
+    "Agree who watches orders on the first weekend"
+   ],
+   "tick": true
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist: before you automate a process",
+   "list": [
+    "Write down each step, including the unofficial ones",
+    "Remove the steps nobody needs",
+    "List the exceptions and how often they happen",
+    "Decide who is told when it fails",
+    "Keep a manual way to do the job"
+   ],
+   "tick": true
+  },
+  {
+   "type": "related",
+   "title": "Related guides",
+   "items": [
+    {
+     "title": "How to compare quotes",
+     "href": "/insights/how-to-compare-software-development-quotes",
+     "text": "A method for when the totals don’t match."
+    },
+    {
+     "title": "Project recovery",
+     "href": "/services/project-recovery",
+     "text": "If the handover has already gone wrong."
+    },
+    {
+     "title": "Website redesign and migration",
+     "href": "/services/website-redesign",
+     "text": "The full safety plan."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What the money goes on."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About these resources",
+   "faqs": [
+    {
+     "question": "Can I share these with my team?",
+     "answer": "Yes. A link back is appreciated and not required."
+    },
+    {
+     "question": "How often are they updated?",
+     "answer": "We revise them when a project teaches us something new. Each checklist should show its last review date once published."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Need help with one of these steps?",
+  "text": "Tell us which item is holding you up. We will explain what to do next.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "Read Insights",
+  "href": "/insights"
+ },
+ "seo": {
+  "title": "Software Project & Website Checklists | Devwings",
+  "description": "Free checklists for software projects and website launches, open on the page with no form. Use them with any supplier, including us or your own team.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/resources#page",
+   "url": "https://devwings.com/resources",
+   "name": "Software Project & Website Checklists | Devwings",
+   "description": "Free checklists for software projects and website launches, open on the page with no form. Use them with any supplier, including us or your own team.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/resources#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/resources#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Resources Library",
+     "item": "https://devwings.com/resources"
+    }
+   ]
+  }
+ ]
+}

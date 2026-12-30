@@ -1,0 +1,303 @@
+{
+ "path": "/businesses-brands",
+ "name": "Businesses & Brands",
+ "label": "Businesses and brands",
+ "h1": "Digital partner for businesses that want one accountable team",
+ "intro": "When different suppliers manage your website, hosting and marketing, problems can fall between them. We take responsibility for the whole picture, starting with the part that needs attention first.",
+ "cta": "Discuss Your Requirements",
+ "sections": [
+  {
+   "type": "photoCards",
+   "title": "Where businesses need a better digital approach",
+   "intro": [
+    "As businesses grow, their digital requirements change. Platforms, processes and systems don’t always keep pace."
+   ],
+   "items": [
+    {
+     "title": "Customer acquisition",
+     "text": "Attract the right audience and generate more business opportunities."
+    },
+    {
+     "title": "Customer experience",
+     "text": "Make it easier for customers to engage, choose and complete what they came to do."
+    },
+    {
+     "title": "Operational efficiency",
+     "text": "Reduce manual work and help your team get more done in less time."
+    },
+    {
+     "title": "Technology & scalability",
+     "text": "Build a flexible, reliable foundation that grows with the business."
+    }
+   ],
+   "photo": "/images/core-capabilities-challenge.webp"
+  },
+  {
+   "type": "table",
+   "title": "Several suppliers compared with one accountable team",
+   "head": [
+    "Today",
+    "With one accountable partner"
+   ],
+   "rows": [
+    [
+     "Three suppliers, three invoices, three versions",
+     "One lead who knows the full setup"
+    ],
+    [
+     "Marketing waits for the web team",
+     "Same team plans and changes the site"
+    ],
+    [
+     "Nobody owns speed, security or backups",
+     "Named owner, written schedule"
+    ],
+    [
+     "Reports that don’t agree",
+     "One monthly note that ends in decisions"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What businesses like yours ask us for",
+   "items": [
+    {
+     "title": "A site that reflects the company now",
+     "text": "Often a [redesign](/services/website-redesign) with better content."
+    },
+    {
+     "title": "An online store that connects to stock",
+     "text": "See [ecommerce development](/services/ecommerce)."
+    },
+    {
+     "title": "Fewer manual steps in the office",
+     "text": "Start with [workflow automation](/services/business-automation)."
+    },
+    {
+     "title": "To be found again",
+     "text": "Through [SEO and AI search](/services/seo-ai-search)."
+    },
+    {
+     "title": "Someone to look after it all",
+     "text": "That is [maintenance and support](/services/maintenance-support)."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The first quarter together",
+   "items": [
+    {
+     "title": "Month one, look",
+     "text": "We review what you have: accounts, contracts, site, tools, data. You get a list ranked by risk and value."
+    },
+    {
+     "title": "Month two, repair",
+     "text": "Backups, security gaps, broken tracking, forms that don’t send."
+    },
+    {
+     "title": "Month three, improve",
+     "text": "One visible project that customers will notice."
+    },
+    {
+     "title": "Then, a rhythm",
+     "text": "Quarterly plan, monthly note, one contact."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How we work with established businesses",
+   "intro": [
+    "First we understand the business and define what needs to change. Then we move into execution."
+   ],
+   "items": [
+    {
+     "title": "Understand",
+     "text": "Your goals, existing platforms, processes, users and technical requirements."
+    },
+    {
+     "title": "Define",
+     "text": "What needs to change, the right solution, the priorities and the scope."
+    },
+    {
+     "title": "Build & integrate",
+     "text": "Design, develop and connect the solution, with clear communication throughout."
+    },
+    {
+     "title": "Improve",
+     "text": "Keep refining the platform as your requirements change."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Keep the suppliers that work well",
+   "intro": [
+    "If your photographer is excellent, keep them. If your accountant likes their software, we will connect to it. Being accountable means understanding how the parts fit, and it doesn’t require owning every part. We are happy to work beside suppliers who do good work."
+   ]
+  },
+  {
+   "type": "iconList",
+   "title": "Experienced engineers on every engagement",
+   "intro": [
+    "We bring senior leadership and practical technical direction to the work."
+   ],
+   "items": [
+    {
+     "title": "Senior engineering involvement",
+     "text": "Experienced engineers take part in important technical decisions and delivery."
+    },
+    {
+     "title": "Clear technical direction",
+     "text": "Choices based on business requirements, not unnecessary complexity."
+    },
+    {
+     "title": "Transparent delivery",
+     "text": "Clear priorities, regular updates and visibility throughout the work."
+    },
+    {
+     "title": "Long-term thinking",
+     "text": "Solutions designed to be maintained and to meet future needs."
+    }
+   ],
+   "photo": "/images/businesses-brands-approach.webp"
+  },
+  {
+   "type": "questions",
+   "title": "What helps us prepare for the first call",
+   "tap": true,
+   "list": [
+    "Which supplier relationships do you want to keep?",
+    "Who inside the company makes digital decisions?",
+    "What did you spend last year, and what did it change?",
+    "What would you be proud to show a customer next year?"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Why steady improvement works better",
+   "intro": [
+    "Many companies rebuild every four years and neglect the site in between. A small, regular budget usually gives better results with less stress."
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Selected work for businesses and brands",
+   "intro": [
+    "Different industries, different requirements. Here are a few examples of what we’ve delivered."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Client testimonials",
+     "href": "/testimonials",
+     "text": "Approved words from clients, when available."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Questions from business owners",
+   "faqs": [
+    {
+     "question": "Is it risky to use one company for everything?",
+     "answer": "It can be, if they control your accounts. Everything we set up is registered to you, documented and transferable, so you are never locked in."
+    },
+    {
+     "question": "We have an in-house marketing person. How would that work?",
+     "answer": "Well. They know the customers. We provide the technical and specialist work around them."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your business requirements",
+  "text": "Tell us which problem costs you the most today. We will start with that one.",
+  "button": "Discuss Your Requirements"
+ },
+ "second": {
+  "label": "See Website Projects",
+  "href": "/work"
+ },
+ "seo": {
+  "title": "Digital Partner for Established Businesses | Devwings",
+  "description": "One accountable digital partner for your website, store, systems and search. Less vendor juggling, clearer ownership and steady improvement.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/businesses-brands#page",
+   "url": "https://devwings.com/businesses-brands",
+   "name": "Digital Partner for Established Businesses | Devwings",
+   "description": "One accountable digital partner for your website, store, systems and search. Less vendor juggling, clearer ownership and steady improvement.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/businesses-brands#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/businesses-brands#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Businesses & Brands",
+     "item": "https://devwings.com/businesses-brands"
+    }
+   ]
+  }
+ ]
+}

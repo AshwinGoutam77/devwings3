@@ -1,0 +1,293 @@
+{
+ "path": "/services/project-recovery",
+ "name": "Project Recovery & Takeover",
+ "label": "Project recovery and takeover",
+ "h1": "Software project rescue for stuck, late or abandoned builds",
+ "intro": "Missed deadlines, a developer who stopped replying, an app that breaks when touched. We take over stuck projects, tell you honestly what you have, and get it moving again.",
+ "cta": "Discuss a Project Recovery",
+ "answer": {
+  "q": "What is a software project rescue?",
+  "a": "A software project rescue is the takeover of a project that is late, broken or abandoned. A new team secures the code and accounts, audits what exists, explains what can be kept, fixes the urgent problems and then continues development with a clear plan."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our project rescue service includes",
+   "intro": [
+    "A stuck project is stressful, partly because nobody can say how bad it is. So the first thing we provide is a clear picture: what works, what doesn’t, what is risky and what you own. You receive it in plain language and can act on it with or without us.",
+    "After that we stabilise the parts that affect customers, put backups and version control in order, and agree a realistic list for the next few weeks. Progress becomes visible again, and that usually calms everyone down."
+   ],
+   "list": [
+    "Access recovery for code, hosting, domains and stores",
+    "A written audit with severity and rough effort",
+    "Urgent fixes for security, payments and data loss",
+    "A restart plan with dates you can hold us to"
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A stalled build brought back under control",
+   "label": "Sample project",
+   "art": "UnderPressure",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A developer has left. The code is half finished, access is scattered and no one is sure what works."
+    },
+    {
+     "title": "What we do",
+     "text": "We secure the accounts, read the code, write down what is worth keeping and finish the part the business needs first."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Every login in one place, a plain audit report and a release that people can use."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Protect your project today",
+   "intro": [
+    "They protect you whoever you hire."
+   ],
+   "list": [
+    "Confirm the code repository is in an account you control",
+    "Check who owns the domain, hosting, app store and payment accounts",
+    "Take a full backup of the database and files, and store a copy elsewhere",
+    "Save every document, design file and message thread about the project",
+    "Don’t change passwords on live systems until you know what depends on them"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we take over a project",
+   "items": [
+    {
+     "title": "Secure",
+     "text": "We help you gain control of accounts, code and data."
+    },
+    {
+     "title": "Audit",
+     "text": "We run the project, read the code and check for security problems. You get a written report in plain language."
+    },
+    {
+     "title": "Decide",
+     "text": "Keep, repair or replace, for each part of the system. With reasons and rough effort."
+    },
+    {
+     "title": "Stabilise",
+     "text": "Fix what is burning. Add backups, monitoring and a safe way to release."
+    },
+    {
+     "title": "Continue",
+     "text": "Finish the features that matter, in an order you approve."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Repair the code or rewrite it?",
+   "intro": [
+    "A rewrite feels clean. It also means paying twice for everything that already works."
+   ],
+   "head": [
+    "What we find",
+    "What we usually advise"
+   ],
+   "rows": [
+    [
+     "Messy but working, sensible data model",
+     "Repair in place"
+    ],
+    [
+     "One tangled module, the rest is fine",
+     "Replace that module only"
+    ],
+    [
+     "Outdated framework, no security updates",
+     "Upgrade in stages. See [legacy modernization](/solutions/legacy-modernization)"
+    ],
+    [
+     "No tests, no documents, nobody left",
+     "Stabilise first, decide later"
+    ],
+    [
+     "Core idea of the data is wrong",
+     "Rebuild, reusing what we can"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A fair view of the previous work",
+   "intro": [
+    "Most troubled projects have ordinary causes: a scope that kept growing, a price that was too low, a decision nobody wrote down. Blame does not move the project forward. We document what we find, keep our tone neutral, and can manage the handover conversation with the previous team if that is useful."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When project recovery makes sense",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You have the code, or can get it",
+    "Someone on your side can explain what the product should do",
+    "You are open to hearing that part of it must be redone"
+   ],
+   "other": [
+    "There is an active legal dispute over who owns the code",
+    "The deadline is next week and nobody has seen the source",
+    "You want a fixed price before anyone has looked inside"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What the audit report contains",
+   "intro": [
+    "You receive a document you can read without an engineer beside you. It lists what works, what is broken and what is missing. It rates security exposure, notes who controls each account, and gives an opinion on every major part: keep, repair or replace. A technical appendix sits at the back for whoever does the work, whether that is us, your next hire or another company."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Keeping the project healthy afterwards",
+   "intro": [
+    "You leave with accounts in your name, written documentation and a release process that does not depend on one person, including us."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Handover checklist",
+     "href": "/resources",
+     "text": "What to collect when changing developers."
+    },
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "If starting again is the better choice."
+    },
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "How to avoid being locked out in future."
+    },
+    {
+     "title": "Technical due diligence",
+     "href": "/intelligence/technical-due-diligence",
+     "text": "An independent review before an investment or purchase."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Project takeover questions",
+   "faqs": [
+    {
+     "question": "What do you need from us to start?",
+     "answer": "Read access to the code, a copy of the database structure, hosting access and one hour with someone who knows the product. If you only have some of that, we start with what exists."
+    },
+    {
+     "question": "Can you take over without the original developer’s help?",
+     "answer": "Yes. It takes longer, because we learn the system by reading and running it. A cooperative handover saves time but is not required."
+    },
+    {
+     "question": "How much does a code audit cost?",
+     "answer": "It depends on the size of the codebase and the number of systems attached. We agree a fixed scope for the audit before starting, and you keep the report whatever you decide next."
+    },
+    {
+     "question": "How long does it take to rescue a project?",
+     "answer": "Securing access and running an initial audit often takes one to two weeks. Stabilising the system depends on its condition. You will know the likely effort before you commit to the next stage."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Get a clear view of your project",
+  "text": "Send us what you have, even if it is incomplete. We will tell you what is needed to start and what to protect first.",
+  "button": "Discuss a Project Recovery"
+ },
+ "second": {
+  "label": "Read About Code Ownership",
+  "href": "/trust-security"
+ },
+ "seo": {
+  "title": "Software Project Rescue & Takeover Services | Devwings",
+  "description": "Developer gone, deadline missed or code nobody understands? Our software project rescue starts with an audit, then a plan to stabilise and continue.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/project-recovery#page",
+   "url": "https://devwings.com/services/project-recovery",
+   "name": "Software Project Rescue & Takeover Services | Devwings",
+   "description": "Developer gone, deadline missed or code nobody understands? Our software project rescue starts with an audit, then a plan to stabilise and continue.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/project-recovery#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/project-recovery#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/project-recovery#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/project-recovery#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Project Recovery & Takeover",
+     "item": "https://devwings.com/services/project-recovery"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/project-recovery#service",
+   "name": "Project Recovery & Takeover",
+   "serviceType": "software project rescue",
+   "description": "Developer gone, deadline missed or code nobody understands? Our software project rescue starts with an audit, then a plan to stabilise and continue.",
+   "url": "https://devwings.com/services/project-recovery",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

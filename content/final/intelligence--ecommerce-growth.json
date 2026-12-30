@@ -1,0 +1,217 @@
+{
+ "path": "/intelligence/ecommerce-growth",
+ "name": "Ecommerce Growth Intelligence",
+ "label": "Ecommerce growth assessment",
+ "h1": "Ecommerce growth audit: find where your store loses profit",
+ "intro": "Higher sales do not always mean higher profit. These questions look at profit per order first, then at the parts of the store that affect it.",
+ "cta": "Request a Growth Review",
+ "answer": {
+  "q": "Why is my online store not profitable?",
+  "a": "Usually because profit per order is thinner than it looks. Discounts, shipping, payment fees, returns and advertising come out of the same margin. Work out what remains from one average order. If it is close to zero, more sales will only make you busier."
+ },
+ "sections": [
+  {
+   "type": "assessment",
+   "title": "Check where your store loses profit",
+   "items": [
+    {
+     "title": "Do you know your profit per order after ads, shipping, fees and returns?",
+     "text": "Work this out before anything else. It may show that your best seller is your worst product.",
+     "href": "/services/ecommerce"
+    },
+    {
+     "title": "Do at least some customers come back without being paid for again?",
+     "text": "Repeat buyers carry a store. Look at delivery, packaging and follow-up before buying more traffic.",
+     "href": "/services/social-media"
+    },
+    {
+     "title": "Are delivery costs and dates visible before checkout?",
+     "text": "Late surprises are a common reason people leave. Show them on the product page.",
+     "href": "/services/conversion-optimization"
+    },
+    {
+     "title": "Can someone buy on a phone in under two minutes?",
+     "text": "Time yourself with a new account. Every pause is a fix.",
+     "href": "/services/ui-ux-design"
+    },
+    {
+     "title": "Does stock on the site match stock on the shelf?",
+     "text": "Overselling costs refunds and trust. Connect the two systems.",
+     "href": "/solutions/system-integration"
+    },
+    {
+     "title": "Do you know your main reasons for returns?",
+     "text": "Better photos and size details often cut returns at almost no cost.",
+     "href": "/services/video-content"
+    },
+    {
+     "title": "Does search on your site cope with typos and part names?",
+     "text": "People who search are ready to buy. Look at searches with no results every week.",
+     "href": "/services/shopify"
+    },
+    {
+     "title": "Do you know what each advertising channel really brings in?",
+     "text": "Platforms claim the same sale twice. Check against total orders.",
+     "href": "/services/paid-ads"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "What the ecommerce growth check looks at",
+   "intro": [
+    "Store owners watch revenue because it is easy to see. Profit hides in small places: a free delivery threshold set too low, one product with constant returns, ads that bring people who buy once. These questions look at those places in the order they usually matter.",
+    "Have a typical order in front of you when you answer, including shipping and returns. You’ll finish with a short list of what to examine first and a link to the page that explains it."
+   ],
+   "list": [
+    "Profit on one order, after every cost",
+    "Checkout steps, surprise costs and payment choice",
+    "Repeat purchases and what brings people back",
+    "Stock, returns and work done by hand"
+   ],
+   "photo": "/images/startups-founders-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "table",
+   "title": "A worked example of profit per order",
+   "intro": [
+    "Sample figures. Replace them with yours."
+   ],
+   "head": [
+    "Line",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Selling price",
+     "1,500"
+    ],
+    [
+     "Product cost",
+     "600"
+    ],
+    [
+     "Shipping and packing",
+     "140"
+    ],
+    [
+     "Payment fee",
+     "35"
+    ],
+    [
+     "Advertising per order",
+     "350"
+    ],
+    [
+     "Allowance for returns",
+     "90"
+    ],
+    [
+     "Left to run the business",
+     "285"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What the example tells you",
+   "intro": [
+    "Cutting advertising cost per order from 350 to 300 lifts what’s left by about 18 percent. Raising the price by five percent lifts it by more. Neither needs a new website. Run your own figures before you approve a redesign."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Numbers to know before spending on growth",
+   "tap": true,
+   "list": [
+    "Average order value, after discounts",
+    "Cost of goods, packing, shipping and payment fees",
+    "Return rate by product, not only overall",
+    "Cost to win a new customer in each channel",
+    "Share of customers who order a second time"
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About this review",
+   "faqs": [
+    {
+     "question": "Do you need access to my store?",
+     "answer": "Not for this. A detailed review with an engineer would need read access to your store and analytics, which you grant and can remove."
+    },
+    {
+     "question": "How do I calculate contribution margin per order?",
+     "answer": "Take the order value without tax. Subtract the product cost, packing, shipping, payment fees, expected returns and the advertising spent to win it. What remains pays for salaries, rent and profit."
+    },
+    {
+     "question": "What is a good repeat purchase rate?",
+     "answer": "It depends on what you sell. Coffee and pet food should come back often, furniture won’t. Compare with your own past months, and look at how many first-time buyers return within a normal buying cycle."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Request a growth review",
+  "text": "Share your platform and the result of the check. We will suggest which number to improve first.",
+  "button": "Request a Growth Review"
+ },
+ "second": {
+  "label": "See Ecommerce Development",
+  "href": "/services/ecommerce"
+ },
+ "seo": {
+  "title": "Ecommerce Growth Audit for Store Owners | Devwings",
+  "description": "Ecommerce growth audit you can do yourself. Eight questions on margin, repeat buying, checkout and stock to find where your store leaks profit.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/ecommerce-growth#page",
+   "url": "https://devwings.com/intelligence/ecommerce-growth",
+   "name": "Ecommerce Growth Audit for Store Owners | Devwings",
+   "description": "Ecommerce growth audit you can do yourself. Eight questions on margin, repeat buying, checkout and stock to find where your store leaks profit.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/ecommerce-growth#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/ecommerce-growth#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Ecommerce Growth Intelligence",
+     "item": "https://devwings.com/intelligence/ecommerce-growth"
+    }
+   ]
+  }
+ ]
+}

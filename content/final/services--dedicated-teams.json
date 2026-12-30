@@ -1,0 +1,302 @@
+{
+ "path": "/services/dedicated-teams",
+ "name": "Dedicated Development Teams",
+ "label": "Dedicated development teams",
+ "h1": "Hire a dedicated development team that joins your sprints",
+ "intro": "You need engineers who settle in quickly and take responsibility for their work. Our engineers join your sprints, follow your standards and raise problems early.",
+ "cta": "Discuss Team Capacity",
+ "answer": {
+  "q": "What does it cost to hire a dedicated development team?",
+  "a": "A dedicated development team is usually billed monthly, based on the roles, seniority and number of people. The total depends on the mix of developers, designers, testers and leads you need, and on the length of the commitment. Ask for the rate per role and what it includes."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What you get with a dedicated team",
+   "intro": [
+    "You get people who know your product, not a rotating pool. The same engineers attend your planning, read your code every day and remember why a decision was made last spring. That memory is worth more than an extra pair of hands who needs everything explained again.",
+    "We take care of hiring, equipment, cover for holidays and the everyday management of people. You decide what gets built and in what order. If the mix of skills no longer suits the work, we adjust it with notice instead of holding you to an old plan."
+   ],
+   "list": [
+    "Named engineers you meet before they start",
+    "Work in your tools, repositories and meetings",
+    "A senior lead who watches quality and speaks up",
+    "Monthly review of output, blockers and team shape"
+   ],
+   "photo": "/images/technology-philosophy.webp"
+  },
+  {
+   "type": "sample",
+   "title": "Two engineers added to an existing sprint",
+   "label": "Sample project",
+   "art": "Capacity",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A product team has more planned work than people. Hiring will take months, and the roadmap cannot wait."
+    },
+    {
+     "title": "What we do",
+     "text": "Our engineers join the same boards, reviews and meetings. They start with small changes, then take over a full area."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Code reviewed to the team’s own standard, and notes that stay when the engagement ends."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three ways to add engineers",
+   "head": [
+    "",
+    "Dedicated team",
+    "Individual developers",
+    "Fixed-scope project"
+   ],
+   "rows": [
+    [
+     "Who sets daily priorities",
+     "You, with our lead",
+     "You",
+     "Us"
+    ],
+    [
+     "Best when",
+     "Work is continuous and changes often",
+     "You have a gap in one skill",
+     "The outcome is clear and stable"
+    ],
+    [
+     "You manage",
+     "Goals",
+     "Tasks",
+     "Milestones"
+    ],
+    [
+     "Main risk",
+     "Drifting without a product owner",
+     "Your seniors become full-time supervisors",
+     "Changes cost extra"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What happens in the first month",
+   "items": [
+    {
+     "title": "Week one",
+     "text": "Access, codebase walk-through, local setup. First small change merged."
+    },
+    {
+     "title": "Week two",
+     "text": "Paired work on real tickets with your engineers."
+    },
+    {
+     "title": "Week three",
+     "text": "The team takes a complete feature."
+    },
+    {
+     "title": "Week four",
+     "text": "A frank review from both sides. Keep, adjust or stop."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Typical team shapes",
+   "items": [
+    {
+     "title": "Pod of three",
+     "text": "Two engineers and shared testing. Suits one product area."
+    },
+    {
+     "title": "Product team",
+     "text": "Lead, engineers, tester and designer. Suits a whole product."
+    },
+    {
+     "title": "Specialist support",
+     "text": "A senior engineer for architecture, performance or a migration."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How we keep the team dependable",
+   "intro": [
+    "The lead who scopes the work stays on it. Knowledge is written down as we go, because people take holidays and fall ill. Your code stays in your repository, your tickets in your tracker, and our engineers join your chat. If a match is not right, say so early and we will change it."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When a dedicated team works well",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You have a product owner who can answer questions daily",
+    "There is at least a few months of work ahead",
+    "Your code review process already exists, or you want help creating one"
+   ],
+   "other": [
+    "You need a single defined deliverable ([fixed scope](/engagement-models) is simpler)",
+    "Nobody on your side has time to set priorities",
+    "You are choosing by the lowest hourly rate alone"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Terms to agree in writing",
+   "tap": true,
+   "list": [
+    "Working hours that overlap with yours",
+    "Who approves code, and how fast",
+    "Notice period on both sides",
+    "What happens to access on the last day",
+    "Ownership of everything produced"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ending or changing the engagement",
+   "intro": [
+    "Handover notes are kept up to date throughout, so ending or shrinking the team never turns into a rescue."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Scale-ups and enterprise",
+     "href": "/scale-ups-enterprise",
+     "text": "Adding capacity to an established engineering group."
+    },
+    {
+     "title": "Our process",
+     "href": "/process",
+     "text": "How work is planned and reviewed."
+    },
+    {
+     "title": "Node.js engineering",
+     "href": "/technology/nodejs",
+     "text": "One of the skills teams ask us for."
+    },
+    {
+     "title": "Where we work",
+     "href": "/where-we-work",
+     "text": "Time zones, communication and payment for international clients."
+    },
+    {
+     "title": "For agencies and studios",
+     "href": "/agencies-studios",
+     "text": "White-label delivery behind your brand."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Dedicated team questions",
+   "faqs": [
+    {
+     "question": "How is it different from staff augmentation?",
+     "answer": "Staff augmentation adds individuals you manage directly. A dedicated team comes with its own lead and shared working habits, so it needs less of your time."
+    },
+    {
+     "question": "How quickly can a dedicated team start?",
+     "answer": "It depends on the roles and who is available. A small team can often begin sooner than a local hire, but we would rather take an extra week to find the right person than fill a seat. We confirm dates before you commit."
+    },
+    {
+     "question": "Can we interview the developers?",
+     "answer": "Yes. You should talk to the people you will work with, set a small exercise if you like, and say no if the fit is wrong."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your team requirements",
+  "text": "Tell us the roles, the stack and how long you expect to need support. We will say what we can staff and when.",
+  "button": "Discuss Team Capacity"
+ },
+ "second": {
+  "label": "Compare Engagement Models",
+  "href": "/engagement-models"
+ },
+ "seo": {
+  "title": "Dedicated Development Team in India | Devwings",
+  "description": "Add a dedicated development team that works in your tools, to your standards. See when this model beats fixed-price work or hiring, and when it doesn't.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/dedicated-teams#page",
+   "url": "https://devwings.com/services/dedicated-teams",
+   "name": "Dedicated Development Team in India | Devwings",
+   "description": "Add a dedicated development team that works in your tools, to your standards. See when this model beats fixed-price work or hiring, and when it doesn't.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/dedicated-teams#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/dedicated-teams#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/dedicated-teams#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/dedicated-teams#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Dedicated Development Teams",
+     "item": "https://devwings.com/services/dedicated-teams"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/dedicated-teams#service",
+   "name": "Dedicated Development Teams",
+   "serviceType": "dedicated development team",
+   "description": "Add a dedicated development team that works in your tools, to your standards. See when this model beats fixed-price work or hiring, and when it doesn't.",
+   "url": "https://devwings.com/services/dedicated-teams",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

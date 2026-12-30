@@ -1,0 +1,278 @@
+{
+ "path": "/services/sanity",
+ "name": "Sanity Development",
+ "label": "Sanity development",
+ "h1": "Sanity CMS development for content shared across sites, apps and screens",
+ "intro": "Most content systems store pages. Sanity stores the facts inside them: a speaker, a price, a recipe step. Change the fact and every page, app and screen follows.",
+ "cta": "Discuss Sanity",
+ "answer": {
+  "q": "What is Sanity CMS development?",
+  "a": "Sanity CMS development is the design of structured content and editing tools in Sanity, a hosted content platform. Developers define content types, build a custom editing studio and connect the content to websites, apps or screens. It suits teams that publish the same facts in several places."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Sanity service covers",
+   "intro": [
+    "We begin with your content, not with pages. A speaker, a product and a price each become their own item, linked where they belong. Change one and every page that uses it follows. Editors no longer search for the five places where an old phone number still lives.",
+    "Then we shape the editing studio so people see only the fields they need, with help text in your own words. We connect the front end, set up previews and move existing content across with checks along the way."
+   ],
+   "list": [
+    "Content model and custom editing studio",
+    "Previews, scheduled publishing and roles",
+    "Connection to Next.js, mobile apps or other channels",
+    "Migration scripts with content checks"
+   ],
+   "photo": "/images/scale-ups-enterprise-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "Structured content used in many places",
+   "label": "Sample project",
+   "art": "Foundation",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Product details are pasted into pages, emails and PDFs. When one changes, the others stay wrong."
+    },
+    {
+     "title": "What we do",
+     "text": "We break the content into fields, build an editing screen that suits the team and publish from one source."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A Sanity project in the client’s own account, with content moved and checked."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Structured content explained with one example",
+   "intro": [
+    "Picture an event site. A speaker’s name appears on the schedule, a profile, an email and a lobby screen. In a page-based system someone edits four places and misses one. With structured content, “speaker” is a record, and all four places read from it. That is the whole idea. The skill lies in deciding which things deserve a record."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Sanity services",
+   "items": [
+    {
+     "title": "Content modelling",
+     "text": "Workshops with editors, using your real material."
+    },
+    {
+     "title": "A tailored studio",
+     "text": "Fields, hints and layouts that match how your team thinks."
+    },
+    {
+     "title": "Live preview",
+     "text": "See the change on the page while typing."
+    },
+    {
+     "title": "Workflow",
+     "text": "Draft, review, schedule and roll back."
+    },
+    {
+     "title": "Front end",
+     "text": "Commonly built with [Next.js](/technology/nextjs)."
+    },
+    {
+     "title": "Import",
+     "text": "Existing content cleaned and moved by script."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "When your team would benefit",
+   "tap": true,
+   "list": [
+    "The same text is pasted in several places",
+    "Launching in a second language feels frightening",
+    "Editors keep a document of “things not to touch”",
+    "Your app and your website say different things",
+    "A new page type takes weeks"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Costs to understand early",
+   "head": [
+    "Cost",
+    "What drives it"
+   ],
+   "rows": [
+    [
+     "Build",
+     "Number of content types and page designs"
+    ],
+    [
+     "Platform plan",
+     "Users, usage and features"
+    ],
+    [
+     "Front-end hosting",
+     "Traffic"
+    ],
+    [
+     "Change over time",
+     "How well the first model was thought through"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our Sanity process",
+   "items": [
+    {
+     "title": "Collect twenty real examples of your content"
+    },
+    {
+     "title": "Find the things that repeat"
+    },
+    {
+     "title": "Model three types, build one page and let editors try it"
+    },
+    {
+     "title": "Adjust before adding the rest"
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When a simpler CMS is enough",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Several people edit at the same time",
+    "Content feeds more than one product",
+    "You value a well-designed editing experience"
+   ],
+   "other": [
+    "You need everything on your own server ([Strapi](/services/strapi))",
+    "You publish a few pages a year",
+    "Budget covers a site but not a separate front end"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Strapi development",
+     "href": "/services/strapi",
+     "text": "The self-hosted alternative."
+    },
+    {
+     "title": "Webflow development",
+     "href": "/services/webflow",
+     "text": "When one website is all you need."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Sanity questions",
+   "faqs": [
+    {
+     "question": "Do editors need technical skills?",
+     "answer": "No. The studio can be as simple as you want. Developers set it up, and editors work with labelled fields."
+    },
+    {
+     "question": "Can we leave Sanity later?",
+     "answer": "Your content can be exported as structured data, which makes a future move easier than from a page-based system."
+    },
+    {
+     "question": "How long does a Sanity project take?",
+     "answer": "A marketing site with a clear content model often takes six to twelve weeks. Migrating a large, untidy library takes longer than building the studio."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your content structure",
+  "text": "Show us one piece of content you copy into several places. We will show how it could be managed once.",
+  "button": "Discuss Sanity"
+ },
+ "second": {
+  "label": "Compare Strapi",
+  "href": "/services/strapi"
+ },
+ "seo": {
+  "title": "Sanity CMS Development for Content Teams | Devwings",
+  "description": "Sanity CMS development with structured content, a tailored editing studio and live preview. For content teams publishing to several channels at once.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/sanity#page",
+   "url": "https://devwings.com/services/sanity",
+   "name": "Sanity CMS Development for Content Teams | Devwings",
+   "description": "Sanity CMS development with structured content, a tailored editing studio and live preview. For content teams publishing to several channels at once.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/sanity#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/sanity#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/sanity#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/sanity#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Sanity Development",
+     "item": "https://devwings.com/services/sanity"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/sanity#service",
+   "name": "Sanity Development",
+   "serviceType": "Sanity CMS development",
+   "description": "Sanity CMS development with structured content, a tailored editing studio and live preview. For content teams publishing to several channels at once.",
+   "url": "https://devwings.com/services/sanity",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

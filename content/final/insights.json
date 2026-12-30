@@ -1,0 +1,205 @@
+{
+ "path": "/insights",
+ "name": "Insights Hub",
+ "label": "Insights",
+ "h1": "Software and AI insights from our project work",
+ "intro": "Practical articles for people who buy, plan or manage software. Each one helps with a decision and comes from questions clients ask us.",
+ "cta": "Explore Insights",
+ "sections": [
+  {
+   "type": "article list",
+   "title": "Latest article",
+   "items": [
+    {
+     "title": "How to compare software development quotes",
+     "href": "/insights/how-to-compare-software-development-quotes",
+     "text": "Three quotes, three very different totals. A method for finding out what each one really includes."
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "Who we write for",
+   "intro": [
+    "We write when a client asks something that deserves a longer answer than an email. That keeps the list short and useful. Each article explains one decision, shows the reasoning and tells you when our advice wouldn’t apply.",
+    "You’ll find pieces on choosing suppliers, planning budgets, search visibility and sensible uses of AI. There are no news round-ups, and nothing you have to sign up for. If an article goes out of date, we correct it or remove it."
+   ],
+   "list": [
+    "One clear question answered in each article",
+    "Written or checked by people who do the work",
+    "Examples and numbers you can apply yourself",
+    "Dates shown, with updates when things change"
+   ],
+   "photo": "/images/technology-philosophy.webp"
+  },
+  {
+   "type": "related",
+   "title": "Useful guides on this website",
+   "items": [
+    {
+     "title": "Software development cost",
+     "href": "/pricing",
+     "text": "What moves a budget up or down."
+    },
+    {
+     "title": "Project checklists",
+     "href": "/resources",
+     "text": "Copy them and use them with any supplier."
+    },
+    {
+     "title": "Search and AI visibility",
+     "href": "/services/seo-ai-search",
+     "text": "How people find companies now."
+    },
+    {
+     "title": "When to build custom software",
+     "href": "/services/custom-software",
+     "text": "And when a ready-made tool is enough."
+    },
+    {
+     "title": "MVP planning",
+     "href": "/services/mvp-development",
+     "text": "Test the idea before funding it fully."
+    },
+    {
+     "title": "Taking over a stuck project",
+     "href": "/services/project-recovery",
+     "text": "The first steps to protect yourself."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Topics we cover",
+   "items": [
+    {
+     "title": "Buying and scoping software",
+     "text": "Briefs, quotes, contracts and choosing who to trust."
+    },
+    {
+     "title": "Engineering decisions",
+     "text": "What we chose, what we rejected and what happened."
+    },
+    {
+     "title": "AI in ordinary businesses",
+     "text": "Where it helps, where it doesn’t, and how to check."
+    },
+    {
+     "title": "Being found",
+     "text": "Search, AI answers and pages that earn enquiries."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Our editorial standards",
+   "tap": true,
+   "list": [
+    "A named author with relevant experience",
+    "A second person checks the facts",
+    "Sources linked, dates shown",
+    "Updated when something changes, and marked when it has",
+    "AI may help with drafts. It never supplies the experience"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Assessments and tools",
+   "items": [
+    {
+     "title": "Resources",
+     "href": "/resources",
+     "text": "Checklists you can use today."
+    },
+    {
+     "title": "Devwings Intelligence",
+     "href": "/intelligence",
+     "text": "Guided assessments."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About Insights",
+   "faqs": [
+    {
+     "question": "Can I suggest a topic?",
+     "answer": "Please do, through the [contact page](/contact). Questions from readers are usually better than our own ideas."
+    },
+    {
+     "question": "Can I use your articles in a presentation?",
+     "answer": "Yes, with a link and credit to Devwings. Please don’t republish a whole article without asking."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Ask us to cover a topic",
+  "text": "Tell us the decision you are trying to make. If the answer helps others, we may write about it.",
+  "button": "Explore Insights"
+ },
+ "second": {
+  "label": "Browse Project Checklists",
+  "href": "/resources"
+ },
+ "seo": {
+  "title": "Insights on Software, AI & Search Growth | Devwings",
+  "description": "Practical insights on buying software, using AI sensibly and growing through search. Written from project experience, with reasons and trade-offs.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://devwings.com/insights#page",
+   "url": "https://devwings.com/insights",
+   "name": "Insights on Software, AI & Search Growth | Devwings",
+   "description": "Practical insights on buying software, using AI sensibly and growing through search. Written from project experience, with reasons and trade-offs.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/insights#breadcrumb"
+   },
+   "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Insight Article (template, shown with a finished article)",
+      "url": "https://devwings.com/insights/how-to-compare-software-development-quotes"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/insights#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights Hub",
+     "item": "https://devwings.com/insights"
+    }
+   ]
+  }
+ ]
+}

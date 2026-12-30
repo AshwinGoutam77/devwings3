@@ -1,0 +1,296 @@
+{
+ "path": "/services/webflow",
+ "name": "Webflow Development",
+ "label": "Webflow development",
+ "h1": "Webflow development agency for in-house marketing teams",
+ "intro": "Webflow lets your team launch pages without waiting for a sprint. Six months later, many sites are a tangle of one-off styles. We set up the structure that keeps it easy.",
+ "cta": "Discuss Webflow",
+ "answer": {
+  "q": "What does a Webflow development agency do?",
+  "a": "A Webflow agency designs and builds websites in Webflow, sets up reusable styles and components, structures the CMS, connects forms and analytics, and trains your team. The goal is a site marketing can update alone without the design slowly falling apart."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Webflow service covers",
+   "intro": [
+    "Webflow is quick to start and easy to make untidy. We set up a naming system, a small set of components and CMS collections that match how your team works. New pages then come from tested parts instead of copied sections with one-off fixes.",
+    "We build from your Figma file or design from scratch, connect your forms and tracking, and move content across with redirects. Before handover, someone on your team builds a page while we watch. If they get stuck, we improve the setup, not the person."
+   ],
+   "list": [
+    "Design and build with reusable components",
+    "CMS collections for articles, cases, jobs and team",
+    "Migration from WordPress or other platforms",
+    "Editor training with short recorded guides"
+   ],
+   "photo": "/images/about-building-products.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A marketing site the team can edit",
+   "label": "Sample project",
+   "art": "WebApplication",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Every small text change waits for a developer, so pages go out of date."
+    },
+    {
+     "title": "What we do",
+     "text": "We design a set of reusable sections, build them in Webflow and set up clear content fields."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A site the marketing team can update safely, and a short training session."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "How we structure a Webflow site",
+   "items": [
+    {
+     "title": "Named styles",
+     "text": "A small set of shared classes, so one change updates every button."
+    },
+    {
+     "title": "Reusable sections",
+     "text": "Components for the page parts you’ll repeat."
+    },
+    {
+     "title": "CMS collections",
+     "text": "Articles, team, jobs and case studies as real content types."
+    },
+    {
+     "title": "Editor access",
+     "text": "People can change words and images, not the layout."
+    },
+    {
+     "title": "A style page",
+     "text": "Everything on one screen, so new pages match."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Webflow compared with other platforms",
+   "head": [
+    "",
+    "Webflow",
+    "WordPress",
+    "Framer"
+   ],
+   "rows": [
+    [
+     "Who runs it",
+     "Marketing",
+     "Marketing and developers",
+     "Designer or founder"
+    ],
+    [
+     "Plugins to maintain",
+     "None",
+     "Several",
+     "None"
+    ],
+    [
+     "Large content libraries",
+     "Limits by plan",
+     "Strong",
+     "Modest"
+    ],
+    [
+     "Moving away later",
+     "Partial export",
+     "Easy",
+     "Difficult"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Where Webflow has limits",
+   "intro": [
+    "Your site lives on Webflow’s platform and pricing. CMS items are capped by plan, complex permissions are limited, and exported code leaves CMS and form features behind. For a marketing site of fifty pages these rarely matter. For a publisher with ten thousand articles they do. Check current plan limits, since they change."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our Webflow process",
+   "items": [
+    {
+     "title": "Review the design for repeated patterns"
+    },
+    {
+     "title": "Set up styles, then components, then pages"
+    },
+    {
+     "title": "Move content into collections"
+    },
+    {
+     "title": "Connect forms, analytics and redirects"
+    },
+    {
+     "title": "Train two people, not one"
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When Webflow is a good fit",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Design quality matters to your sale",
+    "You launch campaigns often",
+    "The site is mainly marketing pages"
+   ],
+   "other": [
+    "You need customer accounts with complex rules",
+    "You must host on your own servers",
+    "You run a large shop ([ecommerce](/services/ecommerce))"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Our Webflow launch checklist",
+   "tap": true,
+   "list": [
+    "Page titles, descriptions and share images on each page",
+    "Redirects from every old address that had traffic",
+    "Forms, notifications and CRM links tested end to end",
+    "Image sizes, fonts and animation on an ordinary phone",
+    "Keyboard use, contrast and alternative text"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Also consider",
+   "items": [
+    {
+     "title": "Framer",
+     "href": "/services/framer",
+     "text": "For small, fast-moving launch sites."
+    },
+    {
+     "title": "WordPress",
+     "href": "/services/wordpress",
+     "text": "For heavy publishing."
+    },
+    {
+     "title": "Website design and development",
+     "href": "/services/websites",
+     "text": "If you haven’t chosen a platform."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Webflow questions",
+   "faqs": [
+    {
+     "question": "Can you turn our Figma file into a Webflow site?",
+     "answer": "Yes. We check for missing states and mobile layouts first, since those cause most delays."
+    },
+    {
+     "question": "Is Webflow good for search?",
+     "answer": "It gives good control over titles, redirects and page structure. The writing still decides the outcome."
+    },
+    {
+     "question": "How much does a Webflow website cost?",
+     "answer": "You pay for design, build, content and Webflow’s own hosting plan. The number of unique layouts affects the price more than the number of pages, because CMS pages share a template."
+    },
+    {
+     "question": "Can you move our website from WordPress to Webflow?",
+     "answer": "Yes. We export the content, rebuild the templates, map old addresses to new ones and check rankings after launch. If your site depends on plugins with complex logic, we tell you before you commit."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your Webflow project",
+  "text": "Tell us how many pages you publish each month and who edits them. We will confirm if Webflow suits you.",
+  "button": "Discuss Webflow"
+ },
+ "second": {
+  "label": "Compare WordPress",
+  "href": "/services/wordpress"
+ },
+ "seo": {
+  "title": "Webflow Development Agency for Marketing Teams | Devwings",
+  "description": "Webflow development for marketing teams that want control without a developer queue. Clean class naming, a sensible CMS and honest limits explained.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/webflow#page",
+   "url": "https://devwings.com/services/webflow",
+   "name": "Webflow Development Agency for Marketing Teams | Devwings",
+   "description": "Webflow development for marketing teams that want control without a developer queue. Clean class naming, a sensible CMS and honest limits explained.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/webflow#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/webflow#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/webflow#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/webflow#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Webflow Development",
+     "item": "https://devwings.com/services/webflow"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/webflow#service",
+   "name": "Webflow Development",
+   "serviceType": "Webflow development agency",
+   "description": "Webflow development for marketing teams that want control without a developer queue. Clean class naming, a sensible CMS and honest limits explained.",
+   "url": "https://devwings.com/services/webflow",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+.section {
+  background: #fbfaf6;
+  color: var(--color-ink);
+}
+
+.register {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(28px, 5.2vw, 78px);
+}
+
+.delivery h2 {
+  margin-bottom: 24px;
+  scroll-margin-top: 105px;
+  font-size: clamp(29px, 3.45vw, 51px);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.featured {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 34px);
+  padding: 0 0 19px;
+  border-bottom: 1px solid #d8e1d8;
+}
+
+.number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 5.2vw, 76px);
+  font-weight: 750;
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.number span {
+  color: var(--color-primary);
+}
+
+.featured .number {
+  font-size: clamp(60px, 8.8vw, 122px);
+}
+
+.label {
+  display: block;
+  max-width: 16ch;
+  color: var(--color-body);
+  font-size: clamp(14px, 1.36vw, 20px);
+  line-height: 1.35;
+}
+
+.featured .label {
+  border-left: 1px solid #d8e1d8;
+  padding-left: clamp(14px, 2vw, 28px);
+  max-width: none;
+  font-family: var(--font-body);
+  font-size: clamp(18px, 2.18vw, 32px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.secondary {
+  margin-top: 23px;
+}
+
+.secondary + .secondary {
+  border-left: 1px solid #d8e1d8;
+  padding-left: clamp(16px, 2.5vw, 36px);
+}
+
+.secondary .label {
+  margin-top: 9px;
+  max-width: 23ch;
+}
+
+.reach {
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: clamp(22px, 2.75vw, 40px) clamp(20px, 2.9vw, 44px) clamp(12px, 1.55vw, 24px);
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 72% 95%, #1b432e, #0f2e20 68%);
+  color: #fff;
+}
+
+.reach .number {
+  color: var(--color-lime-bg);
+  font-size: clamp(60px, 7vw, 102px);
+}
+
+.reach p {
+  margin-top: 6px;
+  color: #f1f6ed;
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.95vw, 29px);
+  font-weight: 650;
+}
+
+.map {
+  display: block;
+  width: calc(100% + clamp(12px, 2.4vw, 34px));
+  max-width: none;
+  height: auto;
+  min-width: 0;
+  align-self: center;
+  margin-top: auto;
+  padding-top: clamp(14px, 1.7vw, 26px);
+  opacity: 0.9;
+}
+
+.clientStrip {
+  position: relative;
+  margin-top: clamp(24px, 2.7vw, 39px);
+  border-top: 1px solid #d8e1d8;
+  padding-top: clamp(15px, 1.9vw, 27px);
+  padding-right: 38px;
+}
+
+.logoViewport {
+  container-type: inline-size;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+
+.logoTrack {
+  display: flex;
+  width: max-content;
+  animation: driftRight 32s linear infinite;
+}
+
+.clients {
+  display: flex;
+  flex: none;
+  gap: 14px;
+  padding-right: 14px;
+}
+
+.clients li {
+  position: relative;
+  flex: 0 0 auto;
+  width: max(128px, calc(100cqw / 7));
+  height: clamp(50px, 5.1vw, 68px);
+  overflow: hidden;
+  border: 1px solid #dce5da;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.clients img {
+  object-fit: contain;
+  padding: 11px clamp(11px, 1.25vw, 19px);
+  filter: grayscale(1);
+  opacity: 0.8;
+  transition: filter 180ms ease, opacity 180ms ease;
+}
+
+.clients li:hover img {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+.pause {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.pauseControl {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  top: clamp(15px, 1.9vw, 27px);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  margin-block: auto;
+  height: 30px;
+  border: 1px solid #dce5da;
+  border-radius: 50%;
+  color: var(--color-ink);
+  background: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.pauseControl span:last-child,
+.pause:checked + .pauseControl span:first-child {
+  display: none;
+}
+
+.pause:checked + .pauseControl span:last-child {
+  display: inline;
+}
+
+.pause:focus-visible + .pauseControl {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.logoViewport:hover .logoTrack,
+.pause:checked ~ .logoViewport .logoTrack {
+  animation-play-state: paused;
+}
+
+@keyframes driftRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 760px) {
+  .register {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .reach {
+    min-height: 245px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clientStrip {
+    padding-right: 0;
+  }
+
+  .pause,
+  .pauseControl,
+  .clients[aria-hidden="true"] {
+    display: none;
+  }
+
+  .logoViewport {
+    mask-image: none;
+  }
+
+  .logoTrack {
+    width: 100%;
+    animation: none;
+  }
+
+  .clients {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+    padding-right: 0;
+  }
+
+  .clients li {
+    width: auto;
+  }
+
+  .clients img {
+    transition: none;
+  }
+}

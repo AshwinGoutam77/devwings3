@@ -1,0 +1,289 @@
+{
+ "path": "/services/shopify",
+ "name": "Shopify Development",
+ "label": "Shopify development",
+ "h1": "Shopify development company for faster, leaner online stores",
+ "intro": "Shopify manages hosting, checkout and security. We help you keep the store fast, control app costs and add only what supports sales.",
+ "cta": "Discuss Shopify",
+ "answer": {
+  "q": "What does a Shopify development company do?",
+  "a": "A Shopify development company sets up, designs, customises and improves Shopify stores. It works on themes, product data, apps, integrations, migrations, speed and conversion. It should also tell you when a built-in feature will do the job, so you don’t pay for another app."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Shopify development covers",
+   "intro": [
+    "Many stores come to us with a good theme buried under twenty apps. Each one solved a problem at the time, and each one still loads on every page. We remove what isn’t earning its place, then rebuild the useful parts inside the theme.",
+    "For new stores, we spend more time on products, collections and shipping rules than on the homepage. Those decide whether people find what they want and whether you make money on the order."
+   ],
+   "list": [
+    "Store setup, theme customisation and custom sections",
+    "Migration of products, customers and order history",
+    "App review, replacement and private app development",
+    "Links to ERP, courier, email and marketplace tools"
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A Shopify store with fewer apps and a faster checkout",
+   "label": "Sample project",
+   "art": "Experience",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A store has collected many apps over the years. Pages are slow, and several apps do the same job."
+    },
+    {
+     "title": "What we do",
+     "text": "We review each app, keep what earns its cost, build the rest into the theme and test every payment method."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A lighter store in the client’s own account, with a short guide for daily work."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Reviewing your Shopify apps",
+   "items": [
+    {
+     "title": "List every app",
+     "text": "With its monthly fee and who asked for it."
+    },
+    {
+     "title": "Match it to a result",
+     "text": "If there is no clear purpose, we remove it."
+    },
+    {
+     "title": "Check for overlap",
+     "text": "Two review apps is more common than you’d think."
+    },
+    {
+     "title": "See what the theme can do",
+     "text": "Many small features need no app at all."
+    },
+    {
+     "title": "Clean up leftovers",
+     "text": "Removed apps often leave code behind."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Shopify services",
+   "items": [
+    {
+     "title": "New stores",
+     "text": "Structure, theme, products, payments, shipping and tax."
+    },
+    {
+     "title": "Theme development",
+     "text": "Sections your team can rearrange without help."
+    },
+    {
+     "title": "Migration",
+     "text": "Products, customers, orders and redirects from another platform."
+    },
+    {
+     "title": "Integrations",
+     "text": "Accounts, warehouse, CRM and couriers."
+    },
+    {
+     "title": "Private apps",
+     "text": "For rules the app store doesn’t cover."
+    },
+    {
+     "title": "Improvements",
+     "text": "Search, filters, product pages and basket."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Theme, customised theme or custom build",
+   "head": [
+    "Option",
+    "Choose when"
+   ],
+   "rows": [
+    [
+     "Ready theme",
+     "You’re testing the market"
+    ],
+    [
+     "Customised theme",
+     "You have sales and know what buyers need"
+    ],
+    [
+     "Fully custom theme",
+     "Brand and buying journey are part of your edge"
+    ],
+    [
+     "Headless storefront",
+     "You have a development team and a strong reason"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Where Shopify has limits",
+   "intro": [
+    "Shopify is opinionated, and that’s why it works. Checkout changes, product variants and complex B2B pricing have limits that depend on your plan. We check your must-have list against the current limits before you commit. If the fit is poor, we’ll say so and compare it with [other ecommerce options](/services/ecommerce)."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist before moving to Shopify",
+   "tap": true,
+   "list": [
+    "Export products, customers and orders, and keep a copy",
+    "Save a list of every existing URL",
+    "Note which pages bring search traffic",
+    "Check that your payment methods are supported in your country",
+    "Plan how customers will reset passwords"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Three numbers to watch after launch",
+   "intro": [
+    "Product page to basket, basket to payment, and returns. We review them with you and change one thing at a time."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Ecommerce development",
+     "href": "/services/ecommerce",
+     "text": "Compare platforms before committing."
+    },
+    {
+     "title": "Conversion optimization",
+     "href": "/services/conversion-optimization",
+     "text": "Fix the product page before adding traffic."
+    },
+    {
+     "title": "Ecommerce growth review",
+     "href": "/intelligence/ecommerce-growth",
+     "text": "Work out profit per order first."
+    },
+    {
+     "title": "Maintenance and support",
+     "href": "/services/maintenance-support",
+     "text": "Updates, monitoring and improvements after launch."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Shopify questions",
+   "faqs": [
+    {
+     "question": "How much does a Shopify store cost?",
+     "answer": "There are four costs: the build, the monthly plan, apps, and payment fees. We estimate all four, because the last three continue for as long as you trade."
+    },
+    {
+     "question": "Can you move us from WooCommerce or Magento to Shopify?",
+     "answer": "Yes. Products, customers and order history can usually move. Custom features need to be reviewed one by one."
+    },
+    {
+     "question": "Is Shopify good for SEO?",
+     "answer": "It covers the basics well, with some limits on URL structure. Content, speed and links matter more than the platform."
+    },
+    {
+     "question": "How long does it take to build a Shopify store?",
+     "answer": "A store on a customised theme often takes four to eight weeks. Migrations, custom features and large catalogues take longer. Product photos and descriptions are the most common cause of delay."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your Shopify store",
+  "text": "Share the store address and your list of apps. We will tell you which ones we would question.",
+  "button": "Discuss Shopify"
+ },
+ "second": {
+  "label": "See Ecommerce Development",
+  "href": "/services/ecommerce"
+ },
+ "seo": {
+  "title": "Shopify Development Company for Growing Stores | Devwings",
+  "description": "Shopify development for new stores, theme work, migrations and integrations. Spend less on apps, load faster and keep checkout simple.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/shopify#page",
+   "url": "https://devwings.com/services/shopify",
+   "name": "Shopify Development Company for Growing Stores | Devwings",
+   "description": "Shopify development for new stores, theme work, migrations and integrations. Spend less on apps, load faster and keep checkout simple.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/shopify#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/shopify#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/shopify#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/shopify#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Shopify Development",
+     "item": "https://devwings.com/services/shopify"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/shopify#service",
+   "name": "Shopify Development",
+   "serviceType": "Shopify development company",
+   "description": "Shopify development for new stores, theme work, migrations and integrations. Spend less on apps, load faster and keep checkout simple.",
+   "url": "https://devwings.com/services/shopify",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

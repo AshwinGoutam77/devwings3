@@ -1,0 +1,256 @@
+{
+ "path": "/intelligence/technical-due-diligence",
+ "name": "Technical Due Diligence",
+ "label": "Technical due diligence",
+ "h1": "Technical due diligence services for software buyers and investors",
+ "intro": "Every codebase has flaws. What matters is whether they change the price, the plan or the decision. A senior engineer reads the product carefully and tells you which is which.",
+ "cta": "Discuss a Technical Review",
+ "answer": {
+  "q": "What is technical due diligence?",
+  "a": "Technical due diligence is an independent review of a software product before money or responsibility changes hands. It looks at code, architecture, security, infrastructure, data, licences and the team, then explains the risks in terms a decision-maker can use."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What technical due diligence includes",
+   "intro": [
+    "You are about to buy, fund or merge with a company whose main asset is software. Its sales figures can be checked by an accountant. The software needs someone who can read it. We look at the code, the infrastructure, the data, the licences and the people who hold the knowledge.",
+    "Our report separates minor flaws from issues that should change the price or the plan. Each finding has evidence, a severity and a rough cost to fix, so you can take it straight into the negotiation."
+   ],
+   "list": [
+    "Code quality, architecture and test coverage",
+    "Security, data protection and access control",
+    "Open-source licences and ownership of the code",
+    "Dependence on key people and undocumented knowledge"
+   ],
+   "photo": "/images/agencies-studios-approch.webp"
+  },
+  {
+   "type": "table",
+   "title": "How we grade findings",
+   "head": [
+    "Grade",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Deal-changer",
+     "Could stop or reprice the deal",
+     "The company doesn’t own part of the code"
+    ],
+    [
+     "Costly",
+     "Budget for it in year one",
+     "An unsupported database version"
+    ],
+    [
+     "Normal",
+     "Expected at this stage",
+     "Thin tests, sparse documents"
+    ],
+    [
+     "Strength",
+     "Worth paying for",
+     "Clean data model, safe releases"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What we review",
+   "items": [
+    {
+     "title": "Ownership",
+     "text": "Who wrote it, under what contract, with which open-source licences."
+    },
+    {
+     "title": "Architecture",
+     "text": "Whether it can support the plan you’re buying into."
+    },
+    {
+     "title": "Code health",
+     "text": "How easy and safe it is to change."
+    },
+    {
+     "title": "Security",
+     "text": "Obvious exposures, access habits, handling of personal data."
+    },
+    {
+     "title": "Operations",
+     "text": "Backups, releases, monitoring, hosting cost as usage grows."
+    },
+    {
+     "title": "People",
+     "text": "What happens if one particular person leaves."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How a review works",
+   "items": [
+    {
+     "title": "Agree the question",
+     "text": "“Can it handle ten times the users?” is a different review from “Is it safe?”"
+    },
+    {
+     "title": "Get access",
+     "text": "Read-only, under NDA, with an end date."
+    },
+    {
+     "title": "Read and run",
+     "text": "We build it, trace key flows and check history."
+    },
+    {
+     "title": "Interview",
+     "text": "The engineers, without managers in the room if possible."
+    },
+    {
+     "title": "Report",
+     "text": "Short summary for the deal team, detail for the engineers."
+    },
+    {
+     "title": "Talk it through",
+     "text": "So nobody misreads the tone of a finding."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How founders can prepare",
+   "tap": true,
+   "list": [
+    "Collect contracts showing the company owns the code",
+    "List open-source components and their licences",
+    "Write down known problems before someone else finds them",
+    "Remove passwords and keys from the repository, then change them",
+    "Make sure a new engineer can set the product up from the notes"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What the review does not cover",
+   "intro": [
+    "We don’t estimate the company’s value, give legal opinions or guarantee that nothing was missed. Time and access limit any review, and the report says what we couldn’t check. We also tell you if we have any connection to the seller, because independence is the point."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Scale-ups and enterprise",
+     "href": "/scale-ups-enterprise",
+     "text": "What happens after the deal closes."
+    },
+    {
+     "title": "Legacy modernization",
+     "href": "/solutions/legacy-modernization",
+     "text": "If the review finds an ageing core."
+    },
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "Questions about code ownership explained."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Due diligence questions",
+   "faqs": [
+    {
+     "question": "How long does technical due diligence take?",
+     "answer": "Around two weeks is common for a focused review of a single product. Size, access and the number of systems can extend it."
+    },
+    {
+     "question": "What is the difference between a code audit and due diligence?",
+     "answer": "A code audit examines the code. Due diligence also covers people, ownership, operations and whether the technology supports the business plan."
+    },
+    {
+     "question": "Can a founder order one before raising money?",
+     "answer": "Yes, and it’s a good idea. You can fix problems early or explain them with confidence."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss a technical review",
+  "text": "Tell us the type of product, the decision and the date. Please leave out confidential details in the first message.",
+  "button": "Discuss a Technical Review"
+ },
+ "second": {
+  "label": "See Project Recovery",
+  "href": "/services/project-recovery"
+ },
+ "seo": {
+  "title": "Software Technical Due Diligence Services | Devwings",
+  "description": "Software technical due diligence for buyers, investors and founders. A senior engineer reviews code, architecture, security and people risk.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/technical-due-diligence#page",
+   "url": "https://devwings.com/intelligence/technical-due-diligence",
+   "name": "Software Technical Due Diligence Services | Devwings",
+   "description": "Software technical due diligence for buyers, investors and founders. A senior engineer reviews code, architecture, security and people risk.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/intelligence/technical-due-diligence#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/technical-due-diligence#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/intelligence/technical-due-diligence#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/technical-due-diligence#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Technical Due Diligence",
+     "item": "https://devwings.com/intelligence/technical-due-diligence"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/intelligence/technical-due-diligence#service",
+   "name": "Technical Due Diligence",
+   "serviceType": "technical due diligence services",
+   "description": "Software technical due diligence for buyers, investors and founders. A senior engineer reviews code, architecture, security and people risk.",
+   "url": "https://devwings.com/intelligence/technical-due-diligence",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

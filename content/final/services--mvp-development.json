@@ -1,0 +1,269 @@
+{
+ "path": "/services/mvp-development",
+ "name": "MVP & Product Development",
+ "label": "MVP development",
+ "h1": "MVP development services to test your idea with real users",
+ "intro": "An MVP should tell you whether people want your product before you commit the full budget. We help founders choose the smallest useful version, build it properly and learn from real users.",
+ "cta": "Plan an MVP",
+ "answer": {
+  "q": "What is MVP development?",
+  "a": "MVP development is the process of building the simplest version of a product that real customers can use, so a founder can test demand with evidence. It must solve one problem properly. It does not need every feature, every platform or every edge case."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our MVP development service covers",
+   "intro": [
+    "We start with the assumption that could sink the idea, and design the smallest product that tests it. That might be a web app with three screens. Sometimes it is a landing page and a person doing the work by hand behind it.",
+    "Small does not mean careless. An MVP still needs secure accounts, reliable data and a clear first-use experience, because a confusing test tells you nothing about demand. We measure what early users do, then help you decide whether to continue, change direction or stop."
+   ],
+   "list": [
+    "A one-page scope with what is in, out and postponed",
+    "Design and build of the core user journey",
+    "Analytics on the actions that prove demand",
+    "A review session after the first users arrive"
+   ],
+   "photo": "/images/startups-founders-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A first version that tests one idea",
+   "label": "Sample project",
+   "art": "EarlyProduct",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A founder has a long feature list, a limited budget and one question that matters: will people use it?"
+    },
+    {
+     "title": "What we do",
+     "text": "We cut the list to the one journey that answers the question, build that properly and leave the rest manual."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A working product, simple usage tracking and a clear decision on what comes next."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Prototype, proof of concept or MVP",
+   "intro": [
+    "People use these words as if they mean the same thing. They answer different questions."
+   ],
+   "head": [
+    "",
+    "Question it answers",
+    "Who uses it",
+    "Code kept?"
+   ],
+   "rows": [
+    [
+     "Proof of concept",
+     "Can this be built at all?",
+     "Your engineers",
+     "Usually not"
+    ],
+    [
+     "Prototype",
+     "Do people understand it?",
+     "Five to ten test users",
+     "No, it is a mock-up"
+    ],
+    [
+     "MVP",
+     "Will people use it and pay?",
+     "Real customers",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we reduce a feature list to a first release",
+   "intro": [
+    "We run this with you in one working session."
+   ],
+   "items": [
+    {
+     "title": "Name the one job",
+     "text": "“A clinic can fill a cancelled slot in ten minutes.” If you need the word “and”, split it."
+    },
+    {
+     "title": "List everything",
+     "text": "Record every request first, so each one gets a fair decision."
+    },
+    {
+     "title": "Mark what breaks the job",
+     "text": "If removing a feature stops the job working, it stays. Everything else waits."
+    },
+    {
+     "title": "Decide what to do by hand",
+     "text": "Reports, refunds and onboarding can be manual for the first fifty users."
+    },
+    {
+     "title": "Set the exit test",
+     "text": "Write down the number that would make you continue, and the one that would make you stop."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What can stay manual in version one",
+   "list": [
+    "Admin panels, if you can run a script instead",
+    "Automated emails, while volume is low",
+    "Multiple languages",
+    "Social login on every platform",
+    "Detailed analytics, when three key events are enough"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What must be built properly from day one",
+   "intro": [
+    "Payments, passwords and personal data need to be right from the first user. So does the data model, because it is the one part you cannot easily change once customers rely on it. We keep the interface light and the foundation solid, so a successful MVP can grow into the real [SaaS product](/services/saas-development) without starting over."
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "What we ask before planning an MVP",
+   "tap": true,
+   "list": [
+    "Who are ten people you could show this to next week?",
+    "What do they use today, even if it is a notebook?",
+    "If this works, what do you need to raise, sell or hire next?",
+    "What would you do with the money if we talked you out of building?"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Learning from the first users",
+   "intro": [
+    "We set up basic analytics and meet with you to read the first results. Sometimes the answer is “keep going.” Sometimes it is “change direction,” and that is money well saved."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Useful next",
+   "items": [
+    {
+     "title": "Product investment planner",
+     "href": "/intelligence/product-investment",
+     "text": "Work through scope and cost drivers on your own first."
+    },
+    {
+     "title": "For founders",
+     "href": "/startups-founders",
+     "text": "How we work with early-stage teams."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "MVP questions",
+   "faqs": [
+    {
+     "question": "How much does an MVP cost?",
+     "answer": "It depends on user types, payments, integrations and platforms. We set a budget first, then shape the scope to fit it, which works better than the other way round."
+    },
+    {
+     "question": "Should an MVP be a web app or a mobile app?",
+     "answer": "Web, in most cases. It is faster to change and there is no store review. Choose mobile first only if the product needs a camera, location or offline use."
+    },
+    {
+     "question": "Will investors accept an MVP built by an outside team?",
+     "answer": "Investors care that you own the code, understand the product and have users. We hand over all three pieces of evidence."
+    },
+    {
+     "question": "How long does it take to build an MVP?",
+     "answer": "Many MVPs take two to four months once the scope is agreed. Unusual integrations, app store releases and slow decisions add time. If a plan runs past that, the scope is probably no longer minimal."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Plan a focused first release",
+  "text": "Bring the idea, the user and the budget you are comfortable with. We will help you decide what version one must prove.",
+  "button": "Plan an MVP"
+ },
+ "second": {
+  "label": "Plan Your Product Budget",
+  "href": "/intelligence/product-investment"
+ },
+ "seo": {
+  "title": "MVP Development Services: Test Before You Scale | Devwings",
+  "description": "MVP development services for founders who need evidence, not a feature list. We help you cut scope, launch a usable first version and learn from it.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/mvp-development#page",
+   "url": "https://devwings.com/services/mvp-development",
+   "name": "MVP Development Services: Test Before You Scale | Devwings",
+   "description": "MVP development services for founders who need evidence, not a feature list. We help you cut scope, launch a usable first version and learn from it.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/mvp-development#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/mvp-development#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/mvp-development#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/mvp-development#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "MVP & Product Development",
+     "item": "https://devwings.com/services/mvp-development"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/mvp-development#service",
+   "name": "MVP & Product Development",
+   "serviceType": "MVP development services",
+   "description": "MVP development services for founders who need evidence, not a feature list. We help you cut scope, launch a usable first version and learn from it.",
+   "url": "https://devwings.com/services/mvp-development",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

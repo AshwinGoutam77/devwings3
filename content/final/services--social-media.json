@@ -1,0 +1,306 @@
+{
+ "path": "/services/social-media",
+ "name": "Social Media Strategy & Management",
+ "label": "Social media strategy and management",
+ "h1": "Social media management services for B2B companies and brands",
+ "intro": "Social media works better with a clear purpose for each channel. We plan the content, use stories your business already has and stop activity that does not help.",
+ "cta": "Discuss Social Strategy",
+ "answer": {
+  "q": "What do social media management services include?",
+  "a": "Social media management services include choosing channels, planning content, writing and designing posts, publishing, replying to comments and messages, and reporting results. Some also cover paid campaigns and work with creators. The best ones tie all of it to a clear business purpose."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our social media management covers",
+   "intro": [
+    "We begin by asking what your customers ask you. Those questions, along with finished projects, common mistakes and honest opinions, become the content plan. It takes far less effort than inventing topics every Monday, and it sounds like you.",
+    "We write, design, schedule and reply, with a simple approval step so nothing surprises you. Each month we look at what led to conversations, keep that, and drop what only collected likes."
+   ],
+   "list": [
+    "A channel plan with one purpose for each",
+    "Monthly calendar with posts for your approval",
+    "Design, captions and short video editing",
+    "Comment and message handling in agreed hours"
+   ],
+   "photo": "/images/startups-founders-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "One month of content from one finished project",
+   "label": "Sample project",
+   "art": "Roadmap",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A company posts when someone remembers. Each channel looks as if it belongs to a different business."
+    },
+    {
+     "title": "What we do",
+     "text": "We choose a purpose for each channel, plan a month at a time and turn one real project into several posts."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A content calendar, approved designs and a simple report on enquiries that mention a post."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing a purpose for each channel",
+   "head": [
+    "Channel",
+    "It is good at",
+    "It is poor at"
+   ],
+   "rows": [
+    [
+     "LinkedIn",
+     "Trust with B2B buyers and future hires",
+     "Quick consumer sales"
+    ],
+    [
+     "Instagram",
+     "Showing products, places and people",
+     "Explaining complex services"
+    ],
+    [
+     "YouTube",
+     "Answering questions for years",
+     "Fast results"
+    ],
+    [
+     "Facebook",
+     "Local communities and groups",
+     "Reaching anyone new without paying"
+    ],
+    [
+     "WhatsApp channels",
+     "Updates for existing customers",
+     "Strangers"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Turning one project into a month of content",
+   "intro": [
+    "Say you complete an installation for a client. There is a photo of the problem, a short video of the fix, a lesson about a common mistake, a comment from the customer (with permission), and a question to ask your audience. That’s five posts, and none of them needed a brainstorm. We help you build the habit of collecting this material as work happens."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Social media services",
+   "items": [
+    {
+     "title": "Strategy",
+     "text": "Audience, topics, tone and what we will not post."
+    },
+    {
+     "title": "Profile set-up",
+     "text": "Complete, consistent profiles that link to the right page. This is what people mean by social media optimization, or SMO."
+    },
+    {
+     "title": "Calendar",
+     "text": "Planned in batches, with room for the unexpected."
+    },
+    {
+     "title": "Creation",
+     "text": "Captions, graphics and short clips. Longer work goes through [video and content](/services/video-content)."
+    },
+    {
+     "title": "Replies",
+     "text": "Agreed answers, and clear rules for when a person from your side must step in."
+    },
+    {
+     "title": "Reporting",
+     "text": "A one-page note each month that ends with a decision."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How we measure results",
+   "list": [
+    "Enquiries that mention a post",
+    "Saves, shares and replies from the right people",
+    "Visits to pages that matter",
+    "Questions we can turn into articles"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When managed social media is worthwhile",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Customers check you out online before they call",
+    "Someone on your team can send us photos and facts weekly",
+    "You are willing to have an opinion"
+   ],
+   "other": [
+    "You expect viral reach",
+    "Every post needs six approvals",
+    "Your buyers are not on any of these channels"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How a month of social media works",
+   "items": [
+    {
+     "title": "Collect",
+     "text": "One call to gather stories, questions and dates from your team."
+    },
+    {
+     "title": "Plan",
+     "text": "A calendar that mixes proof, advice and personality."
+    },
+    {
+     "title": "Create",
+     "text": "Posts written, designed and sent for approval in one batch."
+    },
+    {
+     "title": "Publish and reply",
+     "text": "Scheduled posting, with people answering real comments."
+    },
+    {
+     "title": "Review",
+     "text": "What started conversations, and what we’ll change."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Channels worth closing",
+   "intro": [
+    "Every quarter we ask whether each one still earns its place. An abandoned page looks worse than no page."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Brand identity",
+     "href": "/services/branding-design",
+     "text": "Settle the look and voice before posting daily."
+    },
+    {
+     "title": "Paid advertising",
+     "href": "/services/paid-ads",
+     "text": "Put budget behind the posts that already work."
+    },
+    {
+     "title": "Businesses and brands",
+     "href": "/businesses-brands",
+     "text": "Social as one part of a wider plan."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Social media questions",
+   "faqs": [
+    {
+     "question": "How often should a business post?",
+     "answer": "As often as you have something useful to say. Two good posts a week beat seven weak ones, and you can keep it up for longer."
+    },
+    {
+     "question": "Will you use AI to write our posts?",
+     "answer": "We may use it for drafts and variations. A person checks every fact and edits every post, and your real experience is the raw material."
+    },
+    {
+     "question": "How much time will we need to give?",
+     "answer": "Around an hour or two a month: one planning call and a quick approval. More of your input makes the content better, especially photos and short voice notes from the people doing the work."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your social media plan",
+  "text": "Tell us which channels you run and what you hoped they would do. We will suggest what to keep.",
+  "button": "Discuss Social Strategy"
+ },
+ "second": {
+  "label": "See Video & Content",
+  "href": "/services/video-content"
+ },
+ "seo": {
+  "title": "Social Media Management for B2B & Brands | Devwings",
+  "description": "Social media management with a clear role for each channel, a calendar your team can sustain and content drawn from work you already do.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/social-media#page",
+   "url": "https://devwings.com/services/social-media",
+   "name": "Social Media Management for B2B & Brands | Devwings",
+   "description": "Social media management with a clear role for each channel, a calendar your team can sustain and content drawn from work you already do.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/social-media#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/social-media#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/social-media#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/social-media#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO & Performance Growth",
+     "item": "https://devwings.com/seo-performance-growth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Social Media Strategy & Management",
+     "item": "https://devwings.com/services/social-media"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/social-media#service",
+   "name": "Social Media Strategy & Management",
+   "serviceType": "social media management services",
+   "description": "Social media management with a clear role for each channel, a calendar your team can sustain and content drawn from work you already do.",
+   "url": "https://devwings.com/services/social-media",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

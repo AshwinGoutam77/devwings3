@@ -1,0 +1,265 @@
+{
+ "path": "/industries/travel-transport",
+ "name": "Travel & Transport",
+ "label": "Travel and transport",
+ "h1": "Travel and transport app development for bookings, drivers and live trips",
+ "intro": "Travel plans change, drivers are delayed and passengers add requests at the last minute. We design booking and transport software that handles those changes clearly.",
+ "cta": "Discuss a Mobility Project",
+ "answer": {
+  "q": "What does travel app development include?",
+  "a": "Travel app development covers search and booking, payments, tickets, changes, cancellations, live updates and support. Transport services also need driver apps, dispatch and tracking. The hardest parts are supplier connections and what happens when a trip changes after payment."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we work with travel and transport companies",
+   "intro": [
+    "A smooth booking is expected. What people remember is the moment the plan broke: the message that came in time, the refund that didn’t need three calls, the driver who knew about the change. We design those moments first.",
+    "Then we connect the pieces: customer app or website, driver or guide app, office screens, payments and suppliers. Everyone looks at the same trip, so your staff stop acting as messengers between systems."
+   ],
+   "list": [
+    "Booking websites and customer apps",
+    "Driver, guide and dispatch tools",
+    "Supplier, payment and map integrations",
+    "Automatic updates for delays and changes"
+   ],
+   "photo": "/images/startups-founders-approch.webp"
+  },
+  {
+   "type": "steps",
+   "title": "How the system handles a disrupted booking",
+   "intro": [
+    "We design each of these before the happy path."
+   ],
+   "items": [
+    {
+     "title": "The price changes",
+     "text": "Between search and payment. What does the customer see?"
+    },
+    {
+     "title": "The traveller edits",
+     "text": "New date, extra bag, different name."
+    },
+    {
+     "title": "The supplier cancels",
+     "text": "Who is told first, and what are they offered?"
+    },
+    {
+     "title": "The driver is late",
+     "text": "Live update, contact route, automatic apology."
+    },
+    {
+     "title": "The refund",
+     "text": "Rules applied fairly, without three emails."
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Relevant work",
+   "items": [
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Trip planning and booking",
+     "text": "Designed for global users, with booking features that make planning simpler."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What operators ask for",
+   "items": [
+    {
+     "title": "Booking websites",
+     "text": "Search, availability, payment, confirmation."
+    },
+    {
+     "title": "Customer apps",
+     "text": "Tickets, updates and help in one place. See [mobile apps](/services/mobile-apps)."
+    },
+    {
+     "title": "Driver or guide apps",
+     "text": "Today’s jobs, navigation, proof of completion."
+    },
+    {
+     "title": "Operations screens",
+     "text": "What is moving, what is late, who is free."
+    },
+    {
+     "title": "Supplier connections",
+     "text": "Prices and availability through [API integration](/solutions/system-integration)."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Building trust in direct bookings",
+   "intro": [
+    "Large booking sites win on habit. A smaller operator wins by being clearer: real photos, a named contact, honest cancellation terms and a fast reply on WhatsApp. We build those into the page, then help you get found for the routes and places you know best."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Buy or build a booking engine",
+   "head": [
+    "Ready-made engine",
+    "Custom"
+   ],
+   "rows": [
+    [
+     "Standard rooms, seats or tours",
+     "Unusual rules, mixed services, shared rides"
+    ],
+    [
+     "Quick to launch",
+     "Fits your operation exactly"
+    ],
+    [
+     "Fees per booking",
+     "Higher first cost, lower cost per booking"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Checks before launch",
+   "tap": true,
+   "list": [
+    "Time zones shown correctly on both sides",
+    "Currency and tax clear before payment",
+    "Confirmation readable without internet",
+    "Two people can’t take the last seat",
+    "Support can see exactly what the customer sees"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How a travel platform gets built",
+   "items": [
+    {
+     "title": "Map the trip",
+     "text": "Every step from search to refund, including the bad days."
+    },
+    {
+     "title": "Check suppliers",
+     "text": "Access, limits, test accounts and contract terms."
+    },
+    {
+     "title": "Launch one route or service",
+     "text": "Real customers, small volume, close support."
+    },
+    {
+     "title": "Add self-service",
+     "text": "Changes and cancellations without calling you."
+    },
+    {
+     "title": "Expand",
+     "text": "More routes, languages and partners once the core is steady."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Marketplace development",
+     "href": "/solutions/marketplace-development",
+     "text": "When you connect travellers with many operators."
+    },
+    {
+     "title": "SEO and AI search",
+     "href": "/services/seo-ai-search",
+     "text": "Be found for the routes and places you know."
+    },
+    {
+     "title": "All industries",
+     "href": "/industries",
+     "text": "Other sectors we have worked with."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Travel and transport questions",
+   "faqs": [
+    {
+     "question": "How much does a travel app cost?",
+     "answer": "Supplier connections, payment rules and the number of user types are the largest factors. A single-service operator needs far less than a multi-supplier platform."
+    },
+    {
+     "question": "Can you connect to airline or hotel suppliers?",
+     "answer": "Many offer APIs, often with commercial approval first. That approval can take longer than the coding, so apply early."
+    },
+    {
+     "question": "What features should a travel booking platform have?",
+     "answer": "Clear search, honest total prices, a short checkout, instant confirmation, easy changes and visible support. Behind that you need availability checks, refunds, reports and a way to message customers when something changes."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss a mobility project",
+  "text": "Describe one booking that went wrong and how your team fixed it. That shows us what the system must handle.",
+  "button": "Discuss a Mobility Project"
+ },
+ "second": {
+  "label": "See Mobile App Development",
+  "href": "/services/mobile-apps"
+ },
+ "seo": {
+  "title": "Travel & Transport App Development | Devwings",
+  "description": "Travel and transport app development for booking, mobility and operations. Built around changes, cancellations and the traveller standing outside.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/industries/travel-transport#page",
+   "url": "https://devwings.com/industries/travel-transport",
+   "name": "Travel & Transport App Development | Devwings",
+   "description": "Travel and transport app development for booking, mobility and operations. Built around changes, cancellations and the traveller standing outside.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/industries/travel-transport#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/industries/travel-transport#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All industries",
+     "item": "https://devwings.com/industries"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Travel & Transport",
+     "item": "https://devwings.com/industries/travel-transport"
+    }
+   ]
+  }
+ ]
+}

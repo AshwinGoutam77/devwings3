@@ -1,0 +1,236 @@
+{
+ "path": "/intelligence/digital-transformation",
+ "name": "Digital Transformation Roadmap",
+ "label": "Digital transformation roadmap",
+ "h1": "Digital transformation roadmap: what to do first, next and later",
+ "intro": "Most businesses have more good ideas than budget. We study how the business works, then set out what to do first, next and later, with reasons you can present to the board.",
+ "cta": "Discuss a Transformation Roadmap",
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What a digital transformation roadmap covers",
+   "intro": [
+    "“Digital transformation” can mean anything, which is why it so often delivers little. A roadmap makes it specific. It names the problems, puts them in order, shows what depends on what and says who is responsible.",
+    "We interview people from several levels, follow a few real tasks from start to finish and list the systems in use. The result fits on a few pages. It includes things to stop doing, because every new project needs time from somebody."
+   ],
+   "list": [
+    "Interviews and observation across departments",
+    "A map of systems, data and manual handovers",
+    "Projects ranked by value, effort and dependency",
+    "A first-year plan with owners, budgets and measures"
+   ],
+   "photo": "/images/scale-ups-enterprise-hero-image.webp"
+  },
+  {
+   "type": "steps",
+   "title": "How we build the roadmap",
+   "items": [
+    {
+     "title": "Listen across levels",
+     "text": "Directors describe the strategy. The person at the counter describes the truth."
+    },
+    {
+     "title": "Map the systems",
+     "text": "What you own, what it costs, who depends on it, when contracts end."
+    },
+    {
+     "title": "Follow the work",
+     "text": "Three key processes, start to finish, counting every handover."
+    },
+    {
+     "title": "Weigh the options",
+     "text": "Value, effort, risk and what must come before what."
+    },
+    {
+     "title": "Draft and argue",
+     "text": "We present it early, so it can be challenged."
+    },
+    {
+     "title": "Agree the first ninety days",
+     "text": "With names and dates."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What you receive",
+   "head": [
+    "Document",
+    "Used by"
+   ],
+   "rows": [
+    [
+     "One-page summary",
+     "Board and owners"
+    ],
+    [
+     "System map",
+     "IT and suppliers"
+    ],
+    [
+     "Sequenced project list with rough budgets",
+     "Finance"
+    ],
+    [
+     "Stop-doing list",
+     "Everyone"
+    ],
+    [
+     "Ninety-day plan",
+     "The people doing it"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Start with an improvement people notice",
+   "intro": [
+    "Large programmes lose support in the first six months, before anything visible has changed. We always place a small, useful improvement at the front: a report that builds itself, a form that replaces three emails. It earns patience for the slower foundations behind it."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Why transformation programmes stall",
+   "tap": true,
+   "list": [
+    "Buying software before agreeing the process",
+    "No single person with authority to decide",
+    "Everything labelled top priority",
+    "Training treated as an afterthought",
+    "Old systems never actually switched off"
+   ],
+   "negative": true
+  },
+  {
+   "type": "fit",
+   "title": "When a roadmap is useful",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Several departments need changes that affect each other",
+    "A big contract renewal or system end date is approaching",
+    "Past projects delivered software nobody uses"
+   ],
+   "other": [
+    "You already know the one thing that needs fixing (go straight to it)",
+    "Leadership hasn’t agreed the business goals",
+    "You need a document to justify a decision already made"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "What usually follows a roadmap",
+   "items": [
+    {
+     "title": "Legacy modernization",
+     "href": "/solutions/legacy-modernization",
+     "text": "Replacing old systems in stages."
+    },
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "Connecting what you keep."
+    },
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "Ways to continue afterwards, with us or others."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Roadmap questions",
+   "faqs": [
+    {
+     "question": "How long does it take to create one?",
+     "answer": "Usually several weeks, depending on how many teams and systems are involved. Longer than that, and the business may have moved on."
+    },
+    {
+     "question": "Are we obliged to use Devwings for the work?",
+     "answer": "No. The roadmap belongs to you and is written so any capable supplier can follow it."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss a transformation roadmap",
+  "text": "List the projects competing for your budget. We will explain how we would put them in order.",
+  "button": "Discuss a Transformation Roadmap"
+ },
+ "second": {
+  "label": "See Business Solutions",
+  "href": "/solutions"
+ },
+ "seo": {
+  "title": "Digital Transformation Roadmap & Advisory | Devwings",
+  "description": "A digital transformation roadmap that says what to modernize, connect or automate, and in what order. Based on your systems, people and budget.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/digital-transformation#page",
+   "url": "https://devwings.com/intelligence/digital-transformation",
+   "name": "Digital Transformation Roadmap & Advisory | Devwings",
+   "description": "A digital transformation roadmap that says what to modernize, connect or automate, and in what order. Based on your systems, people and budget.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/intelligence/digital-transformation#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/digital-transformation#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/intelligence/digital-transformation#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/digital-transformation#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Transformation Roadmap",
+     "item": "https://devwings.com/intelligence/digital-transformation"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/intelligence/digital-transformation#service",
+   "name": "Digital Transformation Roadmap",
+   "serviceType": "digital transformation roadmap",
+   "description": "A digital transformation roadmap that says what to modernize, connect or automate, and in what order. Based on your systems, people and budget.",
+   "url": "https://devwings.com/intelligence/digital-transformation",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

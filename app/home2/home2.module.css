@@ -1,0 +1,244 @@
+/* /home2. One idea: a ribbon of four stripes, one for each service, runs through the page (Ribbon.tsx, routes.ts).
+   Sections are full width with straight edges. Cards and pictures share one corner size.
+   Fonts and brand colours come from app/globals.css. */
+.page {
+  --forest: #0f3a22;
+  --lime: var(--color-lime-bg);
+  --mint: #dcedcf;
+  --line: #dbe3d8;
+  --round: 24px;
+  --out: cubic-bezier(0.23, 1, 0.32, 1);
+  color: var(--color-body);
+  background: #fff;
+}
+.page main { position: relative; overflow-x: clip; }
+.page main :is(h1, h2, h3) { color: var(--color-ink); text-wrap: balance; }
+.page main h2 { max-width: 17em; font-size: clamp(30px, 3.9vw, 54px); line-height: 1.08; letter-spacing: -0.035em; }
+.page main h3 { font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; }
+.page main svg { flex: none; }
+.page main :is(a, summary, button):focus-visible { outline: 3px solid var(--color-primary); outline-offset: 4px; border-radius: 8px; }
+.page main :global(.cta):focus-visible { border-radius: 999px; }
+.page main .last :is(a, button):focus-visible { outline-color: var(--lime); }
+.page main .last .form :is(a, button):focus-visible { outline-color: var(--color-primary); }
+
+/* Backgrounds sit under the ribbon, content sits above it */
+.ribbon { position: absolute; top: 0; left: 0; z-index: 0; width: 100%; pointer-events: none; stroke-linejoin: round; }
+.c0 { stroke: var(--forest); }
+.c1 { stroke: var(--color-primary); }
+.c2 { stroke: var(--color-accent); }
+.c3 { stroke: var(--lime); }
+.page main :global(.container) { position: relative; z-index: 1; }
+
+.link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--color-primary); font: 600 17px var(--font-display); }
+.link svg, .stripe svg { width: 20px; transition: transform 0.25s var(--out); }
+
+/* Opening */
+.heroGrid { display: grid; grid-template-columns: 7fr 6fr; align-items: center; gap: 64px; min-height: min(calc(100svh - 88px), 800px); }
+.hero h1 { font-size: clamp(38px, 5.1vw, 74px); line-height: 1.04; letter-spacing: -0.045em; }
+.hero :global(.intro) { max-width: 31em; margin-top: 24px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.art { align-self: stretch; margin: 48px 0 96px; }
+
+/* Numbers: the ribbon runs down the free space on the right */
+.proof { width: 78%; padding: 72px 0 40px; }
+.numbers { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 32px; margin: 64px 0; }
+.numbers > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 10px; }
+.numbers dd { font: 700 clamp(44px, 5.3vw, 76px) / 1 var(--font-display); letter-spacing: -0.05em; color: var(--color-ink); }
+.numbers dt { max-width: 9em; line-height: 1.4; color: var(--color-muted); }
+.logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 24px; }
+.logos img { width: auto; height: 25px; }
+
+/* Services: the ribbon splits, and each stripe draws one symbol */
+.services { padding: 72px 0 144px; }
+.services h2 { max-width: none; }
+.split { height: 260px; margin-top: 40px; }
+.offers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+.offers li { display: flex; flex-direction: column; align-items: flex-start; }
+.icon { align-self: center; width: min(66%, 190px); aspect-ratio: 1; margin: 56px 0 60px; }
+.offers p { margin-top: 12px; line-height: 1.6; }
+.page .offers .tools { flex: 1; font-size: 15px; color: var(--color-muted); }
+.offers .link { margin-top: 14px; }
+
+/* Work: full panels that stack on top of each other while scrolling */
+.work { padding: 128px 0; background: #f1f7ed; }
+.stack { display: grid; gap: 28px; margin-top: 56px; }
+.stack li { display: grid; grid-template-columns: 5fr 6fr; align-items: center; gap: 56px; min-height: 540px; padding: 56px 56px 56px 64px; border-radius: var(--round); background: var(--c); color: var(--t); }
+.stack li:nth-child(1) { --c: var(--forest); --t: #d5e4da; --h: #fff; }
+.stack li:nth-child(2) { --c: var(--lime); --t: #1f3b29; --h: var(--color-ink); }
+.stack li:nth-child(3) { --c: var(--color-primary); --t: #fff; --h: #fff; }
+.stack li:nth-child(4) { --c: var(--mint); --t: var(--color-body); --h: var(--color-ink); }
+.page main .stack h3 { font-size: clamp(32px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.04em; color: var(--h); }
+.stack p { max-width: 27em; margin: 20px 0 16px; font-size: 18px; line-height: 1.6; }
+.stack small { display: block; font-size: 15px; }
+.stack .link { margin-top: 24px; color: var(--h); }
+.stack img { justify-self: end; width: auto; max-width: 100%; height: auto; max-height: 428px; border-radius: 16px; }
+
+/* Process: a route with four stops, rising to the launch */
+.process { padding: 136px 0 144px; }
+.processHead { width: 50%; }
+.stops { --rise: 150px; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: -150px; }
+.stops li { padding: calc((3 - var(--i)) * var(--rise)) 24px 0 0; }
+.stops li + li { padding-left: 44px; }
+.stop { display: block; width: 30px; height: 104px; margin-left: 18px; border: 6px solid var(--color-ink); border-radius: 99px; background: #fff; }
+.stops h3 { margin-top: 24px; }
+.stops b { display: block; margin: 6px 0 10px; font: 600 16px var(--font-display); color: var(--color-primary); }
+.stops p { line-height: 1.6; }
+
+/* Audience: the four stripes, full size */
+.whoHead { padding-bottom: 56px; }
+.whoHead :global(.intro) { margin-top: 16px; }
+.stripes a { display: block; background: var(--c); color: var(--t); }
+.stripes li:nth-child(1) a { --c: var(--forest); --t: #fff; }
+.stripes li:nth-child(2) a { --c: var(--color-primary); --t: #fff; }
+.stripes li:nth-child(3) a { --c: var(--color-accent); --t: var(--color-ink); }
+.stripes li:nth-child(4) a { --c: var(--lime); --t: var(--color-ink); }
+.page main .stripes a:focus-visible { outline-color: var(--t); outline-offset: -8px; }
+.stripe { display: flex; align-items: center; justify-content: space-between; gap: 48px; min-height: 124px; }
+.stripe q { font: 600 clamp(19px, 2vw, 28px) / 1.3 var(--font-display); letter-spacing: -0.02em; quotes: none; transition: transform 0.35s var(--out); }
+.stripe span { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 16px; width: 230px; font-size: 17px; font-weight: 500; }
+
+/* Founder: the ribbon goes around behind the photo */
+.founderBand { padding: 240px 0; }
+.founder { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 88px; }
+.founder figure { position: relative; }
+.founder img { display: block; width: 100%; height: auto; border-radius: var(--round); }
+.founder figcaption { position: absolute; left: 20px; top: 20px; padding: 8px 16px; border-radius: 99px; background: #fff; font-size: 15px; }
+.founder figcaption b { font-weight: 600; color: var(--color-ink); }
+.promises { display: grid; gap: 22px; margin: 36px 0; }
+.promises > div { display: grid; grid-template-columns: 130px 1fr; gap: 20px; line-height: 1.6; }
+.promises dt { font: 700 20px / 1.3 var(--font-display); color: var(--color-primary); }
+
+/* Price and questions */
+.priceBand { padding: 128px 0; background: #f1f7ed; }
+.price { display: grid; grid-template-columns: 5fr 7fr; align-items: start; gap: 96px; }
+.amount { display: flex; align-items: baseline; gap: 12px; margin: 36px 0 20px; font: 600 20px var(--font-display); color: var(--color-ink); }
+.amount b { font-size: clamp(104px, 12vw, 176px); font-weight: 800; line-height: 0.9; letter-spacing: -0.07em; color: var(--color-primary); }
+.price :global(.intro) { margin-bottom: 28px; }
+.faq { border-top: 1px solid #c9d6c4; }
+.faq details { border-bottom: 1px solid #c9d6c4; }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; padding: 16px 0; font: 600 19px / 1.4 var(--font-display); color: var(--color-ink); cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary svg { width: 24px; color: var(--color-primary); transition: transform 0.2s var(--out); }
+.faq details[open] svg { transform: rotate(45deg); }
+.faq p { max-width: 38em; padding: 0 24px 26px 0; line-height: 1.65; }
+
+/* Contact: the ribbon arrives at the form */
+.last { padding: 232px 0 128px; background: var(--color-deep); color: #c6d8cc; }
+.page main .last h2 { color: #fff; }
+.last :global(.intro) { margin-top: 20px; color: #c6d8cc; }
+.contact { display: grid; grid-template-columns: 5fr 7fr; align-items: center; gap: 88px; }
+.reach { display: grid; gap: 4px; margin-top: 28px; }
+.reach li { display: flex; align-items: center; gap: 14px; min-height: 46px; color: #fff; }
+.reach svg { width: 22px; color: var(--lime); }
+.reach a { padding: 9px 0; font-weight: 500; }
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 52px 48px; border-radius: 24px; background: #fff; color: var(--color-body); }
+.form .wide, .page main .form h3 { grid-column: 1 / -1; }
+.page main .form h3 { font-size: 28px; color: var(--color-ink); }
+.form label { display: block; margin-bottom: 8px; font: 600 15px var(--font-display); color: var(--color-ink); }
+.form label small { font-weight: 400; font-size: 14px; color: var(--color-muted); }
+.form :is(input:not([type="checkbox"]), select, textarea) { display: block; width: 100%; min-height: 52px; padding: 12px 18px; border: 1.5px solid #8b9a90; border-radius: 12px; background: #fff; color: var(--color-ink); font-size: 16px; }
+.form textarea { resize: vertical; }
+.form ::placeholder { color: #6b786f; }
+.form :is(input, select, textarea):focus-visible { outline: 3px solid var(--color-primary); outline-offset: 1px; }
+.form [aria-invalid] { border-color: #c0341d !important; }
+.star, .error { color: #b42f19; }
+.error { display: block; margin-top: 6px; font-size: 14px; }
+.form .tick { display: flex; align-items: center; gap: 12px; min-height: 44px; margin: 0; font-weight: 500; cursor: pointer; }
+.tick input { width: 22px; height: 22px; accent-color: var(--color-primary); }
+.send { display: flex; align-items: center; gap: 24px; }
+.send p { font-size: 14px; line-height: 1.5; }
+.send a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
+.form [role="status"]:empty { display: none; }
+.form [role="status"] { padding: 14px 18px; border-radius: 12px; background: var(--lime); color: var(--forest); font-weight: 600; }
+.form [data-state="failed"] { background: #ffe3dc; color: #7a2414; }
+
+@media (hover: hover) and (pointer: fine) {
+  .link:hover svg, .stripes a:hover svg { transform: translateX(6px); }
+  .stripes a:hover q { transform: translateX(20px); }
+  .reach a:hover { text-decoration: underline; text-underline-offset: 4px; }
+}
+
+/* Panels stack only when a whole panel fits on the screen */
+@media (min-width: 1024px) and (min-height: 700px) {
+  .stack li { position: sticky; top: calc(104px + var(--i) * 14px); }
+}
+
+/* The four stripes run in from the left while scrolling. Older browsers show them finished. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .stripes a { animation: run linear both; animation-timeline: view(); animation-range: entry 0% entry 260%; }
+    .stripes li:nth-child(even) a { animation-range: entry 40% entry 300%; }
+  }
+}
+@keyframes run { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+@media (min-width: 1024px) {
+  .page main :global(.container) { max-width: min(1280px, 100% - 64px); }
+}
+
+@media (max-width: 1279px) {
+  .founder, .price, .contact { gap: 56px; }
+  .offers { gap: 28px; }
+  .stack li { gap: 40px; padding: 44px; min-height: 480px; }
+  .form { padding: 40px 32px; }
+}
+
+@media (max-width: 1023px) {
+  .heroGrid, .founder, .price, .contact { grid-template-columns: 1fr; }
+  .heroGrid { gap: 0; min-height: 0; padding-top: 32px; }
+  .art { height: 420px; margin: 40px 0 0; }
+  .proof { width: auto; padding: 88px 0; }
+  .split { display: none; }
+  .services { padding: 0 0 96px; }
+  .offers { grid-template-columns: 1fr 1fr; gap: 72px 40px; margin-top: 24px; }
+  .icon { align-self: flex-start; width: 150px; margin: 88px 0 36px 20px; }
+  .work, .priceBand { padding: 88px 0; }
+  .stack li { grid-template-columns: 1fr 1fr; gap: 32px; min-height: 0; padding: 40px; }
+  .process { padding: 88px 0; }
+  .processHead { width: auto; }
+  .stops { display: block; margin: 48px 0 0; padding: 96px 0 72px; }
+  .stops li, .stops li + li { display: grid; grid-template-columns: 96px 1fr; gap: 28px; padding: 0 0 40px; }
+  .stop { width: 96px; height: 30px; margin: 0; }
+  .stops h3 { margin: 0; }
+  .founderBand { padding: 184px 0 120px; }
+  .founder { gap: 168px; }
+  .last { padding: 88px 0; }
+  .contact { gap: 168px; }
+}
+
+@media (max-width: 767px) {
+  .page main h2 { font-size: 32px; }
+  .hero h1 { font-size: 40px; }
+  .heroGrid { padding-top: 20px; }
+  .art { height: 300px; margin-top: 32px; }
+  .proof { padding: 72px 0; }
+  .numbers { grid-template-columns: 1fr 1fr; margin: 36px 0 48px; }
+  .logos { justify-content: flex-start; gap: 24px 30px; }
+  .logos img { height: 24px; }
+  .offers { grid-template-columns: 1fr; gap: 24px; }
+  .icon { width: 128px; margin: 80px 0 32px 14px; }
+  .work, .priceBand { padding: 72px 0; }
+  .stack { gap: 16px; margin-top: 32px; }
+  .stack li { grid-template-columns: 1fr; gap: 24px; padding: 32px 24px 24px; }
+  .stack p { margin: 14px 0 12px; font-size: 17px; }
+  .stack .link { margin-top: 12px; }
+  .stack img { width: 100%; max-height: none; border-radius: 12px; }
+  .process { padding: 72px 0 40px; }
+  .stops { margin-top: 24px; }
+  .stops li, .stops li + li { grid-template-columns: 58px 1fr; gap: 22px; }
+  .stop { width: 58px; height: 26px; border-width: 5px; }
+  .whoHead { padding-bottom: 36px; }
+  .stripe { flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; min-height: 128px; padding-block: 24px; }
+  .stripe span { width: auto; font-size: 16px; }
+  .founderBand { padding: 128px 0 88px; }
+  .founder, .contact { gap: 124px; }
+  .promises > div { grid-template-columns: 1fr; gap: 4px; }
+  .faq summary { font-size: 17px; }
+  .last { padding: 72px 0 40px; }
+  .form { grid-template-columns: 1fr; padding: 32px 20px 28px; }
+  .send { flex-direction: column; align-items: flex-start; gap: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page main * { transition: none !important; }
+}

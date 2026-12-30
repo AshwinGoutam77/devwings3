@@ -1,0 +1,310 @@
+{
+ "path": "/product-engineering",
+ "name": "Product Engineering",
+ "label": "Product engineering",
+ "h1": "Product engineering services for software that has to grow",
+ "intro": "Writing the first version is the easy part. We design products so the tenth feature costs about as much effort as the second, and we stay around to prove it.",
+ "cta": "Discuss a Product",
+ "answer": {
+  "q": "What is product engineering?",
+  "a": "Product engineering covers the whole life of a software product: deciding what to build, designing the architecture, writing and testing the code, releasing it, and improving it using what real users do. Ordinary software development often stops at delivery. Product engineering owns the result afterwards."
+ },
+ "sections": [
+  {
+   "type": "cards",
+   "title": "Product engineering services",
+   "intro": [
+    "Each has its own page with scope, trade-offs and common questions."
+   ],
+   "items": [
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "Order systems, booking engines, internal platforms built for one business."
+    },
+    {
+     "title": "SaaS products",
+     "href": "/services/saas-development",
+     "text": "Multi-tenant products sold by subscription."
+    },
+    {
+     "title": "MVPs",
+     "href": "/services/mvp-development",
+     "text": "A focused release to test demand before the big spend."
+    },
+    {
+     "title": "Web applications",
+     "href": "/services/web-applications",
+     "text": "Portals, dashboards and tools that run in the browser."
+    },
+    {
+     "title": "Mobile apps",
+     "href": "/services/mobile-apps",
+     "text": "Apps for customers or for staff in the field."
+    },
+    {
+     "title": "Project recovery",
+     "href": "/services/project-recovery",
+     "text": "Stabilising a build that stalled or lost its developer."
+    }
+   ]
+  },
+  {
+   "type": "challenge",
+   "title": "Signs your product needs stronger engineering",
+   "intro": [
+    "As your product grows, the decisions made early on can make everyday development harder and harder."
+   ],
+   "list": [
+    "Every change seems to affect something else",
+    "New features are taking longer to deliver",
+    "Maintaining the system is becoming harder",
+    "Adding developers isn’t solving the underlying problems"
+   ],
+   "items": [
+    {
+     "title": "Early product",
+     "text": "Simple. Focused. Fast."
+    },
+    {
+     "title": "Growing product",
+     "text": "More features. More dependencies. More complexity."
+    },
+    {
+     "title": "Under pressure",
+     "text": "Slower changes. Harder decisions. Growing technical debt."
+    }
+   ],
+   "label": "Does this sound familiar?",
+   "banner": {
+    "title": "The answer isn’t always more developers or a complete rebuild.",
+    "text": "It’s understanding what needs to change, and making the right engineering decisions."
+   }
+  },
+  {
+   "type": "approach",
+   "title": "How we approach product engineering",
+   "intro": [
+    "We identify what needs attention and make decisions that support both today’s needs and future growth."
+   ],
+   "items": [
+    {
+     "title": "Understand before we build",
+     "text": "We assess requirements, existing systems and technical constraints before deciding on a direction."
+    },
+    {
+     "title": "Experienced engineering ownership",
+     "text": "Senior engineers stay involved in the important technical decisions and the work that follows."
+    },
+    {
+     "title": "Architecture that supports change",
+     "text": "We build with flexibility in mind, so later features and integrations are easier to manage."
+    },
+    {
+     "title": "Built to be maintained",
+     "text": "Clear, reliable software that stays practical to look after and improve."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The four technical decisions that shape a product",
+   "intro": [
+    "Most rebuilds trace back to a handful of choices made in the first month: how data is modelled, where business rules live, how users and permissions work, and what happens when an outside service fails. We spend real time on those four. We spend much less arguing about frameworks, because a well-kept codebase in a common language beats a clever one nobody else can read. Our reasoning on tools is on the [technology page](/technology)."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When product engineering is the right choice",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The software is the business, or the business stops without it",
+    "You expect to keep changing it for years",
+    "Several systems must share the same data",
+    "An earlier version is slowing you down"
+   ],
+   "other": [
+    "A ready-made tool covers nine tenths of the need",
+    "You need a brochure website (see [websites](/services/websites))",
+    "The idea has not been tested with a single customer",
+    "You only want extra hands, already well managed (see [dedicated teams](/services/dedicated-teams))"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "How we make engineering quality visible",
+   "intro": [
+    "You should not need to read code to know whether it is good."
+   ],
+   "items": [
+    {
+     "title": "Written architecture notes",
+     "text": "Why each major choice was made, so the next engineer is not guessing."
+    },
+    {
+     "title": "Automated tests on the risky parts",
+     "text": "Payments, permissions and calculations first. Cosmetic screens last."
+    },
+    {
+     "title": "Reviewed changes",
+     "text": "No code reaches production with only one pair of eyes on it."
+    },
+    {
+     "title": "Repeatable releases",
+     "text": "Deployments run the same way each time and can be rolled back."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning for the years after launch",
+   "intro": [
+    "We plan handover and upkeep during the build. Some clients keep us on for [ongoing support](/services/maintenance-support); others take the documentation and run it in-house. Both are good outcomes."
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Selected platforms and digital work",
+   "intro": [
+    "A look at some of the platforms and digital experiences we’ve helped build."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "Who owns the code and how access is managed."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Product engineering questions",
+   "faqs": [
+    {
+     "question": "What is the difference between product engineering and software development?",
+     "answer": "Software development delivers a defined piece of software. Product engineering includes that, plus deciding what is worth building and improving it after release."
+    },
+    {
+     "question": "How long does a first release take?",
+     "answer": "It depends on scope. A focused first version is usually planned in weeks or a few months, not years. We give a range after the assessment, with the assumptions written down."
+    },
+    {
+     "question": "Can you work alongside our in-house developers?",
+     "answer": "Yes. We can own one part of the product, or join your sprints. We agree code ownership and review rules at the start."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your product with an engineer",
+  "text": "Tell us what the product does today and what it needs to do next. We will help you separate urgent engineering work from work that can wait.",
+  "button": "Discuss a Product"
+ },
+ "second": {
+  "label": "See How We Work",
+  "href": "/process"
+ },
+ "seo": {
+  "title": "Product Engineering Services for Real Products | Devwings",
+  "description": "Product engineering from discovery and architecture to release and upkeep. Senior engineers for custom platforms, SaaS, web and mobile products.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/product-engineering#page",
+   "url": "https://devwings.com/product-engineering",
+   "name": "Product Engineering Services for Real Products | Devwings",
+   "description": "Product engineering from discovery and architecture to release and upkeep. Senior engineers for custom platforms, SaaS, web and mobile products.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/product-engineering#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/product-engineering#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/product-engineering#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/product-engineering#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/product-engineering#service",
+   "name": "Product Engineering",
+   "serviceType": "product engineering services",
+   "description": "Product engineering from discovery and architecture to release and upkeep. Senior engineers for custom platforms, SaaS, web and mobile products.",
+   "url": "https://devwings.com/product-engineering",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

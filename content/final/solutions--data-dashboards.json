@@ -1,0 +1,283 @@
+{
+ "path": "/solutions/data-dashboards",
+ "name": "Data & Business Intelligence Dashboards",
+ "label": "Data and business intelligence dashboards",
+ "h1": "Business intelligence dashboard development, built on numbers you can trust",
+ "intro": "Better reporting starts with agreed definitions and one reliable source. We build dashboards that answer the questions your team brings to each meeting.",
+ "cta": "Discuss Data & Reporting",
+ "answer": {
+  "q": "What should a business dashboard show?",
+  "a": "A business dashboard should show the few figures that lead to a decision: what is happening, whether it is normal and who should act. Good dashboards compare against a target or earlier period, show when the data was updated and let people see the detail behind a number."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What dashboard development includes",
+   "intro": [
+    "Before drawing a chart we agree what the words mean. Is a sale counted when it’s ordered, shipped or paid? Two departments often give two answers, and no design can hide that. Written definitions come first.",
+    "Then we bring the data together, check it against figures you trust and design a screen for one meeting or one role. If a chart doesn’t change what anyone does, it doesn’t go in."
+   ],
+   "list": [
+    "Metric definitions agreed and written down",
+    "Data pulled from CRM, accounts, store or spreadsheets",
+    "Dashboards in Power BI, Looker Studio or custom code",
+    "Access rules, refresh times and a named owner"
+   ],
+   "photo": "/images/team-fixed-early.webp"
+  },
+  {
+   "type": "sample",
+   "title": "One dashboard that every department trusts",
+   "label": "Sample project",
+   "art": "Dashboard",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Each department brings a different number to the same meeting, and the first half hour goes on arguing about it."
+    },
+    {
+     "title": "What we do",
+     "text": "We agree on what each number means, connect the sources and design one screen around the decisions people make."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Written definitions, automatic updates and a clear mark when data is late."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why many dashboards are not used",
+   "intro": [
+    "Someone asks for “visibility”. A team builds forty charts. Everyone opens them twice. The missing step is a question with a person attached: “The warehouse manager needs to know by 9 am which orders will ship late.” You can build that, test it and tell whether it is used."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our dashboard development process",
+   "items": [
+    {
+     "title": "Name the reader and the decision",
+     "text": "No reader, no chart."
+    },
+    {
+     "title": "Write the definitions",
+     "text": "Is a customer someone who ordered, or someone who paid?"
+    },
+    {
+     "title": "Trace the source",
+     "text": "Follow each number back to where it is first typed."
+    },
+    {
+     "title": "Show little",
+     "text": "Five numbers, with context, on one screen."
+    },
+    {
+     "title": "Add a trigger",
+     "text": "An alert when a value leaves its normal range beats daily checking."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing a reporting tool",
+   "head": [
+    "",
+    "Suits"
+   ],
+   "rows": [
+    [
+     "Spreadsheet, automated",
+     "One team, simple data, tight budget"
+    ],
+    [
+     "Power BI, Looker Studio or Metabase",
+     "Several sources and internal readers"
+    ],
+    [
+     "Custom dashboard",
+     "Customers will see it, or people act from the same screen"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Dashboards for different teams",
+   "items": [
+    {
+     "title": "Operations",
+     "text": "Late orders, open jobs, machine or staff availability."
+    },
+    {
+     "title": "Sales",
+     "text": "Pipeline by age and next step, not only by value."
+    },
+    {
+     "title": "Finance",
+     "text": "Cash expected against cash received."
+    },
+    {
+     "title": "Marketing",
+     "text": "Spend and enquiries by source, with honest gaps shown."
+    },
+    {
+     "title": "Customer health",
+     "text": "Who has gone quiet since last month."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Showing data quality on screen",
+   "tap": true,
+   "list": [
+    "When the data was last updated",
+    "What each number includes and leaves out",
+    "A link from the total to the records behind it",
+    "A visible warning when a source fails"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When you are ready for a dashboard",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The data exists and someone owns it",
+    "A regular decision depends on it",
+    "People already prepare this report by hand"
+   ],
+   "other": [
+    "Records are incomplete (start with [integration](/solutions/system-integration))",
+    "You only need the figure once",
+    "Nobody would act differently after seeing it"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Reviewing reports over time",
+   "intro": [
+    "Every few months we check which views are opened. Unused ones go, so the useful ones stay easy to find."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "Fix the sources before drawing the chart."
+    },
+    {
+     "title": "UI/UX design",
+     "href": "/services/ui-ux-design",
+     "text": "Making dense information readable."
+    },
+    {
+     "title": "Growth practice",
+     "href": "/seo-performance-growth",
+     "text": "Marketing figures you can trust."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Dashboard questions",
+   "faqs": [
+    {
+     "question": "What is a business intelligence dashboard?",
+     "answer": "It is a screen that gathers data from your systems and shows the few measures needed for a decision, updated automatically."
+    },
+    {
+     "question": "How often should data refresh?",
+     "answer": "As often as the decision happens. A monthly board figure doesn’t need live updates, and a dispatch desk does."
+    },
+    {
+     "question": "How much does a custom dashboard cost?",
+     "answer": "Cleaning and joining the data usually costs more than the charts. One dashboard from one tidy source is quick. Several sources with conflicting records take longer, and we tell you after looking at samples."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your reporting needs",
+  "text": "Tell us one decision you make every week and the numbers behind it. We will start there.",
+  "button": "Discuss Data & Reporting"
+ },
+ "second": {
+  "label": "See System Integration",
+  "href": "/solutions/system-integration"
+ },
+ "seo": {
+  "title": "Business Intelligence Dashboard Development | Devwings",
+  "description": "Business intelligence dashboards that answer a real question for a named person. Agreed definitions, clean sources and alerts when a number moves.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions/data-dashboards#page",
+   "url": "https://devwings.com/solutions/data-dashboards",
+   "name": "Business Intelligence Dashboard Development | Devwings",
+   "description": "Business intelligence dashboards that answer a real question for a named person. Agreed definitions, clean sources and alerts when a number moves.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/solutions/data-dashboards#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions/data-dashboards#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/solutions/data-dashboards#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions/data-dashboards#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Data & Business Intelligence Dashboards",
+     "item": "https://devwings.com/solutions/data-dashboards"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/solutions/data-dashboards#service",
+   "name": "Data & Business Intelligence Dashboards",
+   "serviceType": "business intelligence dashboard development",
+   "description": "Business intelligence dashboards that answer a real question for a named person. Agreed definitions, clean sources and alerts when a number moves.",
+   "url": "https://devwings.com/solutions/data-dashboards",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

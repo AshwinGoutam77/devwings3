@@ -1,0 +1,290 @@
+{
+ "path": "/industries",
+ "name": "Industries Overview",
+ "label": "Industries",
+ "h1": "Industry software development for healthcare, education, travel and manufacturing",
+ "intro": "A clinic, a college and a pump manufacturer need very different websites and systems. We start with how your sector works, and we are clear about where our experience is stronger or still growing.",
+ "cta": "Discuss a Project",
+ "sections": [
+  {
+   "type": "industries",
+   "title": "Industries we work in",
+   "intro": [
+    "From specialist platforms to complex business systems, we bring product thinking and engineering to different industry needs."
+   ],
+   "items": [
+    {
+     "title": "Healthcare",
+     "href": "/industries/healthcare",
+     "text": "Healthcare platforms, patient portals and workflow systems designed around secure data and a better patient experience."
+    },
+    {
+     "title": "Education",
+     "href": "/industries/education",
+     "text": "Learning management systems, education platforms and websites that support accessible learning and engagement."
+    },
+    {
+     "title": "Logistics & Supply Chain",
+     "href": "/industries/travel-transport",
+     "text": "Logistics platforms, tracking systems and automation that improve visibility, coordination and delivery."
+    },
+    {
+     "title": "Real Estate",
+     "href": "/services/web-applications",
+     "text": "Property platforms, listing portals and management systems that simplify operations and lead handling."
+    },
+    {
+     "title": "Media & Entertainment",
+     "href": "/services/headless-wordpress",
+     "text": "Publishing, content platforms and streaming experiences built to manage content and engage audiences."
+    },
+    {
+     "title": "Ecommerce & D2C",
+     "href": "/services/ecommerce",
+     "text": "Stores and connected customer experiences designed to convert better and run with less manual work."
+    },
+    {
+     "title": "SaaS Platforms",
+     "href": "/services/saas-development",
+     "text": "SaaS products with subscriptions, integrations and infrastructure built for long-term growth."
+    },
+    {
+     "title": "Fintech",
+     "href": "/services/custom-software",
+     "text": "Financial platforms and payment experiences designed for security, transaction integrity and dependable integrations."
+    },
+    {
+     "title": "Enterprise Software",
+     "href": "/scale-ups-enterprise",
+     "text": "Business applications and connected systems that support complex operations and reporting."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Common challenges across industries",
+   "intro": [
+    "Requirements differ from one industry to the next. The technical and operational problems in the way are often similar."
+   ],
+   "items": [
+    {
+     "title": "Complex workflows",
+     "text": "Processes that need to work across teams and systems."
+    },
+    {
+     "title": "Industry requirements",
+     "text": "Security, compliance and integration needs."
+    },
+    {
+     "title": "Different user expectations",
+     "text": "Experiences built around different user needs."
+    },
+    {
+     "title": "Legacy and modern systems",
+     "text": "Connecting existing infrastructure with new platforms."
+    },
+    {
+     "title": "Scale and performance",
+     "text": "Systems designed to handle growing demand."
+    },
+    {
+     "title": "Business outcomes",
+     "text": "Technology tied to goals you can measure."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Sectors where we have relevant work",
+   "items": [
+    {
+     "title": "Healthcare and care",
+     "href": "/industries/healthcare",
+     "text": "Families choosing under stress, coordinators juggling rotas, privacy at every step."
+    },
+    {
+     "title": "Education and learning",
+     "href": "/industries/education",
+     "text": "Applicants, parents, faculty and administrators sharing one front door."
+    },
+    {
+     "title": "Travel and transport",
+     "href": "/industries/travel-transport",
+     "text": "Bookings, changes, delays and customers standing at a kerb."
+    },
+    {
+     "title": "Industrial and manufacturing",
+     "href": "/industries/industrial",
+     "text": "Thousands of parts, technical buyers and a distributor network."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How much sector experience matters",
+   "intro": [
+    "Sometimes a lot. It shortens the learning curve and helps us spot rules you forgot to mention. It can also lead a supplier to repeat last year’s answer. We prefer to combine sound engineering with careful questions, and to bring in your own experts for the parts only they know."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How your sector changes the build",
+   "head": [
+    "Sector",
+    "The question that shapes everything"
+   ],
+   "rows": [
+    [
+     "Healthcare",
+     "Who may see this information?"
+    ],
+    [
+     "Education",
+     "Which audience is this page for?"
+    ],
+    [
+     "Travel",
+     "What happens when plans change?"
+    ],
+    [
+     "Industrial",
+     "How does an engineer search for this part?"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What we ask in every industry",
+   "tap": true,
+   "list": [
+    "Rules and regulators you answer to",
+    "Words your customers use that outsiders wouldn’t",
+    "The busiest day of your year",
+    "The system everyone complains about but nobody will replace"
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Featured work across industries",
+   "intro": [
+    "How we’ve helped businesses build, modernize and improve in different sectors."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "If your industry is not listed",
+   "items": [
+    {
+     "title": "Businesses and brands",
+     "href": "/businesses-brands",
+     "text": "Our general approach for established companies."
+    },
+    {
+     "title": "Solutions by problem",
+     "href": "/solutions",
+     "text": "Portals, integrations and reporting apply across sectors."
+    },
+    {
+     "title": "Our work",
+     "href": "/work",
+     "text": "Projects across different fields."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Industry questions",
+   "faqs": [
+    {
+     "question": "Can you meet our industry’s regulations?",
+     "answer": "We build to requirements you and your advisers define, and we flag issues we notice. Legal compliance needs confirmation from a qualified adviser in your market."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your industry needs",
+  "text": "Tell us your sector and the task you need to improve. We will be open about the experience we bring.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "See Our Work",
+  "href": "/work"
+ },
+ "seo": {
+  "title": "Industry Software Development Experience | Devwings",
+  "description": "Industry software development for healthcare, education, travel and industrial firms. See how each sector changes the questions we ask and the systems we plan.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/industries#page",
+   "url": "https://devwings.com/industries",
+   "name": "Industry Software Development Experience | Devwings",
+   "description": "Industry software development for healthcare, education, travel and industrial firms. See how each sector changes the questions we ask and the systems we plan.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/industries#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/industries#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All industries",
+     "item": "https://devwings.com/industries"
+    }
+   ]
+  }
+ ]
+}

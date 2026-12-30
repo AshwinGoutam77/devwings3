@@ -1,0 +1,292 @@
+{
+ "path": "/solutions/legacy-modernization",
+ "name": "Legacy Software Modernization",
+ "label": "Legacy software modernization",
+ "h1": "Legacy application modernization, one safe stage at a time",
+ "intro": "Old systems hold years of business rules that nobody remembers writing. Turning them off is risky. So is leaving them. We modernize in stages, with a working system at every step.",
+ "cta": "Discuss Modernization",
+ "answer": {
+  "q": "How do you modernize a legacy application without downtime?",
+  "a": "Replace it in stages. Put a layer in front of the old system, move one function at a time to the new one, run both side by side while you compare results, and switch over only when they match. Keep a tested way back at every step."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What legacy modernization involves",
+   "intro": [
+    "An old system usually works, which is exactly why replacing it feels risky. It holds years of rules, some written down nowhere. We read the code, talk to the longest-serving users and record those rules before changing anything.",
+    "From there we choose the lightest change that removes the danger. It might be a hosting move, an upgrade, a new interface on the same data, or a gradual rebuild. You keep trading throughout, and each stage ends with something better than before."
+   ],
+   "list": [
+    "Code, data and dependency assessment",
+    "A list of hidden rules, confirmed by your team",
+    "Staged plan with a way back at each step",
+    "Data migration with counts and totals that match"
+   ],
+   "photo": "/images/agencies-studios-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An old system replaced one part at a time",
+   "label": "Sample project",
+   "art": "Rebuild",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "The system that runs the business is old, undocumented and too important to switch off."
+    },
+    {
+     "title": "What we do",
+     "text": "We document what it does, move one function at a time and keep the old and new versions running together."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A modern system, tested data and a way back at every stage."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five modernization options, including doing nothing",
+   "head": [
+    "Option",
+    "Choose it when"
+   ],
+   "rows": [
+    [
+     "Leave it",
+     "It’s stable, isolated and has no security exposure"
+    ],
+    [
+     "Wrap it",
+     "It works, but needs an API so others can use it"
+    ],
+    [
+     "Move it",
+     "The hardware or hosting is the weak point"
+    ],
+    [
+     "Refactor it",
+     "The logic is good and the code is hard to change"
+    ],
+    [
+     "Replace it",
+     "The business has moved on, or nobody can maintain it"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How staged modernization works",
+   "items": [
+    {
+     "title": "Find the hidden rules",
+     "text": "We read code, watch users and compare with what managers believe happens."
+    },
+    {
+     "title": "Put a safety net under it",
+     "text": "Backups, monitoring and tests around current behaviour, faults included."
+    },
+    {
+     "title": "Pick a slice",
+     "text": "One function with clear edges, such as invoicing or search."
+    },
+    {
+     "title": "Build it new, run both",
+     "text": "Compare results until they agree."
+    },
+    {
+     "title": "Redirect and retire",
+     "text": "Move users across, then remove the old part."
+    },
+    {
+     "title": "Repeat, or stop",
+     "text": "You can pause after any slice and still have something that works."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Preserving undocumented business rules",
+   "intro": [
+    "Every old system has a line that says something like “if region is North, add two days.” It looks like a mistake. Then you learn about a supplier who closes on Fridays. We ask before removing anything odd, because those oddities are where the money is."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Signs that a system needs attention",
+   "tap": true,
+   "list": [
+    "The language or framework no longer gets security updates",
+    "One person can maintain it, and they’re close to retiring",
+    "New staff need weeks to learn it",
+    "It runs on a server nobody wants to restart",
+    "Simple reports require an export and an afternoon"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What we protect during the change",
+   "items": [
+    {
+     "title": "Data",
+     "text": "Migrated in rehearsals, counted and compared each time."
+    },
+    {
+     "title": "People",
+     "text": "Users see one change at a time, with short, focused training."
+    },
+    {
+     "title": "Trading periods",
+     "text": "No switch-overs near month end or peak season."
+    },
+    {
+     "title": "Options",
+     "text": "A way back until the new part has proved itself."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When staged modernization is suitable",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The business can’t stop for a switch-over weekend",
+    "Budget is easier to approve in parts",
+    "The system has areas that can be separated"
+   ],
+   "other": [
+    "A standard product now does the whole job",
+    "The system is small enough to rebuild in a month",
+    "You need an outside view first ([transformation roadmap](/intelligence/digital-transformation))"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Avoiding the next legacy system",
+   "intro": [
+    "We leave tests, documents and an upgrade calendar, so the next change is routine."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Project recovery",
+     "href": "/services/project-recovery",
+     "text": "If the system is failing now."
+    },
+    {
+     "title": "Technology approach",
+     "href": "/technology",
+     "text": "How we choose what replaces it."
+    },
+    {
+     "title": "Scale-ups and enterprise",
+     "href": "/scale-ups-enterprise",
+     "text": "Working inside your governance."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Modernization questions",
+   "faqs": [
+    {
+     "question": "What is legacy application modernization?",
+     "answer": "It means updating old software so it is secure, maintainable and able to connect with newer systems. That may involve moving, restructuring, extending or replacing it."
+    },
+    {
+     "question": "How long does it take?",
+     "answer": "The first slice should be live within a few months. The full programme depends on size, and you decide after each stage whether to continue."
+    },
+    {
+     "question": "What if we’ve lost the source code?",
+     "answer": "It happens. We can still study the database, the screens and the outputs, and rebuild behaviour from there."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your existing system",
+  "text": "Tell us what the system does, how old it is and what you cannot change today. We will outline safe first steps.",
+  "button": "Discuss Modernization"
+ },
+ "second": {
+  "label": "See the Enterprise Approach",
+  "href": "/scale-ups-enterprise"
+ },
+ "seo": {
+  "title": "Legacy Application Modernization Services | Devwings",
+  "description": "Legacy application modernization in stages, so the business keeps running. Assess, protect, replace piece by piece, and stop when it's good enough.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions/legacy-modernization#page",
+   "url": "https://devwings.com/solutions/legacy-modernization",
+   "name": "Legacy Application Modernization Services | Devwings",
+   "description": "Legacy application modernization in stages, so the business keeps running. Assess, protect, replace piece by piece, and stop when it's good enough.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/solutions/legacy-modernization#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions/legacy-modernization#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/solutions/legacy-modernization#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions/legacy-modernization#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Legacy Software Modernization",
+     "item": "https://devwings.com/solutions/legacy-modernization"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/solutions/legacy-modernization#service",
+   "name": "Legacy Software Modernization",
+   "serviceType": "legacy application modernization",
+   "description": "Legacy application modernization in stages, so the business keeps running. Assess, protect, replace piece by piece, and stop when it's good enough.",
+   "url": "https://devwings.com/solutions/legacy-modernization",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

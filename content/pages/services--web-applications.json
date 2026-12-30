@@ -1,0 +1,304 @@
+{
+  "path": "/services/web-applications",
+  "name": "Web Application Development",
+  "label": "Web application development",
+  "h1": "Web application development services for portals, tools and internal systems",
+  "intro": "If people log in, enter data and expect it to be right, you need a web application. We build them to be quick to learn, hard to break and easy to extend.",
+  "cta": "Discuss a Web Application",
+  "answer": {
+    "q": "What is web application development?",
+    "a": "Web application development is the process of building software that people use through a browser, such as a portal, dashboard, booking system or internal tool. Unlike a brochure website, a web application has logins, stores data and follows business rules."
+  },
+  "seo": {
+    "title": "Web Application Development Services | Devwings",
+    "description": "Web application development for dashboards, internal tools and customer-facing products. Secure logins, clean data and interfaces people learn quickly.",
+    "index": true
+  },
+  "schema": [
+    {
+      "@type": "WebPage",
+      "@id": "https://devwings.com/services/web-applications#page",
+      "url": "https://devwings.com/services/web-applications",
+      "name": "Web Application Development Services | Devwings",
+      "description": "Web application development for dashboards, internal tools and customer-facing products. Secure logins, clean data and interfaces people learn quickly.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devwings.com/#site"
+      },
+      "about": {
+        "@id": "https://devwings.com/services/web-applications#service"
+      },
+      "publisher": {
+        "@id": "https://devwings.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://devwings.com/assets/og.png"
+      },
+      "breadcrumb": {
+        "@id": "https://devwings.com/services/web-applications#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://devwings.com/services/web-applications#service"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://devwings.com/services/web-applications#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://devwings.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All services",
+          "item": "https://devwings.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Engineering",
+          "item": "https://devwings.com/product-engineering"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Web Application Development",
+          "item": "https://devwings.com/services/web-applications"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://devwings.com/services/web-applications#service",
+      "name": "Web Application Development",
+      "serviceType": "web application development services",
+      "description": "Web application development for dashboards, internal tools and customer-facing products. Secure logins, clean data and interfaces people learn quickly.",
+      "url": "https://devwings.com/services/web-applications",
+      "provider": {
+        "@id": "https://devwings.com/#org"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "type": "overview",
+      "title": "What web application development services include",
+      "list": [
+        "User roles and permissions agreed before the build",
+        "Interfaces tested with the people who will use them",
+        "APIs that let other systems connect later",
+        "Monitoring, backups and documented releases"
+      ],
+      "intro": [
+        "A web application lives or dies on daily use. The people entering orders or approving requests will open it hundreds of times, so small delays and extra clicks add up to hours. We design with those people first, then with the managers who read the reports.",
+        "Our service covers planning, interface design, front-end and back-end development, testing, hosting setup and support. We also handle the parts that rarely appear in a brief: audit history, exports, search that finds things, and sensible behaviour when the connection drops."
+      ],
+      "photo": "/images/agencies-studios-hero-image.webp"
+    },
+    {
+      "type": "table",
+      "title": "Website or web application?",
+      "head": [
+        "",
+        "Website",
+        "Web application"
+      ],
+      "rows": [
+        [
+          "Main purpose",
+          "Explain and persuade",
+          "Get a task done"
+        ],
+        [
+          "Visitors",
+          "Mostly anonymous",
+          "Signed in, with roles"
+        ],
+        [
+          "Hard part",
+          "Message and speed",
+          "Rules, data and permissions"
+        ],
+        [
+          "Right page for you",
+          "[Websites](/services/websites)",
+          "You are on it"
+        ]
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Common builds",
+      "items": [
+        {
+          "title": "Internal tools",
+          "text": "Replace the shared spreadsheet with something that has rules."
+        },
+        {
+          "title": "Admin and operations panels",
+          "text": "One place to manage orders, users and exceptions."
+        },
+        {
+          "title": "Booking and reservation systems",
+          "text": "Availability, payments, changes and cancellations."
+        },
+        {
+          "title": "Progressive web apps",
+          "text": "Installable, usable on weak connections, no app store."
+        },
+        {
+          "title": "Customer accounts",
+          "text": "For portals with several user types, read [business portals](/solutions/business-portals)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Speed is a feature for people who use it all day",
+      "intro": [
+        "A half-second delay is invisible on a marketing page. On a screen an operator opens three hundred times a day, it costs hours each month. We design for the frequent user: keyboard shortcuts, filters that remember themselves, bulk actions, and error messages that say what to do next."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Security we treat as standard",
+      "items": [
+        {
+          "title": "Access by role",
+          "text": "People see what their job needs and nothing more."
+        },
+        {
+          "title": "Checks on the server",
+          "text": "Hiding a button is not security. Every request is verified."
+        },
+        {
+          "title": "Protected sessions",
+          "text": "Sensible timeouts, two-factor login where the data deserves it."
+        },
+        {
+          "title": "Backups that have been restored",
+          "text": "An untested backup is a guess."
+        },
+        {
+          "title": "Dependency updates",
+          "text": "Old packages are a common way in, so we keep a schedule."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Our build order",
+      "items": [
+        {
+          "title": "Roles and data",
+          "text": "Who does what, to which records."
+        },
+        {
+          "title": "Clickable flow",
+          "text": "You test the main task before it is coded."
+        },
+        {
+          "title": "Core task live",
+          "text": "The most used screen ships first and gets the most polish."
+        },
+        {
+          "title": "Everything around it",
+          "text": "Settings, exports, notifications, edge cases."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "Signs you need more than a no-code tool",
+      "list": [
+        "You are paying per user and the bill now annoys you",
+        "Rules depend on several records at once",
+        "Two people overwrite each other’s changes",
+        "You need to know who edited a value last Tuesday",
+        "Performance drops as the data grows"
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "Choosing a partner for a web application",
+      "list": [
+        "They ask how many times a day each screen will be used",
+        "They discuss roles and permissions before colours",
+        "You can try a rough version within the first few weeks",
+        "They plan for slow connections and large tables",
+        "Error handling appears in the estimate"
+      ]
+    },
+    {
+      "type": "projects",
+      "title": "Recent work from our team",
+      "intro": [
+        "A few projects our designers and engineers have delivered. See more on [our work](/work)."
+      ],
+      "names": [
+        "World Caregivers",
+        "Metrotest",
+        "Big Bang"
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Usage teaches us what to fix",
+      "intro": [
+        "A month after release we look at what people actually click, then remove, reorder or speed up accordingly."
+      ]
+    },
+    {
+      "type": "related",
+      "title": "Related pages",
+      "items": [
+        {
+          "title": "React engineering",
+          "href": "/technology/react",
+          "text": "How we keep complex interfaces quick."
+        },
+        {
+          "title": "UI/UX design",
+          "href": "/services/ui-ux-design",
+          "text": "Shape the flow before the build."
+        },
+        {
+          "title": "Custom software",
+          "href": "/services/custom-software",
+          "text": "When several departments share one system."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Web application questions",
+      "faqs": [
+        {
+          "question": "What technology do you use for web apps?",
+          "answer": "Often React or Next.js on the front and Laravel or Node.js behind, with PostgreSQL or MySQL for data. The choice follows your team and your hosting, not fashion."
+        },
+        {
+          "question": "Can a web app work offline?",
+          "answer": "Partly. A progressive web app can store recent data and sync later. True offline use for long periods needs careful planning, or a [mobile app](/services/mobile-apps)."
+        },
+        {
+          "question": "Can you add features to our existing application?",
+          "answer": "Yes. We review the code first, so the estimate reflects its real condition."
+        },
+        {
+          "question": "How do you handle many users at once?",
+          "answer": "We design for your expected load with headroom, test it, and set up monitoring. Paying for huge scale before you need it wastes money."
+        },
+        {
+          "question": "How long does it take to build a web application?",
+          "answer": "A focused internal tool can be ready in two to three months. Larger platforms with several roles and integrations are released in stages over six months or more, with useful parts going live along the way."
+        }
+      ]
+    }
+  ]
+}

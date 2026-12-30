@@ -1,0 +1,506 @@
+[
+ {
+  "path": "/",
+  "name": "Homepage",
+  "index": true,
+  "description": "Devwings plans, builds and looks after software, websites, AI workflows and search growth. We ask before we build, and we stay after we deliver."
+ },
+ {
+  "path": "/services",
+  "name": "Services Overview",
+  "index": true,
+  "description": "Find the right Devwings service for your situation: product engineering, websites and ecommerce, SEO and paid growth, AI automation, and long-term support."
+ },
+ {
+  "path": "/product-engineering",
+  "name": "Product Engineering",
+  "index": true,
+  "description": "Product engineering from discovery and architecture to release and upkeep. Senior engineers for custom platforms, SaaS, web and mobile products."
+ },
+ {
+  "path": "/digital-experience",
+  "name": "Digital Experience Systems",
+  "index": true,
+  "description": "Websites, ecommerce and interface design treated as one system. See how Devwings plans digital experiences that are clear, fast and easy to run."
+ },
+ {
+  "path": "/seo-performance-growth",
+  "name": "SEO & Performance Growth",
+  "index": true,
+  "description": "Search, content, paid media and conversion planned by engineers and marketers together. Growth work judged by enquiries and sales, not traffic charts."
+ },
+ {
+  "path": "/ai-automation",
+  "name": "AI & Automation Systems",
+  "index": true,
+  "description": "AI automation services covering agents, knowledge assistants, machine learning and workflow automation, designed around your process with human control."
+ },
+ {
+  "path": "/services/custom-software",
+  "name": "Custom Software Development",
+  "index": true,
+  "description": "Custom software built around how your business runs. Clear scope, architecture you can question, code you own, and engineers who stay after launch."
+ },
+ {
+  "path": "/services/saas-development",
+  "name": "SaaS Product Development",
+  "index": true,
+  "description": "SaaS development services covering tenancy, billing, onboarding and scale. Build a subscription product customers can start using without a sales call."
+ },
+ {
+  "path": "/services/mvp-development",
+  "name": "MVP & Product Development",
+  "index": true,
+  "description": "MVP development services for founders who need evidence, not a feature list. We help you cut scope, launch a usable first version and learn from it."
+ },
+ {
+  "path": "/services/web-applications",
+  "name": "Web Application Development",
+  "index": true,
+  "description": "Web application development for dashboards, internal tools and customer-facing products. Secure logins, clean data and interfaces people learn quickly."
+ },
+ {
+  "path": "/services/mobile-apps",
+  "name": "Mobile App Development",
+  "index": true,
+  "description": "Mobile app development for iOS and Android, native or cross-platform. Find out if you need an app at all, then build one people keep on their phone."
+ },
+ {
+  "path": "/services/project-recovery",
+  "name": "Project Recovery & Takeover",
+  "index": true,
+  "description": "Developer gone, deadline missed or code nobody understands? Our software project rescue starts with an audit, then a plan to stabilise and continue."
+ },
+ {
+  "path": "/services/dedicated-teams",
+  "name": "Dedicated Development Teams",
+  "index": true,
+  "description": "Add a dedicated development team that works in your tools, to your standards. See when this model beats fixed-price work or hiring, and when it doesn't."
+ },
+ {
+  "path": "/services/websites",
+  "name": "Website Design & Development",
+  "index": true,
+  "description": "Business website design and development that explains what you do, loads fast and earns enquiries. Planned around your buyers, simple for you to edit."
+ },
+ {
+  "path": "/services/website-redesign",
+  "name": "Website Redesign & Migration",
+  "index": true,
+  "description": "Website redesign and migration without losing rankings, data or enquiries. We map every URL, test before launch and watch the numbers afterwards."
+ },
+ {
+  "path": "/services/ecommerce",
+  "name": "Ecommerce Development",
+  "index": true,
+  "description": "Ecommerce development for D2C brands, retailers and B2B sellers. Stores planned around margins, stock, shipping and returns, not only the storefront."
+ },
+ {
+  "path": "/services/ui-ux-design",
+  "name": "UI/UX & Product Design",
+  "index": true,
+  "description": "UI/UX design services for apps, dashboards and websites. Research, user flows, prototypes and a design system your developers can actually build from."
+ },
+ {
+  "path": "/services/branding-design",
+  "name": "Brand Identity & Digital Design",
+  "index": false,
+  "description": "Brand identity design for companies that have outgrown their look. Positioning, naming, logo, voice and digital guidelines your team will really use."
+ },
+ {
+  "path": "/services/maintenance-support",
+  "name": "Website Maintenance & Support",
+  "index": true,
+  "description": "Website maintenance services with updates, backups, monitoring and small improvements each month. Clear scope, clear limits and a person who knows your site."
+ },
+ {
+  "path": "/services/conversion-optimization",
+  "name": "Conversion Rate Optimization",
+  "index": false,
+  "description": "Conversion rate optimization that starts with evidence. Find where visitors leave, fix the biggest leak first and test only when the traffic allows it."
+ },
+ {
+  "path": "/services/seo-ai-search",
+  "name": "SEO & AI Search Optimization",
+  "index": true,
+  "description": "SEO and AI search optimization that covers technical fixes, content and visibility in AI answers, handled by a team that can change the site itself."
+ },
+ {
+  "path": "/services/paid-ads",
+  "name": "Paid Advertising & PPC",
+  "index": false,
+  "description": "PPC management for Google, Meta and LinkedIn that starts with unit economics. Know what a customer can cost before you spend, and see where money goes."
+ },
+ {
+  "path": "/services/social-media",
+  "name": "Social Media Strategy & Management",
+  "index": false,
+  "description": "Social media management with a clear role for each channel, a calendar your team can sustain and content drawn from work you already do."
+ },
+ {
+  "path": "/services/video-content",
+  "name": "Video & Content Production",
+  "index": false,
+  "description": "Business video production and written content built around the questions buyers ask. Practical shoots, honest scripts, and clear rules on AI-made footage."
+ },
+ {
+  "path": "/services/ai-agents",
+  "name": "AI Agents & Intelligent Workflows",
+  "index": true,
+  "description": "AI agent development for multi-step work such as intake, research and follow-up. Built with limits, logs and human approval so you stay in control."
+ },
+ {
+  "path": "/services/ai-development",
+  "name": "Custom AI Application Development",
+  "index": true,
+  "description": "Custom AI development for products that predict, recognise or recommend. We test feasibility on your data before anyone commits to a full build."
+ },
+ {
+  "path": "/services/llm-rag-integration",
+  "name": "LLM, RAG & Knowledge Assistants",
+  "index": true,
+  "description": "RAG development and LLM integration for knowledge assistants that answer from your documents, respect permissions and show their sources."
+ },
+ {
+  "path": "/services/business-automation",
+  "name": "Business Workflow Automation",
+  "index": true,
+  "description": "Workflow automation services that remove copying, chasing and retyping. Low-code or custom, chosen by cost and risk, with alerts when something fails."
+ },
+ {
+  "path": "/solutions",
+  "name": "Solutions Overview",
+  "index": true,
+  "description": "Business technology solutions organised by the problem you have: portals, integrations, old systems, marketplaces, reporting and growth. Start here."
+ },
+ {
+  "path": "/solutions/business-portals",
+  "name": "Business Portals & Customer Platforms",
+  "index": true,
+  "description": "Customer portal development for clients, dealers, vendors and partners. Give people self-service access to orders, documents and status, safely."
+ },
+ {
+  "path": "/solutions/system-integration",
+  "name": "System Integration & API Engineering",
+  "index": true,
+  "description": "API integration services that connect CRM, ERP, ecommerce and finance. One source of truth per fact, with error handling you can see and trust."
+ },
+ {
+  "path": "/solutions/legacy-modernization",
+  "name": "Legacy Software Modernization",
+  "index": true,
+  "description": "Legacy application modernization in stages, so the business keeps running. Assess, protect, replace piece by piece, and stop when it's good enough."
+ },
+ {
+  "path": "/solutions/marketplace-development",
+  "name": "Marketplace & Multi-vendor Platforms",
+  "index": false,
+  "description": "Marketplace development for multi-vendor platforms. Solve supply, trust and payouts first, then build the features that help both sides trade."
+ },
+ {
+  "path": "/solutions/data-dashboards",
+  "name": "Data & Business Intelligence Dashboards",
+  "index": false,
+  "description": "Business intelligence dashboards that answer a real question for a named person. Agreed definitions, clean sources and alerts when a number moves."
+ },
+ {
+  "path": "/startups-founders",
+  "name": "Startups & Founders",
+  "index": true,
+  "description": "A startup development partner that helps founders decide what to build, spend carefully and launch with a codebase investors and future hires can trust."
+ },
+ {
+  "path": "/businesses-brands",
+  "name": "Businesses & Brands",
+  "index": true,
+  "description": "One accountable digital partner for your website, store, systems and search. Less vendor juggling, clearer ownership and steady improvement."
+ },
+ {
+  "path": "/scale-ups-enterprise",
+  "name": "Scale-ups & Enterprise",
+  "index": true,
+  "description": "Enterprise software development partner for teams that must modernize, integrate and extend systems without stopping the business. Senior-led, low drama."
+ },
+ {
+  "path": "/agencies-studios",
+  "name": "Agencies & Studios",
+  "index": true,
+  "description": "White-label development partner for agencies and studios. We build behind your brand, protect your client relationship and speak up early about risks."
+ },
+ {
+  "path": "/industries",
+  "name": "Industries Overview",
+  "index": true,
+  "description": "Industry software development for healthcare, education, travel and industrial firms. See how each sector changes the questions we ask and the systems we plan."
+ },
+ {
+  "path": "/industries/healthcare",
+  "name": "Healthcare & Care Services",
+  "index": false,
+  "description": "Healthcare software development and websites for clinics and care providers. Clear information for worried families, simpler coordination, careful privacy."
+ },
+ {
+  "path": "/industries/education",
+  "name": "Education & Learning",
+  "index": false,
+  "description": "Education website development for universities, institutes and training providers. Help applicants find the right course and staff keep content current."
+ },
+ {
+  "path": "/industries/travel-transport",
+  "name": "Travel & Transport",
+  "index": false,
+  "description": "Travel and transport app development for booking, mobility and operations. Built around changes, cancellations and the traveller standing outside."
+ },
+ {
+  "path": "/industries/industrial",
+  "name": "Industrial & Manufacturing",
+  "index": false,
+  "description": "Industrial website development for manufacturers and distributors. Technical catalogues, part search, quotes and B2B ordering engineers can rely on."
+ },
+ {
+  "path": "/services/wordpress",
+  "name": "WordPress Development",
+  "index": false,
+  "description": "WordPress development with lean themes, few plugins and an editor your team enjoys. New builds, rescues, speed fixes and careful migrations."
+ },
+ {
+  "path": "/services/shopify",
+  "name": "Shopify Development",
+  "index": false,
+  "description": "Shopify development for new stores, theme work, migrations and integrations. Spend less on apps, load faster and keep checkout simple."
+ },
+ {
+  "path": "/services/woocommerce",
+  "name": "WooCommerce Development",
+  "index": false,
+  "description": "WooCommerce development for brands that sell through content. Custom checkout rules, stable updates and performance that survives a busy sale day."
+ },
+ {
+  "path": "/services/webflow",
+  "name": "Webflow Development",
+  "index": false,
+  "description": "Webflow development for marketing teams that want control without a developer queue. Clean class naming, a sensible CMS and honest limits explained."
+ },
+ {
+  "path": "/services/framer",
+  "name": "Framer Development",
+  "index": false,
+  "description": "Framer website development for launches, startups and campaigns. A sharp site in little time, with a clear idea of when you'll need to move on."
+ },
+ {
+  "path": "/services/strapi",
+  "name": "Strapi Development",
+  "index": false,
+  "description": "Strapi development for teams that want an open-source headless CMS they can host. Content models, roles, APIs, upgrades and migration planned properly."
+ },
+ {
+  "path": "/services/sanity",
+  "name": "Sanity Development",
+  "index": false,
+  "description": "Sanity CMS development with structured content, a tailored editing studio and live preview. For content teams publishing to several channels at once."
+ },
+ {
+  "path": "/services/headless-wordpress",
+  "name": "Headless WordPress Development",
+  "index": false,
+  "description": "Headless WordPress development explained without hype. See what you gain, what you lose, what it costs to run and when normal WordPress is better."
+ },
+ {
+  "path": "/technology",
+  "name": "Technology & Engineering Approach",
+  "index": true,
+  "description": "The technology stack Devwings uses and the reasons behind it. How we choose languages, frameworks and databases, and how we engineer responsibly."
+ },
+ {
+  "path": "/technology/laravel",
+  "name": "Laravel Engineering",
+  "index": false,
+  "description": "Laravel development for order systems, portals and admin-heavy products. Clear structure, queues, permissions and upgrades handled on schedule."
+ },
+ {
+  "path": "/technology/react",
+  "name": "React Engineering",
+  "index": false,
+  "description": "React development services for dashboards, editors and data-heavy screens. Component design, state handled sensibly and interfaces that stay quick."
+ },
+ {
+  "path": "/technology/react-native",
+  "name": "React Native Engineering",
+  "index": false,
+  "description": "React Native development for iOS and Android from one codebase. Where it saves money, where it doesn't, and how upgrades and native modules work."
+ },
+ {
+  "path": "/technology/nextjs",
+  "name": "Next.js Engineering",
+  "index": false,
+  "description": "Next.js development for public sites and products that must load quickly and be found. Rendering choices, caching and hosting explained in plain terms."
+ },
+ {
+  "path": "/technology/nodejs",
+  "name": "Node.js Engineering",
+  "index": false,
+  "description": "Node.js development for APIs, live features and services that talk to many systems. Built with timeouts, retries and monitoring from the start."
+ },
+ {
+  "path": "/technology/python-ai",
+  "name": "Python & AI Engineering",
+  "index": false,
+  "description": "Python AI development for data pipelines, model services and evaluation. The engineering that turns a promising notebook into something dependable."
+ },
+ {
+  "path": "/intelligence",
+  "name": "Devwings Intelligence",
+  "index": false,
+  "description": "Short digital and technology assessments that help you decide what to fix, build or automate first. Results on screen, no email needed to see them."
+ },
+ {
+  "path": "/intelligence/digital-presence",
+  "name": "Digital Presence Intelligence",
+  "index": false,
+  "description": "Website audit in eight questions covering search, AI discovery, clarity, trust and conversion. Get a ranked list of what to fix first, instantly."
+ },
+ {
+  "path": "/intelligence/ai-opportunity",
+  "name": "AI Opportunity Intelligence",
+  "index": false,
+  "description": "AI readiness assessment for one workflow at a time. Eight questions show whether to automate it, tidy it up first or leave it alone."
+ },
+ {
+  "path": "/intelligence/product-investment",
+  "name": "Product Investment Intelligence",
+  "index": false,
+  "description": "Software project planner for founders and product owners. See which choices push your budget up, what to postpone and what to settle before quoting."
+ },
+ {
+  "path": "/intelligence/ecommerce-growth",
+  "name": "Ecommerce Growth Intelligence",
+  "index": false,
+  "description": "Ecommerce growth audit you can do yourself. Eight questions on margin, repeat buying, checkout and stock to find where your store leaks profit."
+ },
+ {
+  "path": "/intelligence/technical-due-diligence",
+  "name": "Technical Due Diligence",
+  "index": false,
+  "description": "Software technical due diligence for buyers, investors and founders. A senior engineer reviews code, architecture, security and people risk."
+ },
+ {
+  "path": "/intelligence/digital-transformation",
+  "name": "Digital Transformation Roadmap",
+  "index": false,
+  "description": "A digital transformation roadmap that says what to modernize, connect or automate, and in what order. Based on your systems, people and budget."
+ },
+ {
+  "path": "/pricing",
+  "name": "Pricing & Investment Guide",
+  "index": true,
+  "description": "What drives software development cost, website budgets and app pricing, and how Devwings estimates. What's included, what isn't and how to spend less."
+ },
+ {
+  "path": "/engagement-models",
+  "name": "Engagement Models",
+  "index": true,
+  "description": "Compare software engagement models: fixed scope, time and materials, dedicated team and ongoing partnership. See who carries the risk in each."
+ },
+ {
+  "path": "/process",
+  "name": "Our Process",
+  "index": true,
+  "description": "Our software development process from first call to life after launch. What happens at each stage, what we need from you and what you can hold."
+ },
+ {
+  "path": "/trust-security",
+  "name": "Trust, Security & Ownership",
+  "index": true,
+  "description": "Who owns the source code, how access and data are handled, and what Devwings does about security and confidentiality. Written to be checked."
+ },
+ {
+  "path": "/where-we-work",
+  "name": "Where We Work",
+  "index": true,
+  "description": "Offshore software development from Jaipur, India, for clients abroad. Time zone overlap, communication, payments and what we do differently."
+ },
+ {
+  "path": "/faq",
+  "name": "FAQ",
+  "index": true,
+  "description": "Straight answers about working with Devwings: how to begin, what it costs, who does the work, who owns the code and what happens after launch."
+ },
+ {
+  "path": "/about",
+  "name": "About Devwings",
+  "index": true,
+  "description": "Devwings is an engineering-led technology partner founded in 2018 by Prafull Gupta in Jaipur, India. Meet the thinking behind the work."
+ },
+ {
+  "path": "/careers",
+  "name": "Careers",
+  "index": false,
+  "description": "Careers at Devwings in Jaipur. How we work, how we hire and what we expect. See open roles for engineers, designers and marketers who ask why."
+ },
+ {
+  "path": "/contact",
+  "name": "Contact / Project Enquiry",
+  "index": true,
+  "description": "Contact Devwings to discuss a software, website, AI or growth project. A senior engineer replies within 24 hours on working days. No sales script."
+ },
+ {
+  "path": "/locations/country-template",
+  "name": "Country Page Template",
+  "index": false,
+  "description": "Template for a future country page. Replace every bracket with verified, local information before publishing, and never publish by swapping names."
+ },
+ {
+  "path": "/testimonials",
+  "name": "Client Testimonials",
+  "index": false,
+  "description": "Devwings client testimonials, published only with names, roles and permission. See how we collect them and where to check our work for yourself."
+ },
+ {
+  "path": "/work",
+  "name": "Our Work",
+  "index": true,
+  "description": "Selected Devwings work across software, websites, travel, care and search growth. What the client needed, what we did and what we can prove."
+ },
+ {
+  "path": "/work/case-study-template",
+  "name": "Case Study Template",
+  "index": false,
+  "description": "Template for Devwings case studies. Fill in each part with facts the client has approved, including the starting point, the period and the source."
+ },
+ {
+  "path": "/insights",
+  "name": "Insights Hub",
+  "index": true,
+  "description": "Practical insights on buying software, using AI sensibly and growing through search. Written from project experience, with reasons and trade-offs."
+ },
+ {
+  "path": "/insights/how-to-compare-software-development-quotes",
+  "name": "Insight Article",
+  "index": true,
+  "description": "Three software quotes with wildly different totals? Use this method and comparison table to see what each includes, what's missing and what to ask."
+ },
+ {
+  "path": "/resources",
+  "name": "Resources Library",
+  "index": true,
+  "description": "Free checklists for software projects and website launches, open on the page with no form. Use them with any supplier, including us or your own team."
+ },
+ {
+  "path": "/privacy-policy",
+  "name": "Privacy Policy",
+  "index": false,
+  "description": "How Devwings collects, uses, stores and deletes personal information sent through this website, and how to ask for access, correction or removal."
+ },
+ {
+  "path": "/terms-and-conditions",
+  "name": "Terms & Conditions",
+  "index": false,
+  "description": "Terms for using the Devwings website, including content use, limits of the information provided, links to other sites and which law applies."
+ },
+ {
+  "path": "/sitemap",
+  "name": "HTML Sitemap",
+  "index": true,
+  "description": "Every page on the Devwings website in one list, grouped by services, solutions, industries, technology, company information and guides."
+ }
+]

@@ -1,0 +1,301 @@
+{
+ "path": "/services/ai-agents",
+ "name": "AI Agents & Intelligent Workflows",
+ "label": "AI agents and intelligent workflows",
+ "h1": "AI agent development services with clear limits and human approval",
+ "intro": "An AI agent can read a request, look things up, take several steps and report back. It should also have limits, a supervisor and a record of everything it did.",
+ "cta": "Assess an AI Opportunity",
+ "answer": {
+  "q": "What is an AI agent?",
+  "a": "An AI agent is software that uses a language model to work towards a goal in several steps. It can choose which tool to use, such as a search, a database or an email draft, and adjust based on what it finds. A chatbot replies. An agent gets something done."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What AI agent development involves",
+   "intro": [
+    "Building an agent is closer to hiring than to installing. You describe the job, the information it may use, the actions it may take and the moment it must ask a person. Most of our early work goes into writing that down clearly.",
+    "Then we connect the agent to your systems with the smallest permissions that work, test it on past cases and release it in stages. It starts by suggesting. It earns the right to act only after the results are good enough for you to be comfortable."
+   ],
+   "list": [
+    "A written job description with limits and escalation",
+    "Connections to your CRM, inbox, documents or database",
+    "Tests on real past cases before anyone relies on it",
+    "Logs that show each step, source and decision"
+   ],
+   "photo": "/images/core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An agent that prepares replies for a person to approve",
+   "label": "Sample project",
+   "art": "Queue",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A support team reads every message, looks up the order and writes a similar answer dozens of times a day."
+    },
+    {
+     "title": "What we do",
+     "text": "We let the agent read, look up and draft. A person approves each reply until the test results support giving it more freedom."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A tested agent with limits, logs and a switch to turn it off."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Chatbot, automation or AI agent",
+   "head": [
+    "",
+    "Good for",
+    "Weak at"
+   ],
+   "rows": [
+    [
+     "Rule-based automation",
+     "Fixed steps, same every time",
+     "Anything unexpected"
+    ],
+    [
+     "Chatbot or assistant",
+     "Answering questions",
+     "Finishing tasks"
+    ],
+    [
+     "AI agent",
+     "Varied tasks with several steps",
+     "Work that needs perfect accuracy without review"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we increase an agent’s independence",
+   "intro": [
+    "An agent earns more freedom the way a new colleague does."
+   ],
+   "items": [
+    {
+     "title": "Suggest",
+     "text": "It drafts. A person does the work."
+    },
+    {
+     "title": "Prepare",
+     "text": "It fills everything in. A person presses send."
+    },
+    {
+     "title": "Act within limits",
+     "text": "It handles small, reversible actions alone."
+    },
+    {
+     "title": "Act and report",
+     "text": "It completes routine cases. A person reviews a sample."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Work that suits an AI agent",
+   "items": [
+    {
+     "title": "Enquiry intake",
+     "text": "Reads the message, checks the CRM, asks for missing details, routes it."
+    },
+    {
+     "title": "Document handling",
+     "text": "Pulls figures from invoices or forms and flags mismatches."
+    },
+    {
+     "title": "Research briefs",
+     "text": "Collects facts from approved sources and lists where each came from."
+    },
+    {
+     "title": "Order follow-up",
+     "text": "Notices a delay, checks the courier, drafts the customer update."
+    },
+    {
+     "title": "Internal help desk",
+     "text": "Resolves common requests and escalates the rest."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Limits we set from the start",
+   "list": [
+    "Spending, refund and message caps",
+    "Actions that always need a person’s approval",
+    "Systems it may read, and the fewer it may change",
+    "What it must do when it isn’t sure",
+    "A stop switch your team can use without us"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How we test an AI agent",
+   "intro": [
+    "Before launch, we collect real past cases with known outcomes and run the agent against them. We record where it was right, wrong, or stopped to ask. After launch, a sample of its work is still checked. When a model or prompt changes, the same test set runs again. Without it, nobody can say whether an update made things better or worse."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When you are ready for an AI agent",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The task is frequent and follows a recognisable pattern",
+    "Your systems have APIs or reliable access",
+    "Someone will own the agent as they would own a process"
+   ],
+   "other": [
+    "The rules are simple enough for [workflow automation](/services/business-automation)",
+    "You need answers from documents only ([knowledge assistant](/services/llm-rag-integration))",
+    "A single error would be serious and hard to spot"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Supervision after launch",
+   "intro": [
+    "We stay involved to review logs, update instructions and widen or narrow its permissions as the evidence comes in."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "The connections an agent relies on."
+    },
+    {
+     "title": "AI opportunity check",
+     "href": "/intelligence/ai-opportunity",
+     "text": "Test one workflow with eight questions."
+    },
+    {
+     "title": "Python and AI engineering",
+     "href": "/technology/python-ai",
+     "text": "Evaluation and running costs in detail."
+    },
+    {
+     "title": "Custom AI development",
+     "href": "/services/ai-development",
+     "text": "How we choose, test and build with AI models."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "AI agent questions",
+   "faqs": [
+    {
+     "question": "Are AI agents safe to use in a business?",
+     "answer": "They can be, when permissions are narrow, actions are logged and people approve anything costly or irreversible. The risk comes from giving broad access too early."
+    },
+    {
+     "question": "How long does it take to build an AI agent?",
+     "answer": "A narrow agent for one task can often be tested within weeks. Most of the time goes into connections, test cases and edge conditions, not the model."
+    },
+    {
+     "question": "Will it replace staff?",
+     "answer": "In our view it should take the repetitive part of a role. Plan who will handle exceptions, because those still need a person."
+    },
+    {
+     "question": "How much does it cost to build an AI agent?",
+     "answer": "The build depends on how many systems it touches, how risky its actions are and how much testing that needs. Running costs depend on usage and the model. We estimate both before development, so a low-cost pilot does not become an expensive system."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Assess one workflow for an AI agent",
+  "text": "Describe the task step by step, including who approves it. We will tell you which parts an agent could handle.",
+  "button": "Assess an AI Opportunity"
+ },
+ "second": {
+  "label": "Test One Workflow",
+  "href": "/intelligence/ai-opportunity"
+ },
+ "seo": {
+  "title": "AI Agent Development Services | Devwings",
+  "description": "AI agent development for multi-step work such as intake, research and follow-up. Built with limits, logs and human approval so you stay in control.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/ai-agents#page",
+   "url": "https://devwings.com/services/ai-agents",
+   "name": "AI Agent Development Services | Devwings",
+   "description": "AI agent development for multi-step work such as intake, research and follow-up. Built with limits, logs and human approval so you stay in control.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/ai-agents#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/ai-agents#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/ai-agents#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/ai-agents#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI & Automation Systems",
+     "item": "https://devwings.com/ai-automation"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "AI Agents & Intelligent Workflows",
+     "item": "https://devwings.com/services/ai-agents"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/ai-agents#service",
+   "name": "AI Agents & Intelligent Workflows",
+   "serviceType": "AI agent development services",
+   "description": "AI agent development for multi-step work such as intake, research and follow-up. Built with limits, logs and human approval so you stay in control.",
+   "url": "https://devwings.com/services/ai-agents",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

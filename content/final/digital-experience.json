@@ -1,0 +1,309 @@
+{
+ "path": "/digital-experience",
+ "name": "Digital Experience Systems",
+ "label": "Digital experience systems",
+ "h1": "Digital experience company for websites, online stores and interfaces",
+ "intro": "Design, content, speed, search and checkout all decide whether a visitor becomes a customer. We plan them together, so you don’t fix one and break another.",
+ "cta": "Discuss a Project",
+ "sections": [
+  {
+   "type": "challenge",
+   "title": "When a good-looking website still loses visitors",
+   "intro": [
+    "People need to understand what you offer, find what they came for and move through the site without friction."
+   ],
+   "list": [
+    "Your website looks outdated, but you’re unsure what actually needs changing",
+    "Visitors aren’t finding the information they need",
+    "Your ecommerce journey has unnecessary steps",
+    "Adding new content or functionality is becoming difficult",
+    "A previous redesign didn’t solve the underlying problems"
+   ],
+   "items": [
+    {
+     "title": "Difficult to navigate",
+     "text": "Users struggle to find information, understand services or know where to go next."
+    },
+    {
+     "title": "Unclear user journeys",
+     "text": "Important actions are buried in complicated menus, forms or buying steps."
+    },
+    {
+     "title": "Disconnected experiences",
+     "text": "Content, design and functionality don’t work together across devices."
+    }
+   ],
+   "label": "Does this sound familiar?",
+   "banner": {
+    "title": "A better experience starts with understanding what isn’t working.",
+    "text": "Not with changing how things look."
+   }
+  },
+  {
+   "type": "steps",
+   "title": "The points where visitors leave",
+   "intro": [
+    "Before we redesign anything, we find the step that leaks most."
+   ],
+   "items": [
+    {
+     "title": "They arrive",
+     "text": "The page is slow, or it does not match the ad or search that brought them."
+    },
+    {
+     "title": "They look",
+     "text": "Within a few seconds they cannot tell what you do or whether it is for them."
+    },
+    {
+     "title": "They compare",
+     "text": "No prices, no proof, no clear difference from the next tab."
+    },
+    {
+     "title": "They act",
+     "text": "The form asks nine questions, or checkout fails on a phone."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Digital experience services",
+   "items": [
+    {
+     "title": "Website design and development",
+     "href": "/services/websites",
+     "text": "For companies whose site has to earn trust and enquiries."
+    },
+    {
+     "title": "Redesign and migration",
+     "href": "/services/website-redesign",
+     "text": "Moving or rebuilding without losing traffic you already have."
+    },
+    {
+     "title": "Ecommerce development",
+     "href": "/services/ecommerce",
+     "text": "Stores that match how you stock, price and ship."
+    },
+    {
+     "title": "UI/UX and product design",
+     "href": "/services/ui-ux-design",
+     "text": "Working out the flow before anyone writes code."
+    },
+    {
+     "title": "Brand identity",
+     "href": "/services/branding-design",
+     "text": "When the business has outgrown how it looks."
+    },
+    {
+     "title": "Maintenance and support",
+     "href": "/services/maintenance-support",
+     "text": "Keeping the site patched, backed up and improving."
+    }
+   ]
+  },
+  {
+   "type": "approach",
+   "title": "How we plan and build digital experiences",
+   "intro": [
+    "Every project has different users, goals and technical needs. We understand these before deciding how it should look."
+   ],
+   "items": [
+    {
+     "title": "Understand before designing",
+     "text": "We look at your objectives, audience, existing platform and user behaviour first."
+    },
+    {
+     "title": "Structure the experience",
+     "text": "We organize information, navigation and journeys so people know what to do next."
+    },
+    {
+     "title": "Design for real use",
+     "text": "Interfaces that balance consistency, usability and accessibility on every device."
+    },
+    {
+     "title": "Build for performance and change",
+     "text": "Reliable sites that stay practical to manage and improve as you evolve."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How we choose the right platform",
+   "intro": [
+    "Clients often arrive asking for a platform by name. We ask who will edit the site, how often, and what it has to connect to. After that the choice is usually obvious. A content-heavy site with a busy marketing team may suit [WordPress](/services/wordpress). A growing retailer may be better on [Shopify](/services/shopify). A product with content in several channels may need a headless setup with [Strapi](/services/strapi) or [Sanity](/services/sanity). Picking the tool first tends to shape the business around the tool."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What a finished website includes",
+   "tap": true,
+   "list": [
+    "Every page has one job and one next step",
+    "Text is easy to read on a basic phone outdoors",
+    "Editors can change content without calling a developer",
+    "Pages work with a keyboard and a screen reader",
+    "Load time is measured on real devices, not only in a lab score",
+    "Analytics record the actions that matter before launch day"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing between a new site, a redesign and improvement work",
+   "head": [
+    "Your situation",
+    "Sensible first step"
+   ],
+   "rows": [
+    [
+     "No site, or one that no longer represents the business",
+     "New website"
+    ],
+    [
+     "Good traffic, poor enquiries",
+     "[Conversion review](/services/conversion-optimization)"
+    ],
+    [
+     "Old platform, risky to touch",
+     "Redesign and migration"
+    ],
+    [
+     "Selling online, juggling plugins",
+     "Ecommerce development"
+    ],
+    [
+     "Unsure what is wrong",
+     "[Digital presence check](/intelligence/digital-presence)"
+    ]
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Selected website projects",
+   "intro": [
+    "A selection of websites and digital platforms we’ve designed and developed."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Digital experience questions",
+   "faqs": [
+    {
+     "question": "What does digital experience mean?",
+     "answer": "It is everything a person goes through when they deal with your business on a screen: finding you, reading, comparing, buying and getting help later. A website is one part of it."
+    },
+    {
+     "question": "Do you design and develop, or only one?",
+     "answer": "Both. The designer and the developer review the work together, which avoids layouts that look good in a file and fail in a browser."
+    },
+    {
+     "question": "Can you improve our current site instead of replacing it?",
+     "answer": "Often, yes. If the foundation is sound, targeted fixes cost less and carry less risk than a rebuild."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Review your digital experience with us",
+  "text": "Share the address of your site and the result it should produce. We will tell you whether the issue is design, content, speed or traffic.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "See Website Projects",
+  "href": "/work"
+ },
+ "seo": {
+  "title": "Website & Digital Experience Company | Devwings",
+  "description": "Websites, ecommerce and interface design treated as one system. See how Devwings plans digital experiences that are clear, fast and easy to run.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/digital-experience#page",
+   "url": "https://devwings.com/digital-experience",
+   "name": "Website & Digital Experience Company | Devwings",
+   "description": "Websites, ecommerce and interface design treated as one system. See how Devwings plans digital experiences that are clear, fast and easy to run.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/digital-experience#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/digital-experience#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/digital-experience#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/digital-experience#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/digital-experience#service",
+   "name": "Digital Experience Systems",
+   "serviceType": "digital experience company",
+   "description": "Websites, ecommerce and interface design treated as one system. See how Devwings plans digital experiences that are clear, fast and easy to run.",
+   "url": "https://devwings.com/digital-experience",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

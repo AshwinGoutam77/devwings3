@@ -1,0 +1,296 @@
+{
+ "path": "/services/ai-development",
+ "name": "Custom AI Application Development",
+ "label": "Custom AI application development",
+ "h1": "Custom AI development services, from proof of concept to live product",
+ "intro": "Some AI ideas work with the data you already have, and some do not. We test feasibility first, so you know what you are funding before the full build.",
+ "cta": "Discuss an AI Product",
+ "answer": {
+  "q": "What are custom AI development services?",
+  "a": "Custom AI development services design and build software that uses machine learning or language models for a specific business need. The work includes checking feasibility, preparing data, choosing or training a model, building the application around it, testing accuracy and monitoring results after launch."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What custom AI development includes",
+   "intro": [
+    "The model is often the smallest part. Around it sit data pipelines, screens, permissions, cost limits, error handling and a way for people to correct mistakes. Leaving those out is how a good demonstration becomes a product people do not trust.",
+    "We prove the idea with your own examples first, then build the application in stages. At each step you see accuracy on real cases, the cost of running it and the kinds of mistakes it still makes. You decide whether that is good enough for the job."
+   ],
+   "list": [
+    "Feasibility test on a sample of your own data",
+    "Model choice based on accuracy, cost and privacy",
+    "Application, API and admin tools around the model",
+    "Monitoring for quality, cost and changes over time"
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A model that helps people sort and decide",
+   "label": "Sample project",
+   "art": "GrowingProduct",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A team checks hundreds of records by hand each week. Most are routine, and the unusual ones get missed."
+    },
+    {
+     "title": "What we do",
+     "text": "We test with real past data first. If it works, we build a tool that sorts the routine cases and sends the unclear ones to a person."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A feasibility report, a working tool and a way to measure its accuracy over time."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our feasibility stage",
+   "items": [
+    {
+     "title": "Define “good enough”",
+     "text": "Right nine times out of ten? Is that acceptable to your users?"
+    },
+    {
+     "title": "Look at the data",
+     "text": "Quantity, quality, permission to use it, and gaps."
+    },
+    {
+     "title": "Try the simple version",
+     "text": "An existing model or basic rules. This is the score to beat."
+    },
+    {
+     "title": "Test the real idea",
+     "text": "On examples it hasn’t seen."
+    },
+    {
+     "title": "Decide",
+     "text": "Go, change direction or stop. You get the results in writing either way."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "AI capabilities in plain terms",
+   "items": [
+    {
+     "title": "Computer vision",
+     "text": "Software that reads images: damaged goods, meter readings, shelf gaps, documents."
+    },
+    {
+     "title": "Predictive analytics",
+     "text": "Likely demand, late payments, equipment wear or customers about to leave."
+    },
+    {
+     "title": "Recommendation engines",
+     "text": "What this person may want next, based on behaviour and stock."
+    },
+    {
+     "title": "Language features",
+     "text": "Summaries, classification, extraction and drafting inside your product."
+    },
+    {
+     "title": "Search that understands meaning",
+     "text": "Results based on intent, not exact words."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Use an existing model or train your own",
+   "head": [
+    "Existing model through an API",
+    "Fine-tuned model",
+    "Trained from scratch"
+   ],
+   "rows": [
+    [
+     "Fastest to start",
+     "Better on your style or labels",
+     "Rarely needed"
+    ],
+    [
+     "Pay per use",
+     "Needs good examples",
+     "Needs large, labelled data"
+    ],
+    [
+     "Most products begin here",
+     "When the API falls short",
+     "When the data is your advantage"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Planning for mistakes",
+   "intro": [
+    "A film suggestion that misses is harmless. A wrong reading on a medical form is not. The cost of an error decides how much testing you need, what the interface must show, and whether a person has to confirm the result. We settle this before choosing any technique."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What the finished product includes",
+   "tap": true,
+   "list": [
+    "Confidence shown where it helps the user decide",
+    "A way to correct the system, with corrections saved",
+    "Fallback behaviour when the model is slow or unavailable",
+    "Cost limits, so a busy day doesn’t bring a shocking bill",
+    "Monitoring that spots falling accuracy"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When custom AI is worth building",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The product isn’t possible without prediction or understanding",
+    "You hold data others don’t",
+    "Users will forgive the odd miss"
+   ],
+   "other": [
+    "A filter, rule or good search would satisfy people",
+    "You’re adding AI for a funding slide",
+    "The data belongs to someone who hasn’t agreed"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Keep reading",
+   "items": [
+    {
+     "title": "Python and AI engineering",
+     "href": "/technology/python-ai",
+     "text": "The technical side of how we build."
+    },
+    {
+     "title": "AI agents",
+     "href": "/services/ai-agents",
+     "text": "When the software should take steps, not only predict."
+    },
+    {
+     "title": "MVP development",
+     "href": "/services/mvp-development",
+     "text": "Testing the product around the model."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Add AI answers that use your own documents."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "AI development questions",
+   "faqs": [
+    {
+     "question": "How much data do we need?",
+     "answer": "For existing language or vision models, sometimes a few dozen good examples are enough to test. Training your own prediction model usually needs thousands of clean records. Quality matters more than volume."
+    },
+    {
+     "question": "How accurate will it be?",
+     "answer": "Nobody can say before testing on your data. That is the reason for the feasibility stage."
+    },
+    {
+     "question": "Who owns the model?",
+     "answer": "You own the code, prompts, data and any model trained for you. Third-party models remain under their provider’s licence, which we explain up front."
+    },
+    {
+     "question": "How long does it take to build an AI application?",
+     "answer": "A feasibility test often takes two to four weeks. A first working version commonly needs another two to four months, depending on data quality and integrations. We don’t start the second stage until the first gives a clear answer."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your AI product",
+  "text": "Tell us the decision the AI should make and the data you hold today. We will explain what a feasibility stage would prove.",
+  "button": "Discuss an AI Product"
+ },
+ "second": {
+  "label": "See Python & AI Engineering",
+  "href": "/technology/python-ai"
+ },
+ "seo": {
+  "title": "Custom AI Application Development | Devwings",
+  "description": "Custom AI development for products that predict, recognise or recommend. We test feasibility on your data before anyone commits to a full build.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/ai-development#page",
+   "url": "https://devwings.com/services/ai-development",
+   "name": "Custom AI Application Development | Devwings",
+   "description": "Custom AI development for products that predict, recognise or recommend. We test feasibility on your data before anyone commits to a full build.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/ai-development#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/ai-development#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/ai-development#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/ai-development#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI & Automation Systems",
+     "item": "https://devwings.com/ai-automation"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Custom AI Application Development",
+     "item": "https://devwings.com/services/ai-development"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/ai-development#service",
+   "name": "Custom AI Application Development",
+   "serviceType": "custom AI development services",
+   "description": "Custom AI development for products that predict, recognise or recommend. We test feasibility on your data before anyone commits to a full build.",
+   "url": "https://devwings.com/services/ai-development",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

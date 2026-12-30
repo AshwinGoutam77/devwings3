@@ -1,0 +1,279 @@
+{
+ "path": "/technology/nextjs",
+ "name": "Next.js Engineering",
+ "label": "Next.js engineering",
+ "h1": "Next.js development services for fast, search-friendly websites",
+ "intro": "Next.js can deliver finished pages quickly to visitors and search engines. We use it for websites and products where speed, search visibility and rich features all matter.",
+ "cta": "Discuss Technical Requirements",
+ "answer": {
+  "q": "What are Next.js development services?",
+  "a": "Next.js development services build websites and web apps with Next.js, a React framework that can prepare pages on the server. This helps pages load quickly and lets search engines read them easily. Services include new builds, migrations, CMS connections, performance and hosting."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Next.js development covers",
+   "intro": [
+    "We choose Next.js when a site must be quick, easy to find and connected to several sources of content or data. Marketing sites with a headless CMS, large catalogues and customer-facing web apps are typical examples.",
+    "For each page type we decide how it is prepared: in advance, on request or refreshed on a schedule. Writing that decision down prevents the usual complaint, which is a page showing yesterday’s price because nobody knew it was cached."
+   ],
+   "list": [
+    "Marketing sites, catalogues and web applications",
+    "Connections to WordPress, Sanity, Strapi or your API",
+    "Speed work against Core Web Vitals targets",
+    "Hosting on Vercel, your cloud or your own server"
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A content site that loads quickly and ranks",
+   "label": "Sample project",
+   "art": "Scale",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A website looks modern, but search engines see an almost empty page and visitors wait for it to load."
+    },
+    {
+     "title": "What we do",
+     "text": "We rebuild it with Next.js, choose how each page is prepared and check that the text is present without scripts."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A fast site, a release checklist and speed measured on real phones."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How Next.js prepares a page",
+   "intro": [
+    "One site can use all four, page by page."
+   ],
+   "head": [
+    "Method",
+    "Plain meaning",
+    "Use for"
+   ],
+   "rows": [
+    [
+     "Static (SSG)",
+     "Made once, when you publish",
+     "About, services, articles"
+    ],
+    [
+     "Refreshed (ISR)",
+     "Made once, then renewed on a schedule or on edit",
+     "Product pages, listings"
+    ],
+    [
+     "Per request (SSR)",
+     "Made fresh for each visit",
+     "Search results, personal pages"
+    ],
+    [
+     "In the browser (CSR)",
+     "Built on the visitor’s device",
+     "Tools behind a login"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Projects that suit Next.js",
+   "items": [
+    {
+     "title": "Marketing sites with interactive parts",
+     "text": "Calculators, finders and configurators."
+    },
+    {
+     "title": "Content sites on a headless CMS",
+     "text": "With [Sanity](/services/sanity) or [Strapi](/services/strapi)."
+    },
+    {
+     "title": "Storefronts",
+     "text": "Where speed affects sales."
+    },
+    {
+     "title": "SaaS front ends",
+     "text": "Public pages and product in one codebase."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why caching needs careful planning",
+   "intro": [
+    "An editor updates a price, and the old one stays on the site. Everybody blames the CMS. In truth nobody decided how long that page should be remembered. We write a caching plan early: what is stored, for how long, and what clears it. One page of notes prevents months of confusion."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What we check before release",
+   "tap": true,
+   "list": [
+    "The main text is present in the HTML, without scripts",
+    "Images have sizes, so nothing jumps",
+    "Only interactive parts send code to the browser",
+    "Every page has its own title, description and canonical address",
+    "The site works on hosting you’re happy to pay for"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Moving a website to Next.js",
+   "items": [
+    {
+     "title": "Measure the current site"
+    },
+    {
+     "title": "Match every URL"
+    },
+    {
+     "title": "Rebuild templates, not pages"
+    },
+    {
+     "title": "Run both and compare"
+    },
+    {
+     "title": "Switch, then watch search data for a month"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The performance targets we work towards",
+   "head": [
+    "Measure",
+    "What it tells you",
+    "Google’s “good” level"
+   ],
+   "rows": [
+    [
+     "Largest Contentful Paint",
+     "How soon the main content appears",
+     "2.5 seconds or less"
+    ],
+    [
+     "Interaction to Next Paint",
+     "How quickly the page reacts",
+     "200 milliseconds or less"
+    ],
+    [
+     "Cumulative Layout Shift",
+     "Whether things jump around",
+     "0.1 or less"
+    ]
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Choosing between options",
+   "items": [
+    {
+     "title": "React engineering",
+     "href": "/technology/react",
+     "text": "For tools behind a login."
+    },
+    {
+     "title": "Headless WordPress",
+     "href": "/services/headless-wordpress",
+     "text": "Keep your editor and change the front end."
+    },
+    {
+     "title": "Website design and development",
+     "href": "/services/websites",
+     "text": "When you need the whole project handled."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What shapes a budget and how to reduce it."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Next.js questions",
+   "faqs": [
+    {
+     "question": "Is Next.js good for SEO?",
+     "answer": "Yes, because pages can arrive complete. It makes good SEO possible; content and structure still have to be right."
+    },
+    {
+     "question": "Do we have to host on Vercel?",
+     "answer": "No. Next.js runs on other platforms and your own servers. Some features need extra setup outside Vercel, so we check that first."
+    },
+    {
+     "question": "How long does a Next.js migration take?",
+     "answer": "Small sites can move in four to eight weeks. Larger ones are better moved section by section, with redirects and checks at each step."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your Next.js project",
+  "text": "Send the site address and your main concern: speed, search or editing. We will reply with where we would look first.",
+  "button": "Discuss Technical Requirements"
+ },
+ "second": {
+  "label": "See Headless WordPress",
+  "href": "/services/headless-wordpress"
+ },
+ "seo": {
+  "title": "Next.js Development Services for Fast Websites | Devwings",
+  "description": "Next.js development for public sites and products that must load quickly and be found. Rendering choices, caching and hosting explained in plain terms.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/technology/nextjs#page",
+   "url": "https://devwings.com/technology/nextjs",
+   "name": "Next.js Development Services for Fast Websites | Devwings",
+   "description": "Next.js development for public sites and products that must load quickly and be found. Rendering choices, caching and hosting explained in plain terms.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/technology/nextjs#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/technology/nextjs#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology approach",
+     "item": "https://devwings.com/technology"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Next.js Engineering",
+     "item": "https://devwings.com/technology/nextjs"
+    }
+   ]
+  }
+ ]
+}

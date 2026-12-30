@@ -1,0 +1,187 @@
+{
+ "path": "/intelligence/ai-opportunity",
+ "name": "AI Opportunity Intelligence",
+ "label": "AI opportunity assessment",
+ "h1": "AI readiness assessment: is your task ready for AI?",
+ "intro": "Choose one task that takes too much of your team’s time and answer eight questions about it. You will see whether it suits AI, simple automation or a process change.",
+ "cta": "Request an AI Strategy Session",
+ "sections": [
+  {
+   "type": "assessment",
+   "title": "Test one workflow",
+   "items": [
+    {
+     "title": "Does this task happen at least several times a week?",
+     "text": "Rare tasks seldom repay the effort. Choose something more frequent first.",
+     "href": "/services/business-automation"
+    },
+    {
+     "title": "Could you explain it to a new colleague in one page?",
+     "text": "Write that page first. If people disagree about the steps, automation will only speed up the disagreement.",
+     "href": "/process"
+    },
+    {
+     "title": "Is the information it needs already digital?",
+     "text": "Capture comes first. A simple form or scan step may bring most of the benefit.",
+     "href": "/services/custom-software"
+    },
+    {
+     "title": "Do the systems involved allow connections or exports?",
+     "text": "Check this with each vendor. It affects cost more than the AI does.",
+     "href": "/solutions/system-integration"
+    },
+    {
+     "title": "Does part of the task involve reading, sorting or summarising text?",
+     "text": "If not, ordinary automation is cheaper and more reliable than AI.",
+     "href": "/services/business-automation"
+    },
+    {
+     "title": "Would a mistake be easy to notice and undo?",
+     "text": "Keep a person approving every result until you have evidence it’s safe.",
+     "href": "/services/ai-agents"
+    },
+    {
+     "title": "Do you have past examples with correct outcomes?",
+     "text": "Start saving them now. Fifty good examples make testing possible.",
+     "href": "/services/ai-development"
+    },
+    {
+     "title": "Is there one person who would own the result?",
+     "text": "Name an owner before starting. Systems without one tend to be abandoned.",
+     "href": "/engagement-models"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "What makes a task ready for AI",
+   "intro": [
+    "The best candidates are frequent, repetitive and easy to check. Reading incoming emails and sorting them is a good example. A person can tell at a glance whether the result is right, and a mistake costs a minute, not a customer.",
+    "Poor candidates are rare, high-stakes or based on knowledge nobody has written down. The eight questions look for exactly these points. They also ask about access and privacy, since those stop more AI projects than technology does."
+   ],
+   "list": [
+    "How often the task happens and how long it takes",
+    "Whether the information exists in a readable form",
+    "How easily a person can check the answer",
+    "What a mistake would cost, and who would notice"
+   ],
+   "photo": "/images/technology-philosophy.webp"
+  },
+  {
+   "type": "text",
+   "title": "How to read your result",
+   "intro": [
+    "Mostly “yes” means you have a good first candidate, and a small pilot makes sense. A mixture means something needs preparing, and the list shows what. Mostly “no” isn’t failure. It has saved you a project that would have struggled. Pick another task and run it again."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Tasks people often test first",
+   "list": [
+    "Sorting and routing incoming enquiries",
+    "Pulling figures from supplier invoices",
+    "Answering repeated internal questions"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What to do after the assessment",
+   "head": [
+    "Your result",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Ready",
+     "A pilot with one team and clear limits"
+    ],
+    [
+     "Nearly",
+     "Fix the gaps, then retest in a month"
+    ],
+    [
+     "Not a fit for AI",
+     "Workflow automation or leave as it is"
+    ]
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About this assessment",
+   "faqs": [
+    {
+     "question": "Does it calculate return on investment?",
+     "answer": "No. A fair figure needs your volumes, costs and error rates. We work that out together in a session."
+    },
+    {
+     "question": "What data do we need before starting?",
+     "answer": "Twenty to fifty real examples with the correct result are enough for a first test. Remove personal details you don’t need, and get permission before sharing customer information with any tool."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Request an AI strategy session",
+  "text": "Bring the task you tested. We will check the result with you and suggest a small first trial.",
+  "button": "Request an AI Strategy Session"
+ },
+ "second": {
+  "label": "See Workflow Automation",
+  "href": "/services/business-automation"
+ },
+ "seo": {
+  "title": "AI Readiness & Opportunity Assessment | Devwings",
+  "description": "AI readiness assessment for one workflow at a time. Eight questions show whether to automate it, tidy it up first or leave it alone.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/ai-opportunity#page",
+   "url": "https://devwings.com/intelligence/ai-opportunity",
+   "name": "AI Readiness & Opportunity Assessment | Devwings",
+   "description": "AI readiness assessment for one workflow at a time. Eight questions show whether to automate it, tidy it up first or leave it alone.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/ai-opportunity#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/ai-opportunity#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI Opportunity Intelligence",
+     "item": "https://devwings.com/intelligence/ai-opportunity"
+    }
+   ]
+  }
+ ]
+}

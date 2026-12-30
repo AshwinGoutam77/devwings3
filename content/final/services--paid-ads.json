@@ -1,0 +1,300 @@
+{
+ "path": "/services/paid-ads",
+ "name": "Paid Advertising & PPC",
+ "label": "Paid advertising and PPC",
+ "h1": "PPC management services for Google, Meta and LinkedIn ads",
+ "intro": "Paid advertising can test an offer quickly, and it can waste a budget just as quickly. We agree the limits and the numbers before we spend.",
+ "cta": "Discuss Paid Growth",
+ "answer": {
+  "q": "What are PPC management services?",
+  "a": "PPC management services plan, run and improve paid advertising on platforms such as Google, Meta and LinkedIn. The work includes keyword and audience research, ad writing, landing pages, bidding, tracking and regular reporting. The aim is a predictable cost for each customer or enquiry."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our PPC management covers",
+   "intro": [
+    "Good campaigns are mostly preparation. We check that tracking records real enquiries, that the landing page keeps the promise made in the ad, and that you can profit at the expected cost. If one of those is missing, we fix it before spending.",
+    "Then we launch small, learn which searches and audiences respond, and move the budget towards them. You see the search terms, the spend and the results in your own account, along with a short note on what we changed and why."
+   ],
+   "list": [
+    "Account review or a clean setup in your name",
+    "Ad copy and landing pages that say the same thing",
+    "Conversion tracking for calls, forms and sales",
+    "Weekly checks and a monthly decision meeting"
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "Search campaigns tied to real sales",
+   "label": "Sample project",
+   "art": "Audience",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Ads bring clicks and form fills, but the sales team says most of the leads are not a fit."
+    },
+    {
+     "title": "What we do",
+     "text": "We connect the campaign to sales records, remove the searches that waste money and rebuild around cost per sale."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "An ad account in the client’s own name, with tracking that anyone can check."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The calculation behind every campaign",
+   "items": [
+    {
+     "title": "Take your average sale",
+     "text": "Say 10,000."
+    },
+    {
+     "title": "Keep only the margin",
+     "text": "At 40 percent, that leaves 4,000."
+    },
+    {
+     "title": "Decide what you can give up",
+     "text": "If you can spend half the margin to win a customer, your limit is 2,000."
+    },
+    {
+     "title": "Work back to the click",
+     "text": "If 1 in 50 clicks buys, each click can cost up to 40."
+    },
+    {
+     "title": "Compare with reality",
+     "text": "If clicks cost 90, change the offer or the page before you advertise."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Where we run campaigns",
+   "items": [
+    {
+     "title": "Google Search",
+     "text": "For people already looking. Usually the best place to start."
+    },
+    {
+     "title": "Shopping and product ads",
+     "text": "For stores with clean product data and clear prices."
+    },
+    {
+     "title": "Meta ads",
+     "text": "For products people discover, not search for."
+    },
+    {
+     "title": "LinkedIn",
+     "text": "For high-value B2B, where one deal pays for a lot of expensive clicks."
+    },
+    {
+     "title": "Remarketing",
+     "text": "A gentle reminder, capped so it doesn’t follow people for a month."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "You own the advertising account",
+   "intro": [
+    "Campaigns run in your ad accounts, under your billing, with full access for you. If we part ways, the history, audiences and learning stay with you. Ask any provider about this before signing. Some will hesitate."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Wasted spend we check for first",
+   "tap": true,
+   "list": [
+    "Broad keywords matching job seekers and students",
+    "Ads sending everyone to the homepage",
+    "Two platforms claiming credit for the same sale",
+    "Conversions that count page views, not enquiries",
+    "Campaigns nobody has opened since last quarter"
+   ],
+   "negative": true
+  },
+  {
+   "type": "table",
+   "title": "What to test, and in what order",
+   "head": [
+    "Stage",
+    "Goal",
+    "Move on when"
+   ],
+   "rows": [
+    [
+     "Prove",
+     "Does anyone convert at all?",
+     "You have a repeatable first result"
+    ],
+    [
+     "Trim",
+     "Remove searches and audiences that waste money",
+     "Cost per customer stays under the limit"
+    ],
+    [
+     "Grow",
+     "Raise budget in small steps",
+     "Cost holds as spend rises"
+    ]
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When paid advertising makes sense",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You know your margin and close rate",
+    "The page has converted at least some visitors before",
+    "You can respond to a lead the same day"
+   ],
+   "other": [
+    "Tracking is broken and nobody knows what sold",
+    "The offer hasn’t been sold to anyone yet",
+    "You plan to stop after two weeks"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why ads get clicks but no enquiries",
+   "intro": [
+    "Check these in order. Does the page repeat the promise made in the ad? Does tracking actually record an enquiry? Look at the real search terms: are they buyers? Is the offer clear without scrolling? Did someone reply to the last five leads within an hour? The answer is often on the page or in the follow-up, and not in the ad account."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Works better with",
+   "items": [
+    {
+     "title": "Conversion optimization",
+     "href": "/services/conversion-optimization",
+     "text": "A better page lowers the cost of every click."
+    },
+    {
+     "title": "SEO and AI search",
+     "href": "/services/seo-ai-search",
+     "text": "Build demand you don’t pay for per visit."
+    },
+    {
+     "title": "Ecommerce growth review",
+     "href": "/intelligence/ecommerce-growth",
+     "text": "Check the economics of a store first."
+    },
+    {
+     "title": "SEO and performance growth",
+     "href": "/seo-performance-growth",
+     "text": "How organic search and paid campaigns work together."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "PPC questions",
+   "faqs": [
+    {
+     "question": "How much should we spend on Google Ads to start?",
+     "answer": "Enough to learn something. As a guide, budget for at least 50 to 100 clicks on your most important keyword group before judging it."
+    },
+    {
+     "question": "How is ad management charged?",
+     "answer": "Management is separate from the ad spend you pay to the platform. We prefer a fixed fee linked to workload, so we have no reason to push your spend up."
+    },
+    {
+     "question": "How quickly do ads work?",
+     "answer": "Traffic starts on day one. Reliable conclusions take a few weeks, because platforms need data and so do we."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your advertising goals",
+  "text": "Tell us what a customer is worth and what you spend today. We will say if ads are the right next step.",
+  "button": "Discuss Paid Growth"
+ },
+ "second": {
+  "label": "See SEO & AI Search",
+  "href": "/services/seo-ai-search"
+ },
+ "seo": {
+  "title": "PPC & Paid Advertising Management | Devwings",
+  "description": "PPC management for Google, Meta and LinkedIn that starts with unit economics. Know what a customer can cost before you spend, and see where money goes.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/paid-ads#page",
+   "url": "https://devwings.com/services/paid-ads",
+   "name": "PPC & Paid Advertising Management | Devwings",
+   "description": "PPC management for Google, Meta and LinkedIn that starts with unit economics. Know what a customer can cost before you spend, and see where money goes.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/paid-ads#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/paid-ads#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/paid-ads#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/paid-ads#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO & Performance Growth",
+     "item": "https://devwings.com/seo-performance-growth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Paid Advertising & PPC",
+     "item": "https://devwings.com/services/paid-ads"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/paid-ads#service",
+   "name": "Paid Advertising & PPC",
+   "serviceType": "PPC management services",
+   "description": "PPC management for Google, Meta and LinkedIn that starts with unit economics. Know what a customer can cost before you spend, and see where money goes.",
+   "url": "https://devwings.com/services/paid-ads",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

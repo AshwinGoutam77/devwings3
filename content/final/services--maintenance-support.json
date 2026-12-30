@@ -1,0 +1,274 @@
+{
+ "path": "/services/maintenance-support",
+ "name": "Website Maintenance & Support",
+ "label": "Maintenance and support",
+ "h1": "Website maintenance services and ongoing software support",
+ "intro": "Websites and apps age. Plugins fall behind, certificates expire, forms stop sending. We look after them on a schedule, fix what breaks and keep improving the parts that earn.",
+ "cta": "Discuss Website Support",
+ "answer": {
+  "q": "What are website maintenance services?",
+  "a": "Website maintenance services keep a site secure, working and up to date. They include software updates, backups, security checks, uptime monitoring, broken form and link checks, small content changes and advice on improvements. Most providers charge a monthly fee."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our maintenance service looks after",
+   "intro": [
+    "Most website problems go unnoticed at first. A form stops sending. A plugin update hides a button on phones. A certificate expires on a Sunday. The business often finds out only when a customer mentions it, and most customers do not.",
+    "We check for these things on a schedule, fix them and tell you what we did in a short monthly note. When there is time left in your plan, we use it to improve the pages that bring enquiries instead of letting the hours expire."
+   ],
+   "list": [
+    "Updates tested on a copy before they touch the live site",
+    "Backups that we restore on purpose, to prove they work",
+    "Uptime, form and payment checks",
+    "A monthly report written for people, not machines"
+   ],
+   "photo": "/images/businesses-brands-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A website kept healthy month after month",
+   "label": "Sample project",
+   "art": "Calendar",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A business site has not been updated for a year. Backups may exist, but nobody has tested one."
+    },
+    {
+     "title": "What we do",
+     "text": "We bring it up to date on a test copy, check that a backup restores, and then keep to a monthly routine."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A monthly note of what was done, what was found and what needs a decision."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Our maintenance schedule",
+   "head": [
+    "Rhythm",
+    "What we do"
+   ],
+   "rows": [
+    [
+     "Always on",
+     "Uptime, certificate and error monitoring"
+    ],
+    [
+     "Daily",
+     "Backups, stored away from the live server"
+    ],
+    [
+     "Monthly",
+     "Updates tested on a copy, then applied. Forms and checkout tested by hand"
+    ],
+    [
+     "Quarterly",
+     "Speed, security and access review. A backup restored to prove it works"
+    ],
+    [
+     "Yearly",
+     "Bigger upgrades, licence renewals, a look at whether the platform still fits"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "How we prioritise support requests",
+   "intro": [
+    "So that everyone agrees before something goes wrong."
+   ],
+   "items": [
+    {
+     "title": "Urgent",
+     "text": "The site is down, people can’t pay, or data is at risk."
+    },
+    {
+     "title": "Important",
+     "text": "A key feature is broken but there is a way around it."
+    },
+    {
+     "title": "Planned",
+     "text": "Content changes, small features and tidying up."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Included in a typical plan",
+   "list": [
+    "Core, theme, plugin and dependency updates",
+    "Security patches and access checks",
+    "Broken link and form testing",
+    "A set number of hours for small improvements",
+    "A short monthly note: what changed, what we noticed, what we suggest"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Not included in the plan",
+   "list": [
+    "New features that need design and planning",
+    "Third-party outages we can’t control",
+    "Recovering accounts registered in someone else’s name",
+    "Content writing, unless we agree it"
+   ],
+   "negative": true
+  },
+  {
+   "type": "text",
+   "title": "Support for websites we did not build",
+   "intro": [
+    "We start with a health check: versions, backups, access, hosting, known faults. If the site is sound, the plan begins. If it is fragile, we tell you what to repair first. A site in serious trouble belongs in [project recovery](/services/project-recovery)."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How to move your support to us",
+   "items": [
+    {
+     "title": "Health check",
+     "text": "What you have, in writing."
+    },
+    {
+     "title": "Access and backup",
+     "text": "Everything under your ownership before anything changes."
+    },
+    {
+     "title": "First month",
+     "text": "Close the urgent gaps."
+    },
+    {
+     "title": "Routine",
+     "text": "The calendar above, with one named contact."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "WooCommerce development",
+     "href": "/services/woocommerce",
+     "text": "Stores where updates need extra care."
+    },
+    {
+     "title": "Conversion optimization",
+     "href": "/services/conversion-optimization",
+     "text": "Put your monthly improvement hours to good use."
+    },
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "How we handle access to your systems."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Maintenance questions",
+   "faqs": [
+    {
+     "question": "What does maintenance cost?",
+     "answer": "It depends on the platform, how much custom code there is, and how fast you need a response. A brochure site costs far less to look after than a busy store."
+    },
+    {
+     "question": "Can we cancel?",
+     "answer": "Yes, under the notice period in your agreement. You keep all access, backups and documentation."
+    },
+    {
+     "question": "What happens if my website goes down?",
+     "answer": "Monitoring alerts us, we look for the cause and restore service, using a backup if needed. You hear from us while it is happening, and afterwards you get a plain explanation and the step that prevents it next time."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss support for your website",
+  "text": "Tell us the platform, who looks after it today and what worries you most. We will suggest a suitable level of cover.",
+  "button": "Discuss Website Support"
+ },
+ "second": {
+  "label": "See Project Recovery",
+  "href": "/services/project-recovery"
+ },
+ "seo": {
+  "title": "Website Maintenance & Support Services | Devwings",
+  "description": "Website maintenance services with updates, backups, monitoring and small improvements each month. Clear scope, clear limits and a person who knows your site.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/maintenance-support#page",
+   "url": "https://devwings.com/services/maintenance-support",
+   "name": "Website Maintenance & Support Services | Devwings",
+   "description": "Website maintenance services with updates, backups, monitoring and small improvements each month. Clear scope, clear limits and a person who knows your site.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/maintenance-support#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/maintenance-support#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/maintenance-support#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/maintenance-support#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Website Maintenance & Support",
+     "item": "https://devwings.com/services/maintenance-support"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/maintenance-support#service",
+   "name": "Website Maintenance & Support",
+   "serviceType": "website maintenance services",
+   "description": "Website maintenance services with updates, backups, monitoring and small improvements each month. Clear scope, clear limits and a person who knows your site.",
+   "url": "https://devwings.com/services/maintenance-support",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

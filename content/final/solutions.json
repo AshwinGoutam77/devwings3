@@ -1,0 +1,262 @@
+{
+ "path": "/solutions",
+ "name": "Solutions Overview",
+ "label": "Solutions",
+ "h1": "Business technology solutions for everyday operating problems",
+ "intro": "You do not need to know whether the answer is a portal, an integration or a dashboard. Tell us what slows your business down and we will work out the right solution with you.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "What are business technology solutions?",
+  "a": "Business technology solutions combine software, integrations, automation and support to solve a specific operating problem. Examples include a customer portal that cuts support calls, a link between CRM and accounts, or a dashboard that replaces weekly spreadsheets. The starting point is the problem, not the product."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we choose the right solution",
+   "intro": [
+    "Problems rarely arrive with neat labels. “We need an app” might mean customers can’t track orders. “Our CRM is useless” might mean nobody agreed what a lead is. We trace the complaint back to the step where work slows down, and fix that step.",
+    "Often the answer uses tools you already pay for, connected properly. Sometimes it takes a small custom system. We compare the options in plain terms: what it costs, how long it takes, what could go wrong and what happens if you do nothing."
+   ],
+   "list": [
+    "A short review of the process and systems involved",
+    "Two or three options, including a low-cost one",
+    "A phased plan, so the first benefit arrives early",
+    "One team for design, build, integration and support"
+   ],
+   "photo": "/images/startups-founders-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "cards",
+   "title": "Digital platforms and commerce",
+   "intro": [
+    "When customers, partners or sellers need a place to do business with you."
+   ],
+   "items": [
+    {
+     "title": "Business portals",
+     "href": "/solutions/business-portals",
+     "text": "“Customers email us for things they could look up themselves.”"
+    },
+    {
+     "title": "Marketplaces",
+     "href": "/solutions/marketplace-development",
+     "text": "“We want to connect buyers and sellers and take a share.”"
+    },
+    {
+     "title": "Ecommerce",
+     "href": "/services/ecommerce",
+     "text": "“Our store and our warehouse disagree.”"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Business applications and integrations",
+   "intro": [
+    "When the systems you have won’t cooperate."
+   ],
+   "items": [
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "“Sales types it, then accounts types it again.”"
+    },
+    {
+     "title": "Legacy modernization",
+     "href": "/solutions/legacy-modernization",
+     "text": "“We’re afraid to switch it off and afraid to touch it.”"
+    },
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "“The real system is a spreadsheet.”"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Business automation and AI",
+   "intro": [
+    "When people are doing work a machine should do."
+   ],
+   "items": [
+    {
+     "title": "Data dashboards",
+     "href": "/solutions/data-dashboards",
+     "text": "“Every department has a different number.”"
+    },
+    {
+     "title": "Workflow automation",
+     "href": "/services/business-automation",
+     "text": "“It gets stuck waiting for one person.”"
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "“Only one colleague knows the answer.”"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Visibility and growth",
+   "intro": [
+    "When a good business is not presented or found as well as it should be."
+   ],
+   "items": [
+    {
+     "title": "Website redesign",
+     "href": "/services/website-redesign",
+     "text": "“We send people to LinkedIn because the site embarrasses us.”"
+    },
+    {
+     "title": "SEO and AI search",
+     "href": "/services/seo-ai-search",
+     "text": "“ChatGPT recommends our competitor.”"
+    },
+    {
+     "title": "Paid advertising",
+     "href": "/services/paid-ads",
+     "text": "“We spend on ads without knowing what works.”"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Where to start when several problems overlap",
+   "items": [
+    {
+     "title": "List them",
+     "text": "All of them, however small."
+    },
+    {
+     "title": "Find the shared cause",
+     "text": "Four complaints often come from one missing connection."
+    },
+    {
+     "title": "Fix that first",
+     "text": "Then see which problems are left."
+    },
+    {
+     "title": "Plan the rest",
+     "text": "For larger programmes, a [transformation roadmap](/intelligence/digital-transformation) sets the order."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Assessments that help you choose",
+   "items": [
+    {
+     "title": "Devwings Intelligence",
+     "href": "/intelligence",
+     "text": "Guided assessments you can do alone."
+    },
+    {
+     "title": "Industries",
+     "href": "/industries",
+     "text": "See how your sector changes the answer."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Questions about choosing a solution",
+   "faqs": [
+    {
+     "question": "How is a solution different from a service?",
+     "answer": "A service is a skill, such as mobile development. A solution is an answer to a business problem and may use several services together."
+    },
+    {
+     "question": "Can you work with software we already own?",
+     "answer": "That is our preference. Replacing working software is expensive, so we look for ways to connect or extend it first."
+    },
+    {
+     "question": "How do I know which solution my business needs?",
+     "answer": "Write down the task that wastes the most time or loses the most customers, how often it happens and which systems it touches. That is enough for a useful first call. You don’t need a specification."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Describe the problem, not the solution",
+  "text": "Tell us what goes wrong in a normal week. We will suggest the smallest change likely to fix it.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "Browse All Services",
+  "href": "/services"
+ },
+ "seo": {
+  "title": "Business Technology Solutions by Problem | Devwings",
+  "description": "Business technology solutions organised by the problem you have: portals, integrations, old systems, marketplaces, reporting and growth. Start here.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions#page",
+   "url": "https://devwings.com/solutions",
+   "name": "Business Technology Solutions by Problem | Devwings",
+   "description": "Business technology solutions organised by the problem you have: portals, integrations, old systems, marketplaces, reporting and growth. Start here.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions#breadcrumb"
+   },
+   "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Business Portals & Customer Platforms",
+      "url": "https://devwings.com/solutions/business-portals"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "System Integration & API Engineering",
+      "url": "https://devwings.com/solutions/system-integration"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Legacy Software Modernization",
+      "url": "https://devwings.com/solutions/legacy-modernization"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    }
+   ]
+  }
+ ]
+}

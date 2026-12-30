@@ -1,0 +1,203 @@
+{
+ "path": "/intelligence/digital-presence",
+ "name": "Digital Presence Intelligence",
+ "label": "Digital presence assessment",
+ "h1": "Digital presence assessment: how well does your website work for you?",
+ "intro": "Answer eight questions about your website and how people find it. You will see what to look at first, with the reason behind each suggestion.",
+ "cta": "Request a Human Review",
+ "answer": {
+  "q": "How do I audit my own website?",
+  "a": "Look at it as a stranger on a phone. Check that the first screen says what you do and for whom, that proof is easy to find, that pages load quickly and that the contact form works. Then search your main service and see whether you appear."
+ },
+ "sections": [
+  {
+   "type": "assessment",
+   "title": "Check your digital presence",
+   "items": [
+    {
+     "title": "Can a stranger say what you do after five seconds on your homepage?",
+     "text": "Rewrite the first line. Name what you do, for whom, in ordinary words. Everything else depends on this.",
+     "href": "/services/websites"
+    },
+    {
+     "title": "Does your site load comfortably on mobile data, away from Wi-Fi?",
+     "text": "Slow pages lose people before they read anything. Start with images and unused scripts.",
+     "href": "/services/website-redesign"
+    },
+    {
+     "title": "Does every important service have its own page?",
+     "text": "One page listing ten services rarely ranks for any of them. Give each a page and a purpose.",
+     "href": "/services/seo-ai-search"
+    },
+    {
+     "title": "Do AI tools describe your company correctly when you ask about it?",
+     "text": "Inconsistent facts confuse them. Align your site, profiles and directory listings.",
+     "href": "/services/seo-ai-search"
+    },
+    {
+     "title": "Is there real proof near each claim: names, projects, figures with dates?",
+     "text": "Move proof next to the claim it supports. A separate testimonials page is seldom visited.",
+     "href": "/services/websites"
+    },
+    {
+     "title": "Can someone contact you from any page within two taps?",
+     "text": "Add a visible route, and say who replies and when.",
+     "href": "/services/conversion-optimization"
+    },
+    {
+     "title": "Do you know which pages produced last month’s enquiries?",
+     "text": "Fix tracking before spending on marketing, or you’ll be guessing.",
+     "href": "/seo-performance-growth"
+    },
+    {
+     "title": "Has someone checked backups, updates and forms in the past month?",
+     "text": "Quiet failures cost the most. Put them on a calendar.",
+     "href": "/services/maintenance-support"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "What this digital presence check covers",
+   "intro": [
+    "The eight questions follow the path of a new customer. Can they find you? Do they understand what you do? Do they believe it? Is it easy to get in touch? A weak answer early in that path costs more than a weak answer later, so the results are ordered that way.",
+    "You don’t need tools or access to analytics. Open your site on a phone, borrow a colleague who doesn’t work in marketing, and answer honestly. “Partly” is a perfectly good answer."
+   ],
+   "list": [
+    "Clarity of your message on the first screen",
+    "Proof, contact details and trust signals",
+    "Speed and ease of use on a phone",
+    "Visibility in search and in AI assistants"
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "text",
+   "title": "Check what AI assistants say about you",
+   "intro": [
+    "Open two AI tools and ask: “What does [your company] do?” and “Who are the best providers of [your service] in [your city]?” Write down the date and the exact answers. Repeat next week. Answers vary, so look for patterns. If you’re missing, or described wrongly, you’ve found work worth doing."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What a human review adds",
+   "head": [
+    "Your self-check",
+    "Our review"
+   ],
+   "rows": [
+    [
+     "Your impressions",
+     "Crawl, speed and indexing data"
+    ],
+    [
+     "Whether pages exist",
+     "Whether they deserve to rank"
+    ],
+    [
+     "A quick AI question",
+     "A set of buyer questions, recorded over time"
+    ],
+    [
+     "A list",
+     "A plan with effort and order"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "A website trust checklist",
+   "tap": true,
+   "list": [
+    "A real address, phone number and company name",
+    "Names and photos of people customers will deal with",
+    "Dated work, reviews or cases that can be checked",
+    "Clear prices, or an honest note on how pricing works",
+    "A privacy policy that matches what your forms collect",
+    "No broken links, old offers or last year’s notices"
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About this assessment",
+   "faqs": [
+    {
+     "question": "Is this a full website audit?",
+     "answer": "No. It’s a structured self-check that points you towards the most useful area. A full audit uses crawl data, analytics and Search Console, with your permission."
+    },
+    {
+     "question": "How often should I repeat it?",
+     "answer": "Every quarter is sensible, or after any large change to the site."
+    },
+    {
+     "question": "How can I check whether ChatGPT knows my business?",
+     "answer": "Ask it who offers your service in your city, then ask about your company by name. Note what is missing or wrong. Answers vary between sessions, so repeat it a few times before drawing conclusions."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Request a human review",
+  "text": "Send your website address and your results. A person will check them and point out anything the questions missed.",
+  "button": "Request a Human Review"
+ },
+ "second": {
+  "label": "See SEO & AI Search",
+  "href": "/services/seo-ai-search"
+ },
+ "seo": {
+  "title": "Digital Presence & Website Self-Audit | Devwings",
+  "description": "Website audit in eight questions covering search, AI discovery, clarity, trust and conversion. Get a ranked list of what to fix first, instantly.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/digital-presence#page",
+   "url": "https://devwings.com/intelligence/digital-presence",
+   "name": "Digital Presence & Website Self-Audit | Devwings",
+   "description": "Website audit in eight questions covering search, AI discovery, clarity, trust and conversion. Get a ranked list of what to fix first, instantly.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/digital-presence#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/digital-presence#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Presence Intelligence",
+     "item": "https://devwings.com/intelligence/digital-presence"
+    }
+   ]
+  }
+ ]
+}

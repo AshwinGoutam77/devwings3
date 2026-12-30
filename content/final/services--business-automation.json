@@ -1,0 +1,323 @@
+{
+ "path": "/services/business-automation",
+ "name": "Business Workflow Automation",
+ "label": "Business workflow automation",
+ "h1": "Workflow automation services to cut manual data entry",
+ "intro": "Every growing business has a person who moves data from one screen to another. We find those steps, remove them, and make sure somebody is told when a step fails.",
+ "cta": "Assess a Workflow",
+ "answer": {
+  "q": "What are workflow automation services?",
+  "a": "Workflow automation services connect your software so that repeated steps happen without manual work. Examples include sending form enquiries to a CRM, creating invoices from approved orders and alerting a manager when stock is low. The service covers mapping, building, testing and monitoring these flows."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our automation service covers",
+   "intro": [
+    "We sit with the people who do the work and write down every step, including the ones they do from memory. Some steps can simply be removed. What is left is usually a mix of copying, checking and chasing, and that is where automation helps.",
+    "We build the flow with tools you can keep using, add alerts for when something fails, and hand over a plain diagram. Your team should be able to see what runs, when it ran and what to do if it stops."
+   ],
+   "list": [
+    "Process map with time spent on each step",
+    "Flows built in n8n, Zapier, Make or custom code",
+    "Error alerts, retries and a manual fallback",
+    "Documentation and training for whoever owns it"
+   ],
+   "photo": "/images/about-building-products.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An approval process that moves by itself",
+   "label": "Sample project",
+   "art": "Efficiency",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Purchase requests travel by email. People chase each other, and requests disappear when someone is away."
+    },
+    {
+     "title": "What we do",
+     "text": "We agree on the rules, connect the tools already in use and add reminders, a deputy and a full history."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A process anyone can follow, with a clear list of exceptions for people to handle."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How to choose the first process",
+   "intro": [
+    "Score each candidate from 1 to 3. The highest total goes first."
+   ],
+   "head": [
+    "Ask",
+    "1 point",
+    "3 points"
+   ],
+   "rows": [
+    [
+     "How often does it run?",
+     "Monthly",
+     "Many times a day"
+    ],
+    [
+     "How long does it take?",
+     "Seconds",
+     "Half an hour"
+    ],
+    [
+     "How clear are the rules?",
+     "“It depends”",
+     "Can be written on a card"
+    ],
+    [
+     "What do errors cost?",
+     "Nothing",
+     "Lost orders or late pay"
+    ],
+    [
+     "How many people touch it?",
+     "One",
+     "Three or more"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Common processes to automate first",
+   "items": [
+    {
+     "title": "Lead handling",
+     "text": "Website form to CRM, owner assigned, reply sent, reminder set."
+    },
+    {
+     "title": "Invoicing",
+     "text": "Approved job creates the invoice and chases it politely."
+    },
+    {
+     "title": "Approvals",
+     "text": "Requests with limits, deputies and a full history."
+    },
+    {
+     "title": "Onboarding",
+     "text": "New customer or employee, one trigger, every task created."
+    },
+    {
+     "title": "Stock alerts",
+     "text": "Low levels noticed before a customer notices."
+    },
+    {
+     "title": "Weekly reports",
+     "text": "Built overnight, in inboxes by eight."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Low-code tools or custom automation",
+   "head": [
+    "",
+    "Low-code (n8n, Make, Zapier)",
+    "Custom code"
+   ],
+   "rows": [
+    [
+     "Start-up time",
+     "Days",
+     "Weeks"
+    ],
+    [
+     "Running cost",
+     "Grows with each run, or self-hosted",
+     "Flat"
+    ],
+    [
+     "Suits",
+     "Connecting popular tools",
+     "High volume, unusual rules, sensitive data"
+    ],
+    [
+     "Risk",
+     "Grows messy without an owner",
+     "Needs a developer for changes"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What happens when an automation fails",
+   "intro": [
+    "Automations stop quietly. A password expires, a field is renamed, a service goes down, and nobody notices until a customer calls. So every workflow we build has an alert, a log, a safe retry and a written manual fallback. That takes extra time at the start and prevents larger problems later."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our automation process",
+   "items": [
+    {
+     "title": "Map",
+     "text": "One workflow, drawn on one page, with the exceptions included."
+    },
+    {
+     "title": "Remove",
+     "text": "Cut steps that exist only from habit."
+    },
+    {
+     "title": "Connect and automate",
+     "text": "Starting with the most repeated part."
+    },
+    {
+     "title": "Run in parallel",
+     "text": "Until the results match for a full cycle."
+    },
+    {
+     "title": "Hand over",
+     "text": "Your team can see, pause and restart it."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When automation helps",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The process is stable and people agree on it",
+    "The tools involved have an API or export",
+    "The time saved will go to better work"
+   ],
+   "other": [
+    "The process is about to change",
+    "Every case is an exception",
+    "The real problem is an unclear decision, not a slow one"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "When you need more than fixed rules",
+   "items": [
+    {
+     "title": "AI agents",
+     "href": "/services/ai-agents",
+     "text": "For steps that need reading or judgement."
+    },
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "For connecting core systems properly."
+    },
+    {
+     "title": "AI opportunity check",
+     "href": "/intelligence/ai-opportunity",
+     "text": "See which workflows to look at first."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Workflow automation questions",
+   "faqs": [
+    {
+     "question": "How do we work out the savings?",
+     "answer": "Multiply minutes per run by runs per month, then subtract running and maintenance costs. We do this sum with you before building."
+    },
+    {
+     "question": "Can you fix automations someone else made?",
+     "answer": "Yes. We document what exists first, since undocumented workflows are often the source of the trouble."
+    },
+    {
+     "question": "How much does business process automation cost?",
+     "answer": "One simple flow between two modern tools is a small job. Costs rise with the number of systems, exceptions and approvals. We compare the price with the hours it saves, and tell you when it isn’t worth automating."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Assess a workflow with us",
+  "text": "Tell us one task, how often it happens and which systems it touches. We will estimate the effort to automate it.",
+  "button": "Assess a Workflow"
+ },
+ "second": {
+  "label": "See System Integration",
+  "href": "/solutions/system-integration"
+ },
+ "seo": {
+  "title": "Workflow Automation Services for Operations | Devwings",
+  "description": "Workflow automation services that remove copying, chasing and retyping. Low-code or custom, chosen by cost and risk, with alerts when something fails.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/business-automation#page",
+   "url": "https://devwings.com/services/business-automation",
+   "name": "Workflow Automation Services for Operations | Devwings",
+   "description": "Workflow automation services that remove copying, chasing and retyping. Low-code or custom, chosen by cost and risk, with alerts when something fails.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/business-automation#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/business-automation#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/business-automation#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/business-automation#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI & Automation Systems",
+     "item": "https://devwings.com/ai-automation"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Business Workflow Automation",
+     "item": "https://devwings.com/services/business-automation"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/business-automation#service",
+   "name": "Business Workflow Automation",
+   "serviceType": "workflow automation services",
+   "description": "Workflow automation services that remove copying, chasing and retyping. Low-code or custom, chosen by cost and risk, with alerts when something fails.",
+   "url": "https://devwings.com/services/business-automation",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "path": "/industries/industrial",
+ "name": "Industrial & Manufacturing",
+ "label": "Industrial and manufacturing",
+ "h1": "Industrial website development for manufacturers and parts suppliers",
+ "intro": "Technical buyers want specifications, data sheets, stock and a price. We build industrial websites and catalogues that help them find the right part and send a useful enquiry.",
+ "cta": "Discuss an Industrial Project",
+ "answer": {
+  "q": "How should an industrial company sell online?",
+  "a": "Start with accurate product data: part numbers, specifications, drawings and stock. Let buyers search by those details, download documents, and either order or request a quote with their own terms. Many industrial firms begin with quotes online, then add direct ordering for repeat items."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we work with manufacturers and suppliers",
+   "intro": [
+    "Industrial buyers arrive knowing what they need. They search by part number, material or standard, and leave if the data sheet is missing. So the work begins with your catalogue: cleaning names, filling gaps and agreeing one structure.",
+    "Once the data is sound, we build the search, the product pages and a quoting or ordering route that respects account prices and approval rules. Your sales team keeps the relationship and loses the retyping."
+   ],
+   "list": [
+    "Catalogue structure and product data cleanup",
+    "Search by part number, size, material or standard",
+    "Quote requests, repeat orders and account pricing",
+    "Links to ERP, stock and document systems"
+   ],
+   "photo": "/images/agencies-studios-hero-image.webp"
+  },
+  {
+   "type": "cards",
+   "title": "What technical buyers need",
+   "items": [
+    {
+     "title": "Search that accepts anything",
+     "text": "Part numbers, old codes, competitor equivalents, partial matches."
+    },
+    {
+     "title": "Filters by specification",
+     "text": "Material, size, rating, certification."
+    },
+    {
+     "title": "Data sheets on the page",
+     "text": "As readable content as well as a PDF, so people and search engines can use them."
+    },
+    {
+     "title": "Compare",
+     "text": "Three options side by side, differences highlighted."
+    },
+    {
+     "title": "Quote or order",
+     "text": "Let small orders go straight through and route big ones to sales."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Organising product data first",
+   "intro": [
+    "The website is often the easy half. The hard half is a spreadsheet with nine versions of the same column. We help you agree on attributes, units and naming, then choose one home for that data. After that, the catalogue, the distributor portal and the printed list can all use the same source."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Online ordering or enquiry-led sales",
+   "head": [
+    "Product type",
+    "Sensible approach"
+   ],
+   "rows": [
+    [
+     "Spares and consumables",
+     "Direct ordering"
+    ],
+    [
+     "Configurable equipment",
+     "Guided selection, then a quote"
+    ],
+    [
+     "Engineered systems",
+     "Case evidence and a call with an engineer"
+    ],
+    [
+     "Sold through distributors",
+     "Stock and territory lookup, plus a portal"
+    ]
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Relevant client work",
+   "items": [
+    {
+     "title": "Watec",
+     "label": "Industrial brand",
+     "text": "Listed among our clients. Scope to be published after approval."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Test and tag services, New Zealand",
+     "text": "A WordPress site designed to improve usability and visibility."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Where industrial websites lose enquiries",
+   "tap": true,
+   "list": [
+    "Certificates available only on request",
+    "Images too small to show the connector",
+    "No distinction between current and discontinued parts",
+    "Contact form with no field for quantity or drawing",
+    "Product names only the factory uses"
+   ],
+   "negative": true
+  },
+  {
+   "type": "steps",
+   "title": "From paper catalogue to online sales",
+   "items": [
+    {
+     "title": "Audit the data",
+     "text": "What exists, what is missing and which version is right."
+    },
+    {
+     "title": "Launch a searchable catalogue",
+     "text": "Useful on its own, even before online orders."
+    },
+    {
+     "title": "Add quote requests",
+     "text": "Structured requests that sales can answer quickly."
+    },
+    {
+     "title": "Connect stock and prices",
+     "text": "Customers see what applies to their account."
+    },
+    {
+     "title": "Allow repeat ordering",
+     "text": "Previous orders become one-click lists."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Useful next steps",
+   "items": [
+    {
+     "title": "Business portals",
+     "href": "/solutions/business-portals",
+     "text": "Give distributors stock, prices and claims."
+    },
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "Connect ERP stock and pricing."
+    },
+    {
+     "title": "Ecommerce development",
+     "href": "/services/ecommerce",
+     "text": "B2B pricing, purchase orders and quick order."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Industrial questions",
+   "faqs": [
+    {
+     "question": "Can customers see their own agreed prices?",
+     "answer": "Yes, after they log in. Prices can come from your ERP or be managed in the store."
+    },
+    {
+     "question": "We have 20,000 products. Where do we start?",
+     "answer": "With the few hundred that sell most. Clean those, launch them, then work through the rest in batches."
+    },
+    {
+     "question": "Will online ordering upset our distributors?",
+     "answer": "It might, if they hear about it late. Many manufacturers route online orders to the local distributor. Agree the rules before you build."
+    },
+    {
+     "question": "How do we get found by buyers searching for part numbers?",
+     "answer": "Give each product its own page with the part number in the title, full specifications in text and the documents attached. Buyers search for exact codes, and many competitors hide theirs inside PDF files."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss an industrial project",
+  "text": "Send one product line and tell us how customers order it today. We will suggest how it should work online.",
+  "button": "Discuss an Industrial Project"
+ },
+ "second": {
+  "label": "See Ecommerce Development",
+  "href": "/services/ecommerce"
+ },
+ "seo": {
+  "title": "Industrial Website & B2B Ecommerce Development | Devwings",
+  "description": "Industrial website development for manufacturers and distributors. Technical catalogues, part search, quotes and B2B ordering engineers can rely on.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/industries/industrial#page",
+   "url": "https://devwings.com/industries/industrial",
+   "name": "Industrial Website & B2B Ecommerce Development | Devwings",
+   "description": "Industrial website development for manufacturers and distributors. Technical catalogues, part search, quotes and B2B ordering engineers can rely on.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/industries/industrial#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/industries/industrial#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All industries",
+     "item": "https://devwings.com/industries"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Industrial & Manufacturing",
+     "item": "https://devwings.com/industries/industrial"
+    }
+   ]
+  }
+ ]
+}

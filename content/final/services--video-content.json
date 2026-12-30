@@ -1,0 +1,293 @@
+{
+ "path": "/services/video-content",
+ "name": "Video & Content Production",
+ "label": "Video and content production",
+ "h1": "Business video production services: demos, explainers and customer stories",
+ "intro": "Buyers want to see how something works, what it involves and who is behind it. We plan and produce clear videos and written content that answer those questions.",
+ "cta": "Discuss Content Needs",
+ "answer": {
+  "q": "What do video production services include?",
+  "a": "Video production services include planning, scripting, filming or animation, editing, captions, music licensing and versions for different platforms. For business videos, the planning matters most: deciding which customer question the video answers and where people will watch it."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our video and content service covers",
+   "intro": [
+    "A useful business video answers one question. How does it work? What will happen after I order? Who will turn up at my door? We find those questions in your sales calls and support inbox, then choose the simplest format that answers each.",
+    "We write the script, plan the shoot, edit and prepare versions for your website, LinkedIn, YouTube and ads. The same research feeds articles, case studies and product copy, so one day of preparation gives you months of material."
+   ],
+   "list": [
+    "Question list and content plan tied to your pages",
+    "Scripts, storyboards and shoot planning",
+    "Editing, captions, music and thumbnails",
+    "Short cuts for social media and advertising"
+   ],
+   "photo": "/images/agencies-studios-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "Short videos that answer buyer questions",
+   "label": "Sample project",
+   "art": "Queue",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "The sales team answers the same five questions on every call. The answers are written down nowhere."
+    },
+    {
+     "title": "What we do",
+     "text": "We script each answer, film the people who know the subject and edit long and short versions."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Finished files in the sizes each channel needs, with captions and the original footage."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing a format for each buyer question",
+   "head": [
+    "The buyer wonders",
+    "Make this",
+    "Rough length"
+   ],
+   "rows": [
+    [
+     "What does it do?",
+     "Product demo",
+     "60 to 120 seconds"
+    ],
+    [
+     "How does it work?",
+     "Explainer or animation",
+     "Up to 2 minutes"
+    ],
+    [
+     "Did it work for others?",
+     "Customer story",
+     "2 to 3 minutes"
+    ],
+    [
+     "Who will I deal with?",
+     "Founder or team introduction",
+     "About a minute"
+    ],
+    [
+     "How do I use it?",
+     "Short how-to clips",
+     "One task each"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our production process",
+   "items": [
+    {
+     "title": "Collect questions",
+     "text": "From sales calls, support and search data."
+    },
+    {
+     "title": "Script",
+     "text": "Read aloud, cut by a third, read aloud again."
+    },
+    {
+     "title": "Shoot in batches",
+     "text": "One planned day can cover months of material."
+    },
+    {
+     "title": "Edit for silence",
+     "text": "Many people watch without sound, so captions come as standard."
+    },
+    {
+     "title": "Reuse",
+     "text": "The transcript becomes an article, the best line becomes a post."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Our position on AI-generated footage",
+   "intro": [
+    "AI tools are helpful for storyboards, background scenes, voice clean-up and translation. We don’t use them to invent customers, staff, premises or results. If a viewer could mistake something generated for something real, we label it. It protects your reputation and theirs."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Written content from the same research",
+   "items": [
+    {
+     "title": "Service and product pages",
+     "text": "Clear, specific and matched to how people search."
+    },
+    {
+     "title": "Case studies",
+     "text": "The situation, the decisions and the outcome, approved by the client."
+    },
+    {
+     "title": "Guides",
+     "text": "For buyers comparing options who aren’t ready to call."
+    },
+    {
+     "title": "Sales material",
+     "text": "Decks and one-pagers that agree with the website."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When video is worth the investment",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Your product is easier to show than describe",
+    "Sales keeps repeating the same explanation",
+    "You have customers willing to speak"
+   ],
+   "other": [
+    "The offer is likely to change next month",
+    "Nobody will be available on camera, and nothing can be filmed",
+    "You want one video to fix a sales problem"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What to prepare before filming",
+   "tap": true,
+   "list": [
+    "One person who can approve the script",
+    "The three questions customers ask most often",
+    "Permission from anyone who will appear on screen",
+    "A tidy space, good light and a quiet hour",
+    "Product samples, screens or a test account to show"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Where to use the content",
+   "items": [
+    {
+     "title": "Social media",
+     "href": "/services/social-media",
+     "text": "Planned distribution, not a single upload."
+    },
+    {
+     "title": "SEO and AI search",
+     "href": "/services/seo-ai-search",
+     "text": "Transcripts and guides that get found."
+    },
+    {
+     "title": "Websites",
+     "href": "/services/websites",
+     "text": "Pages built to hold demos and stories."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Video and content questions",
+   "faqs": [
+    {
+     "question": "How much does a business video cost?",
+     "answer": "Filming days, locations, animation and number of versions drive the price. One well-planned shoot day producing several pieces is normally the best value."
+    },
+    {
+     "question": "Who owns the footage?",
+     "answer": "You do, once the project is paid for, including the raw files if we agree that at the start."
+    },
+    {
+     "question": "How long does it take to make a business video?",
+     "answer": "A simple demo or interview usually takes two to four weeks from script to final edit. Animation and customer stories take longer, mostly because of approvals and diaries."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your content needs",
+  "text": "Tell us the question customers ask most before buying. That is often the first piece to make.",
+  "button": "Discuss Content Needs"
+ },
+ "second": {
+  "label": "See Social Media Support",
+  "href": "/services/social-media"
+ },
+ "seo": {
+  "title": "Business Video & Content Production | Devwings",
+  "description": "Business video production and written content built around the questions buyers ask. Practical shoots, honest scripts, and clear rules on AI-made footage.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/video-content#page",
+   "url": "https://devwings.com/services/video-content",
+   "name": "Business Video & Content Production | Devwings",
+   "description": "Business video production and written content built around the questions buyers ask. Practical shoots, honest scripts, and clear rules on AI-made footage.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/video-content#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/video-content#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/video-content#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/video-content#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO & Performance Growth",
+     "item": "https://devwings.com/seo-performance-growth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Video & Content Production",
+     "item": "https://devwings.com/services/video-content"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/video-content#service",
+   "name": "Video & Content Production",
+   "serviceType": "business video production services",
+   "description": "Business video production and written content built around the questions buyers ask. Practical shoots, honest scripts, and clear rules on AI-made footage.",
+   "url": "https://devwings.com/services/video-content",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

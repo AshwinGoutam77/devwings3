@@ -1,0 +1,257 @@
+{
+ "path": "/pricing",
+ "name": "Pricing & Investment Guide",
+ "label": "Pricing and investment guide",
+ "h1": "Software development cost: what you pay for and why",
+ "intro": "Every project has a different cost, but the reasons are predictable. This guide explains what shapes a software budget, how to reduce it and when a low quote should concern you.",
+ "cta": "Discuss Budget & Scope",
+ "answer": {
+  "q": "What decides software development cost?",
+  "a": "Five things decide most of the cost: how many types of user there are, how complex the rules behind each action are, how many other systems must connect, how sensitive the data is, and how settled the requirements are. The number of screens matters far less than people expect."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How to read a software quote",
+   "intro": [
+    "A total on its own tells you very little. Look for what is included, what is assumed and what happens if an assumption turns out to be wrong. A quote with ten honest assumptions is safer than one with none.",
+    "We show ours as stages, with a price or range for each and a list of what isn’t covered. You can stop after any stage and keep the work. If your budget is fixed, tell us. We’ll say what fits inside it and what should wait."
+   ],
+   "list": [
+    "Scope and assumptions written in plain language",
+    "Price per stage, not one unexplained total",
+    "Items outside the price, listed openly",
+    "Yearly running costs, so there are no surprises"
+   ],
+   "photo": "/images/agencies-studios-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "table",
+   "title": "What changes the cost",
+   "head": [
+    "Decision",
+    "Lower cost",
+    "Higher cost"
+   ],
+   "rows": [
+    [
+     "User types",
+     "One or two",
+     "Five, each with different rights"
+    ],
+    [
+     "Platforms",
+     "Web",
+     "Web, iPhone and Android"
+    ],
+    [
+     "Connections",
+     "None, or a common tool",
+     "Old ERP with poor documentation"
+    ],
+    [
+     "Design",
+     "Proven patterns",
+     "A custom look for every screen"
+    ],
+    [
+     "Data",
+     "Public or simple",
+     "Health, payments, children"
+    ],
+    [
+     "Decisions",
+     "One person approves",
+     "A committee approves"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What drives cost by type of project",
+   "items": [
+    {
+     "title": "Websites",
+     "text": "Unique layouts, copywriting, languages and content to move. See [websites](/services/websites)."
+    },
+    {
+     "title": "Online stores",
+     "text": "Catalogue condition, integrations and pricing rules. See [ecommerce](/services/ecommerce)."
+    },
+    {
+     "title": "Custom software and SaaS",
+     "text": "Rules, roles, integrations and reports. See [custom software](/services/custom-software)."
+    },
+    {
+     "title": "Mobile apps",
+     "text": "Offline use, payments and the server behind the app. See [mobile apps](/services/mobile-apps)."
+    },
+    {
+     "title": "AI and automation",
+     "text": "Connections, testing and monthly usage fees. See [AI automation](/ai-automation)."
+    },
+    {
+     "title": "Search and growth",
+     "text": "Monthly work based on site size, competition and content. See [SEO and AI search](/services/seo-ai-search)."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we prepare an estimate",
+   "items": [
+    {
+     "title": "A free first call",
+     "text": "Thirty minutes. We may be able to say straight away that we’re not the right fit."
+    },
+    {
+     "title": "A written range",
+     "text": "With the assumptions that would change it."
+    },
+    {
+     "title": "Assessment, if needed",
+     "text": "For larger work, a short paid study that ends in a scope you can take anywhere."
+    },
+    {
+     "title": "A firm proposal",
+     "text": "What’s included, what isn’t, when you pay and how changes are handled."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Costs that quotes often leave out",
+   "tap": true,
+   "list": [
+    "Hosting, domains, licences and paid services",
+    "Content writing, photography and translation",
+    "Cleaning up old data",
+    "Legal review and trademark checks",
+    "Support after the warranty period",
+    "App store and payment provider fees"
+   ],
+   "negative": true
+  },
+  {
+   "type": "text",
+   "title": "How to reduce cost sensibly",
+   "intro": [
+    "Cut scope, not care. Release one part first. Use standard designs for internal screens. Provide final content before the build starts. Choose one person who can approve things. Each of these saves more than bargaining over a day rate. What you shouldn’t cut is testing, backups or the time to understand the problem."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "When a low quote is a warning",
+   "tap": true,
+   "list": [
+    "It arrived without a single question",
+    "There are no assumptions or exclusions",
+    "Maintenance isn’t mentioned",
+    "You can’t meet the people who would do the work",
+    "The whole amount is due before you see anything"
+   ],
+   "negative": true
+  },
+  {
+   "type": "related",
+   "title": "More help with budgeting",
+   "items": [
+    {
+     "title": "Product investment planner",
+     "href": "/intelligence/product-investment",
+     "text": "Find the hidden cost drivers in your idea."
+    },
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "Fixed scope, dedicated team or partnership."
+    },
+    {
+     "title": "How to compare quotes",
+     "href": "/insights/how-to-compare-software-development-quotes",
+     "text": "A practical article with a comparison table."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Cost questions",
+   "faqs": [
+    {
+     "question": "How much does custom software development cost?",
+     "answer": "Any single figure would mislead you. The user types, rules and integrations decide it. Tell us the problem and your budget range, and we’ll say what is realistic."
+    },
+    {
+     "question": "Do you offer fixed prices?",
+     "answer": "Yes, when the scope is clear. For work that will change as you learn, paying for time in short cycles is fairer to both sides."
+    },
+    {
+     "question": "How do payments work?",
+     "answer": "Payments are normally tied to stages or months and set out in the proposal. Project terms vary, so check yours before signing."
+    },
+    {
+     "question": "How much should we set aside for maintenance?",
+     "answer": "Plan for a yearly amount from the beginning. The right figure depends on how critical the system is and how often you’ll change it."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your project budget",
+  "text": "Give us a range and the result you need. We will tell you what is realistic within it.",
+  "button": "Discuss Budget & Scope"
+ },
+ "second": {
+  "label": "Plan Your Product Budget",
+  "href": "/intelligence/product-investment"
+ },
+ "seo": {
+  "title": "Software & Website Development Cost Guide | Devwings",
+  "description": "What drives software development cost, website budgets and app pricing, and how Devwings estimates. What's included, what isn't and how to spend less.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/pricing#page",
+   "url": "https://devwings.com/pricing",
+   "name": "Software & Website Development Cost Guide | Devwings",
+   "description": "What drives software development cost, website budgets and app pricing, and how Devwings estimates. What's included, what isn't and how to spend less.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/pricing#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/pricing#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Pricing & Investment Guide",
+     "item": "https://devwings.com/pricing"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "path": "/terms-and-conditions",
+ "name": "Terms & Conditions",
+ "label": "Legal",
+ "h1": "Devwings website terms and conditions",
+ "intro": "These terms cover the use of this website. Work we do for clients is governed by a separate signed agreement. Draft for legal review before publication.",
+ "cta": "Contact Us",
+ "sections": [
+  {
+   "type": "text",
+   "title": "Using this site",
+   "intro": [
+    "You may read, share and link to our pages. Please don’t copy large parts of the site, try to break it, or use it to send harmful or misleading material."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Our content",
+   "intro": [
+    "Text, graphics, code samples and designs on this site belong to Devwings or are used with permission. Client names and logos belong to their owners. You may use our public checklists in your own projects."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Information, not advice",
+   "intro": [
+    "Articles, checklists and assessments give general information. They aren’t legal, financial or professional advice for your situation, and results described for one client don’t predict results for another."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Enquiries and proposals",
+   "intro": [
+    "Sending an enquiry doesn’t create a contract. A project begins when both sides sign an agreement that sets out scope, fees, ownership and responsibilities. If that agreement differs from this page, the agreement applies."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Links to other sites",
+   "intro": [
+    "We link to other websites where useful. We don’t control them and aren’t responsible for what they publish."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Liability",
+   "intro": [
+    "We take care to keep the site accurate and available, but we can’t promise it will always be free of errors or interruptions. To the extent the law allows, we aren’t liable for loss that results from relying on general information here. [Lawyer to confirm wording.]"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Governing law",
+   "intro": [
+    "These terms are governed by the laws of India, and the courts of Jaipur, Rajasthan have jurisdiction. [Lawyer to confirm.]"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Contact",
+   "intro": [
+    "Questions about these terms can be sent to info@devwings.com."
+   ]
+  }
+ ],
+ "seo": {
+  "title": "Terms & Conditions | Devwings",
+  "description": "Terms for using the Devwings website, including content use, limits of the information provided, links to other sites and which law applies.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/terms-and-conditions#page",
+   "url": "https://devwings.com/terms-and-conditions",
+   "name": "Terms & Conditions | Devwings",
+   "description": "Terms for using the Devwings website, including content use, limits of the information provided, links to other sites and which law applies.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/terms-and-conditions#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/terms-and-conditions#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Terms & Conditions",
+     "item": "https://devwings.com/terms-and-conditions"
+    }
+   ]
+  }
+ ]
+}

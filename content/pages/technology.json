@@ -1,0 +1,298 @@
+{
+  "path": "/technology",
+  "name": "Technology & Engineering Approach",
+  "label": "Technology and engineering approach",
+  "h1": "Our technology stack and engineering approach, explained",
+  "intro": "A row of logos tells you nothing. Here is what we use, why, and when we would choose something else. If you disagree with a choice, we would like to hear it.",
+  "cta": "Discuss Technical Requirements",
+  "seo": {
+    "title": "Our Technology Stack & Engineering Approach | Devwings",
+    "description": "The technology stack Devwings uses and the reasons behind it. How we choose languages, frameworks and databases, and how we engineer responsibly.",
+    "index": true
+  },
+  "schema": [
+    {
+      "@type": "WebPage",
+      "@id": "https://devwings.com/technology#page",
+      "url": "https://devwings.com/technology",
+      "name": "Our Technology Stack & Engineering Approach | Devwings",
+      "description": "The technology stack Devwings uses and the reasons behind it. How we choose languages, frameworks and databases, and how we engineer responsibly.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devwings.com/#site"
+      },
+      "about": {
+        "@id": "https://devwings.com/#org"
+      },
+      "publisher": {
+        "@id": "https://devwings.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://devwings.com/assets/og.png"
+      },
+      "breadcrumb": {
+        "@id": "https://devwings.com/technology#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://devwings.com/technology#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://devwings.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technology approach",
+          "item": "https://devwings.com/technology"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "type": "iconList",
+      "title": "Our technology philosophy",
+      "intro": [
+        "Solid engineering principles, modern practices and a long view, to create platforms that last."
+      ],
+      "items": [
+        {
+          "title": "Structure before speed",
+          "text": "Architecture decisions are made before development accelerates."
+        },
+        {
+          "title": "Clean architecture",
+          "text": "Clear separation of responsibilities keeps future changes simple."
+        },
+        {
+          "title": "AI-ready systems",
+          "text": "Automation can be introduced later without rebuilding the structure."
+        },
+        {
+          "title": "Performance as standard",
+          "text": "Speed and stability are built in, not left for later."
+        },
+        {
+          "title": "Security-first mindset",
+          "text": "Protection is part of the design from the first day."
+        }
+      ],
+      "photo": "/images/technology-philosophy.webp"
+    },
+    {
+      "type": "questions",
+      "title": "Five questions that choose the stack",
+      "list": [
+        "Who will maintain this in three years, and what do they know?",
+        "What does it need to connect with?",
+        "How much traffic, how much data, how sensitive?",
+        "What does your team already run well?",
+        "How easily can you hire for it where you are?"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Modern technologies, chosen for impact",
+      "intro": [
+        "A flexible set of tools that helps us build and grow reliable products, platforms and experiences."
+      ],
+      "items": [
+        {
+          "title": "Web and product engineering",
+          "href": "/product-engineering",
+          "text": "Modern web applications, websites and digital products."
+        },
+        {
+          "title": "CMS and digital platforms",
+          "href": "/digital-experience",
+          "text": "Flexible content platforms and modern website experiences."
+        },
+        {
+          "title": "Ecommerce platforms",
+          "href": "/services/ecommerce",
+          "text": "Online stores and connected commerce."
+        },
+        {
+          "title": "AI and automation",
+          "href": "/ai-automation",
+          "text": "AI-powered applications, agents and workflows."
+        },
+        {
+          "title": "Business systems and integrations",
+          "href": "/solutions/system-integration",
+          "text": "Connected operations and third-party platforms."
+        },
+        {
+          "title": "Cloud, infrastructure and media",
+          "href": "/services/maintenance-support",
+          "text": "Secure, reliable infrastructure and modern media delivery."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What we use, and when we don’t",
+      "head": [
+        "Technology",
+        "We reach for it when",
+        "We’d skip it when"
+      ],
+      "rows": [
+        [
+          "[Laravel](/technology/laravel)",
+          "Business systems with rules, roles and reports",
+          "You need thousands of live connections"
+        ],
+        [
+          "[Node.js](/technology/nodejs)",
+          "APIs, live updates, many outside services",
+          "Heavy calculation is the main job"
+        ],
+        [
+          "[Python](/technology/python-ai)",
+          "AI, data processing, document work",
+          "A simple website would do"
+        ],
+        [
+          "[React](/technology/react)",
+          "Interfaces with a lot happening on screen",
+          "The page is mostly text"
+        ],
+        [
+          "[Next.js](/technology/nextjs)",
+          "Public pages that must load fast and be found",
+          "It’s an internal tool behind a login"
+        ],
+        [
+          "[React Native](/technology/react-native)",
+          "One team, both app stores",
+          "The app is built around advanced device features"
+        ],
+        [
+          "PostgreSQL",
+          "Almost any structured data",
+          "A small site already on MySQL"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Our bias, declared",
+      "intro": [
+        "We lean towards mature, widely used tools. They have answers for problems we haven’t met yet, and you can hire for them. New tools are fun, and we try them on our own products first. Your business shouldn’t fund our curiosity."
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "How we engineer, whatever the stack",
+      "items": [
+        {
+          "title": "Decisions on record",
+          "text": "A short note for each big choice, with the options we rejected."
+        },
+        {
+          "title": "Version control",
+          "text": "Every change traceable to a person and a reason."
+        },
+        {
+          "title": "Review",
+          "text": "A second engineer reads the code before it goes live."
+        },
+        {
+          "title": "Tests where failure hurts",
+          "text": "Money, access, personal data, calculations."
+        },
+        {
+          "title": "Separate environments",
+          "text": "Nobody experiments on the live system."
+        },
+        {
+          "title": "Watching production",
+          "text": "Errors, slow queries and failed jobs raise alerts."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "How we use AI in our own coding",
+      "intro": [
+        "Our engineers use AI assistants for drafts, tests and explanations of unfamiliar code. A person reviews every line and stays responsible for it. We don’t paste client secrets or personal data into public tools. If your policy forbids AI assistance, tell us and we’ll work without it."
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "Things we avoid",
+      "list": [
+        "A framework chosen because it is trending",
+        "Microservices for a team of four",
+        "Custom versions of solved problems, such as login and payments",
+        "Dependencies nobody maintains",
+        "Clever code that needs its author nearby"
+      ]
+    },
+    {
+      "type": "related",
+      "title": "Read by technology",
+      "items": [
+        {
+          "title": "Laravel",
+          "href": "/technology/laravel",
+          "text": "For the software that runs the office."
+        },
+        {
+          "title": "React",
+          "href": "/technology/react",
+          "text": "For busy, changing screens."
+        },
+        {
+          "title": "React Native",
+          "href": "/technology/react-native",
+          "text": "For apps on both stores."
+        },
+        {
+          "title": "Next.js",
+          "href": "/technology/nextjs",
+          "text": "For public pages that must be quick."
+        },
+        {
+          "title": "Node.js",
+          "href": "/technology/nodejs",
+          "text": "For APIs and live features."
+        },
+        {
+          "title": "Python and AI",
+          "href": "/technology/python-ai",
+          "text": "For models, data and evaluation."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Technology questions",
+      "faqs": [
+        {
+          "question": "Which tech stack is best for a business application?",
+          "answer": "The one your team can maintain and hire for, provided it handles your load and connections. For most business systems a mainstream web framework with a relational database is a sound choice."
+        },
+        {
+          "question": "Will you work with our existing stack?",
+          "answer": "If it’s one we know well, yes. If not, we’ll say so early. Learning on your budget isn’t fair to you."
+        },
+        {
+          "question": "Do you use microservices?",
+          "answer": "When separate teams or very different loads justify them. A well-organised single application suits most companies longer than they expect."
+        },
+        {
+          "question": "How do you choose a technology stack for long-term maintenance?",
+          "answer": "Pick tools with a large community, regular security updates and developers you can hire locally. Prefer fewer tools over many. Then write down why each was chosen, so the next team understands the decision."
+        }
+      ]
+    }
+  ]
+}

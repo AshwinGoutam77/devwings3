@@ -1,0 +1,314 @@
+{
+ "path": "/services/ecommerce",
+ "name": "Ecommerce Development",
+ "label": "Ecommerce development",
+ "h1": "Ecommerce development company for D2C brands and B2B sellers",
+ "intro": "A store has to sell, charge, pick, pack, ship, refund and report. We build for the whole journey, so growth does not mean more people fixing orders by hand.",
+ "cta": "Discuss Ecommerce",
+ "answer": {
+  "q": "What do ecommerce development services include?",
+  "a": "Ecommerce development services include store design, product and category setup, search, checkout, payments, tax and shipping rules, and connections to stock, accounting and delivery systems. They also cover data migration, testing with real orders, launch and ongoing improvements."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What ecommerce development covers",
+   "intro": [
+    "Customers see products, photos and a checkout. Behind that sits a chain of small jobs: reserving stock, charging the right tax, printing a label, sending an update, handling a return. When one link is manual, growth simply creates more manual work.",
+    "We plan the store and that chain together. The result is a shop that is pleasant to buy from and calm to operate, with figures you can trust at the end of the month."
+   ],
+   "list": [
+    "Category, product and search design for quick decisions",
+    "Checkout with the payment methods your buyers expect",
+    "Links to stock, courier, accounts and marketplace systems",
+    "Order testing that includes discounts, tax and refunds"
+   ],
+   "photo": "/images/agencies-studios-approch.webp"
+  },
+  {
+   "type": "steps",
+   "title": "What happens to a single order",
+   "intro": [
+    "We walk through this with you, using a real order from last week."
+   ],
+   "items": [
+    {
+     "title": "Found",
+     "text": "Search, ad, marketplace or repeat customer. Each costs you something different."
+    },
+    {
+     "title": "Chosen",
+     "text": "Photos, sizes, reviews and delivery date, visible before anyone asks."
+    },
+    {
+     "title": "Paid",
+     "text": "Local methods, fast checkout, clear total. Surprise shipping costs end many sales here."
+    },
+    {
+     "title": "Packed",
+     "text": "Stock is right because the store and the warehouse agree."
+    },
+    {
+     "title": "Delivered",
+     "text": "The customer gets updates without emailing you."
+    },
+    {
+     "title": "Returned",
+     "text": "A clear process that protects the relationship and the margin."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing an ecommerce platform",
+   "head": [
+    "",
+    "Suits",
+    "Think twice if"
+   ],
+   "rows": [
+    [
+     "[Shopify](/services/shopify)",
+     "Fast launch, small team, standard selling",
+     "Your pricing or catalogue rules are unusual"
+    ],
+    [
+     "[WooCommerce](/services/woocommerce)",
+     "Content-led brands already on WordPress",
+     "Nobody will maintain plugins"
+    ],
+    [
+     "Custom build",
+     "Complex B2B rules, marketplaces, configurators",
+     "You have not yet proven demand"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Requirements for B2B ecommerce",
+   "items": [
+    {
+     "title": "Customer-specific pricing",
+     "text": "Agreed rates shown after login."
+    },
+    {
+     "title": "Quotes and purchase orders",
+     "text": "Buying the way procurement teams buy."
+    },
+    {
+     "title": "Quick order",
+     "text": "Paste part numbers, get a basket."
+    },
+    {
+     "title": "Account structure",
+     "text": "Buyers, approvers and spending limits."
+    },
+    {
+     "title": "Technical catalogues",
+     "text": "Filters by specification, not by colour. See [industrial businesses](/industries/industrial)."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Integrations that remove manual work",
+   "items": [
+    {
+     "title": "Accounts and ERP",
+     "text": "Orders, invoices and stock flow both ways."
+    },
+    {
+     "title": "Shipping and tracking",
+     "text": "Labels printed and customers told automatically."
+    },
+    {
+     "title": "CRM and email",
+     "text": "Follow-ups based on what people bought."
+    },
+    {
+     "title": "Marketplaces",
+     "text": "One stock figure across every channel."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why profit per order matters",
+   "intro": [
+    "A store can grow sales and lose money on each one. We ask for product margin, return rate and delivery cost early, because they change what the homepage should promote. If you want a structured look first, try the [ecommerce growth review](/intelligence/ecommerce-growth)."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Our store launch checklist",
+   "tap": true,
+   "list": [
+    "Real payment and refund completed on every method",
+    "Tax and shipping tested for each region you serve",
+    "Out-of-stock and back-order behaviour agreed",
+    "Search handles misspellings and part numbers",
+    "Order emails read by a human before customers see them"
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Related client projects",
+   "intro": [
+    "Projects with a direct connection to this page. See the full list on [our work](/work)."
+   ],
+   "items": [
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Preparing for peak season",
+   "intro": [
+    "We plan load checks and a change freeze ahead of your busy weeks, and stay on hand while they happen."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Conversion optimization",
+     "href": "/services/conversion-optimization",
+     "text": "Improve the basket and checkout you already have."
+    },
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "Connect ERP, warehouse and couriers."
+    },
+    {
+     "title": "Headless storefronts with Sanity",
+     "href": "/services/sanity",
+     "text": "When content and catalogue must travel together."
+    },
+    {
+     "title": "How to compare quotes",
+     "href": "/insights/how-to-compare-software-development-quotes",
+     "text": "A fair method for choosing between suppliers."
+    },
+    {
+     "title": "Headless WordPress",
+     "href": "/services/headless-wordpress",
+     "text": "When a separate front end is worth the extra work."
+    },
+    {
+     "title": "SEO and performance growth",
+     "href": "/seo-performance-growth",
+     "text": "How organic search and paid campaigns work together."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Ecommerce development questions",
+   "faqs": [
+    {
+     "question": "What is a realistic timeline for a new online store?",
+     "answer": "A straightforward store on an existing platform moves quickly. Catalogue clean-up and integrations usually set the pace, so we start those first."
+    },
+    {
+     "question": "Can you move our store without losing order history?",
+     "answer": "In most cases, yes. Products, customers and past orders can be transferred. Passwords usually cannot, so we plan a friendly reset."
+    },
+    {
+     "question": "How much does an ecommerce website cost?",
+     "answer": "The platform is a small part of it. Product data, integrations, custom rules and migration move the price most. A simple store with a clean catalogue costs far less than one with several warehouses and price lists. See our [pricing guide](/pricing)."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your online store",
+  "text": "Tell us your platform, monthly orders and the step that takes the most manual effort. We will suggest where to start.",
+  "button": "Discuss Ecommerce"
+ },
+ "second": {
+  "label": "Check Your Store’s Growth Limits",
+  "href": "/intelligence/ecommerce-growth"
+ },
+ "seo": {
+  "title": "Ecommerce Development Company for D2C & B2B | Devwings",
+  "description": "Ecommerce development for D2C brands, retailers and B2B sellers. Stores planned around margins, stock, shipping and returns, not only the storefront.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/ecommerce#page",
+   "url": "https://devwings.com/services/ecommerce",
+   "name": "Ecommerce Development Company for D2C & B2B | Devwings",
+   "description": "Ecommerce development for D2C brands, retailers and B2B sellers. Stores planned around margins, stock, shipping and returns, not only the storefront.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/ecommerce#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/ecommerce#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/ecommerce#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/ecommerce#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Ecommerce Development",
+     "item": "https://devwings.com/services/ecommerce"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/ecommerce#service",
+   "name": "Ecommerce Development",
+   "serviceType": "ecommerce development company",
+   "description": "Ecommerce development for D2C brands, retailers and B2B sellers. Stores planned around margins, stock, shipping and returns, not only the storefront.",
+   "url": "https://devwings.com/services/ecommerce",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

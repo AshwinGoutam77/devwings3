@@ -1,0 +1,267 @@
+{
+ "path": "/insights/how-to-compare-software-development-quotes",
+ "name": "Insight Article",
+ "label": "Buying software",
+ "h1": "How to compare software development quotes before you sign",
+ "intro": "You asked three companies for the same thing. The totals are miles apart. Before you choose the middle one, find out whether they are pricing the same project. They probably aren’t.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "How do you compare software development quotes fairly?",
+  "a": "Put every quote into one table with the same rows: scope, assumptions, exclusions, testing, project management, support, ownership and payment terms. Fill the gaps by asking each company the same questions. Then compare the totals. A cheaper quote has often left something out."
+ },
+ "sections": [
+  {
+   "type": "text",
+   "title": "Why the totals differ so much",
+   "intro": [
+    "Each company read your brief and imagined a different product. One assumed you had designs. One assumed you’d write the content. One spotted that your accounts package has no API and added two weeks, while the others didn’t notice. The difference in price is often a difference in what they understood. So the first thing to compare is the questions they asked you, because a company that asked nothing has priced its own guess."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "One table for comparing every quote",
+   "head": [
+    "Row",
+    "What to look for"
+   ],
+   "rows": [
+    [
+     "Scope",
+     "Features described as tasks a user can do, not as headings"
+    ],
+    [
+     "Assumptions",
+     "A written list. No list means you’ll discover them later"
+    ],
+    [
+     "Exclusions",
+     "Clear and specific. This is a sign of honesty"
+    ],
+    [
+     "Design",
+     "How many screens, how many rounds"
+    ],
+    [
+     "Integrations",
+     "Each system named, with what moves and which way"
+    ],
+    [
+     "Testing",
+     "Who tests, on what devices, and who fixes"
+    ],
+    [
+     "Management",
+     "Included, or a separate line"
+    ],
+    [
+     "After launch",
+     "Warranty period, then what"
+    ],
+    [
+     "Ownership",
+     "When code and accounts become yours"
+    ],
+    [
+     "Payment",
+     "Linked to things you can see working"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How to compare the quotes step by step",
+   "items": [
+    {
+     "title": "Fill the table from the documents alone",
+     "text": "Leave blanks where a quote says nothing. The pattern of blanks will tell you a lot."
+    },
+    {
+     "title": "Send every company the same questions",
+     "text": "Ask about the blanks. Note how quickly and how clearly they reply, since you’ll be living with that style."
+    },
+    {
+     "title": "Add the missing costs yourself",
+     "text": "Put hosting, licences, content and a year of support against each one."
+    },
+    {
+     "title": "Ask for the smallest useful version",
+     "text": "“What would you build for half this?” A thoughtful answer shows they understand your priorities."
+    },
+    {
+     "title": "Meet the person who will do the work",
+     "text": "Not only the person who sold it."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Warning signs in a quote",
+   "list": [
+    "A quote sent within an hour of a complicated brief",
+    "“Unlimited revisions”",
+    "One line that says “development” with a large figure beside it",
+    "Reluctance to put accounts in your name",
+    "Pressure to sign this week for a discount",
+    "No mention of anything that could go wrong"
+   ],
+   "negative": true
+  },
+  {
+   "type": "text",
+   "title": "When the cheapest quote is the right one",
+   "intro": [
+    "Sometimes it is. A small team with low overheads, a similar project behind them and a clear scope can offer both a low price and good work. The test is whether they can explain why they’re cheaper. “We’ve built this kind of booking system before, and we’d reuse the calendar” is a reason. “We’re very competitive” isn’t."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "When the most expensive quote is the right one",
+   "intro": [
+    "If your project carries real risk, such as money, health data or a system the business can’t run without, the careful quote may be the cheap one over three years. Look at what the extra buys: more testing, senior people, a proper migration plan. If you can’t see it in the document, ask. If they can’t show you, you’re paying for the office."
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "Seven questions to send to every company",
+   "list": [
+    "What did you assume that isn’t in our brief?",
+    "Which part worries you most?",
+    "What have you left out on purpose?",
+    "Who would work on this, and what else are they working on?",
+    "What will this cost to run each month?",
+    "How are changes priced?",
+    "If we part ways, what do we leave with?"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related guides",
+   "items": [
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "The five things that decide cost."
+    },
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "Fixed price is only one option."
+    },
+    {
+     "title": "Software project checklist",
+     "href": "/resources",
+     "text": "Prepare a brief that gets better quotes."
+    },
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "How we approach a build."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Related questions",
+   "faqs": [
+    {
+     "question": "How many quotes should I get?",
+     "answer": "Three is usually enough. More than five, and you won’t have time to read them properly."
+    },
+    {
+     "question": "Should I tell companies my budget?",
+     "answer": "Yes, a range. Without one they guess, and you receive proposals for different sizes of project."
+    },
+    {
+     "question": "Should I share one company’s quote with another?",
+     "answer": "Share the questions it raised, not the document. It’s fairer, and you’ll get better answers."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Want a second opinion on a quote?",
+  "text": "Send us the scope without the supplier’s name. We will point out what appears to be missing.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "See the Pricing Guide",
+  "href": "/pricing"
+ },
+ "seo": {
+  "title": "How to Compare Software Development Quotes | Devwings",
+  "description": "Three software quotes with wildly different totals? Use this method and comparison table to see what each includes, what's missing and what to ask.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#page",
+   "url": "https://devwings.com/insights/how-to-compare-software-development-quotes",
+   "name": "How to Compare Software Development Quotes | Devwings",
+   "description": "Three software quotes with wildly different totals? Use this method and comparison table to see what each includes, what's missing and what to ask.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#article"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights Hub",
+     "item": "https://devwings.com/insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to compare software development quotes",
+     "item": "https://devwings.com/insights/how-to-compare-software-development-quotes"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#article",
+   "image": "https://devwings.com/assets/og.png",
+   "inLanguage": "en",
+   "headline": "How to compare software development quotes before you sign",
+   "description": "Three software quotes with wildly different totals? Use this method and comparison table to see what each includes, what's missing and what to ask.",
+   "mainEntityOfPage": {
+    "@id": "https://devwings.com/insights/how-to-compare-software-development-quotes#page"
+   },
+   "author": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26"
+  }
+ ]
+}

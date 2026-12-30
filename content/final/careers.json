@@ -1,0 +1,231 @@
+{
+ "path": "/careers",
+ "name": "Careers",
+ "label": "Careers",
+ "h1": "Devwings careers: software, design and SEO jobs in Jaipur",
+ "intro": "We look for people who ask why before they decide how. If you care about careful work and honest conversations with clients, we would like to hear from you.",
+ "cta": "View Open Roles",
+ "sections": [
+  {
+   "type": "team photo and figures",
+   "title": "What working at Devwings is like",
+   "intro": [
+    "Since 2018 we’ve been building digital products, platforms and experiences for businesses around the world. If you care about meaningful work and about owning what you build, we’d like to hear from you."
+   ],
+   "items": [
+    {
+     "title": "200+",
+     "text": "Digital solutions"
+    },
+    {
+     "title": "80+",
+     "text": "Client partnerships"
+    },
+    {
+     "title": "10+",
+     "text": "Countries"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Open roles",
+   "items": [
+    {
+     "title": "Senior Full-Stack Developer",
+     "text": "React and Node.js. Owns features from design to release."
+    },
+    {
+     "title": "UI/UX Designer",
+     "text": "Flows, prototypes and design systems."
+    },
+    {
+     "title": "SEO Lead",
+     "text": "Technical search, content direction and measurement."
+    },
+    {
+     "title": "AI and Automation Specialist",
+     "text": "Workflows, agents and testing them properly."
+    },
+    {
+     "title": "Content Strategist",
+     "text": "Technology and B2B writing that a busy person finishes."
+    },
+    {
+     "title": "Project Delivery Manager",
+     "text": "Keeps promises realistic and visible."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we hire",
+   "items": [
+    {
+     "title": "Profile review",
+     "text": "We look at the work you show us, not only where you studied. Days 1 to 3."
+    },
+    {
+     "title": "Conversation",
+     "text": "With a senior colleague, about how you think. Days 3 to 5."
+    },
+    {
+     "title": "Practical exercise",
+     "text": "Based on the kind of work you’d actually do. Days 5 to 8."
+    },
+    {
+     "title": "Final talk",
+     "text": "Expectations, pay and questions from you."
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "What you can expect from us",
+   "intro": [
+    "You’ll work on products that people use, with enough time to do the job properly. You’ll hear from clients directly, so you know why a feature matters. When you think an idea is wrong, saying so is part of the job.",
+    "We’re a small enough team that your work is noticed, and experienced enough that there is someone to learn from. You’ll review other people’s work and have yours reviewed. Mistakes are discussed openly, then fixed."
+   ],
+   "list": [
+    "Real responsibility for a part of the product",
+    "Code, design and content reviews that teach something",
+    "Direct contact with clients and users",
+    "A say in which tools and methods we use"
+   ],
+   "photo": "/images/growth-and-marketing-teams.webp"
+  },
+  {
+   "type": "text",
+   "title": "What the work is like",
+   "intro": [
+    "You’ll talk to clients directly. You’ll be asked for your opinion and expected to have reasons. You’ll see your work used, and you’ll fix it when it isn’t. Some weeks are dull, because maintaining software is part of building it. Nobody gets praised for working all night."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "Who enjoys working here",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You ask questions even when it’s awkward",
+    "You write clearly",
+    "You finish things",
+    "You can say “I don’t know”"
+   ],
+   "other": [
+    "You want a full specification for every task",
+    "You’d prefer never to speak with clients",
+    "You enjoy new tools more than solved problems"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What to send",
+   "tap": true,
+   "list": [
+    "Two pieces of work, and what you’d change about them now",
+    "A few lines on why this role",
+    "Links, not attachments, where possible"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Learn more about us",
+   "items": [
+    {
+     "title": "About Devwings",
+     "href": "/about",
+     "text": "What we believe and what we turn down."
+    },
+    {
+     "title": "Our process",
+     "href": "/process",
+     "text": "How a normal project runs."
+    },
+    {
+     "title": "Our work",
+     "href": "/work",
+     "text": "Things you might help improve."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "For candidates",
+   "faqs": [
+    {
+     "question": "Do you hire freshers?",
+     "answer": "When we have time to train them properly. Personal projects and curiosity count for a lot."
+    },
+    {
+     "question": "Is remote work possible?",
+     "answer": "Ask about the current arrangement for your role during the first conversation."
+    },
+    {
+     "question": "How long does the hiring process take?",
+     "answer": "Usually around ten days from the first review to a decision, depending on diaries. If we need longer, we tell you."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Apply to join Devwings",
+  "text": "Send your work, a short note about a decision you are proud of and the role you want.",
+  "button": "View Open Roles"
+ },
+ "second": {
+  "label": "Learn About Devwings",
+  "href": "/about"
+ },
+ "seo": {
+  "title": "Devwings Careers: Software Jobs in Jaipur",
+  "description": "Careers at Devwings in Jaipur. How we work, how we hire and what we expect. See open roles for engineers, designers and marketers who ask why.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/careers#page",
+   "url": "https://devwings.com/careers",
+   "name": "Devwings Careers: Software Jobs in Jaipur",
+   "description": "Careers at Devwings in Jaipur. How we work, how we hire and what we expect. See open roles for engineers, designers and marketers who ask why.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/careers#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/careers#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Careers",
+     "item": "https://devwings.com/careers"
+    }
+   ]
+  }
+ ]
+}

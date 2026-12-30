@@ -1,0 +1,302 @@
+{
+ "path": "/services/seo-ai-search",
+ "name": "SEO & AI Search Optimization",
+ "label": "SEO and AI search optimization",
+ "h1": "SEO and AI search optimization for Google, ChatGPT and Perplexity",
+ "intro": "Your buyers still use Google. They also ask ChatGPT, Gemini and Perplexity. The groundwork is mostly the same, and we do it on the actual site instead of leaving you a list.",
+ "cta": "Discuss Search Growth",
+ "answer": {
+  "q": "What is AI search optimization?",
+  "a": "AI search optimization means making your content easy for AI tools to find, understand and quote. It is also called GEO (generative engine optimization) or AEO (answer engine optimization). For Google’s AI Overviews and AI Mode, no special markup is needed. Sound SEO, clear answers and original information do most of the work."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our SEO and AI search service includes",
+   "intro": [
+    "Search engines and AI assistants need the same three things from you: pages they can read, answers they can trust and signs that other people take you seriously. We work on all three, starting with whichever is holding you back.",
+    "Because our engineers and writers sit together, fixes go onto the site. You don’t get a spreadsheet of issues to pass to someone else. You see what changed, why, and what happened to enquiries afterwards."
+   ],
+   "list": [
+    "Technical fixes for crawling, speed and page structure",
+    "Keyword and question research by page, without overlap",
+    "Content written with people who know the subject",
+    "Tracking of rankings, AI mentions and enquiries"
+   ],
+   "photo": "/images/businesses-brands-approach.webp"
+  },
+  {
+   "type": "table",
+   "title": "SEO, AEO and GEO explained",
+   "head": [
+    "Term",
+    "Plain meaning",
+    "What the work looks like"
+   ],
+   "rows": [
+    [
+     "SEO",
+     "Being found in search results",
+     "Crawling, speed, content, links"
+    ],
+    [
+     "AEO",
+     "Being the direct answer",
+     "Clear questions, short answers, supporting facts"
+    ],
+    [
+     "GEO",
+     "Being mentioned or cited by AI tools",
+     "Original information, consistent facts about your company, coverage on other trusted sites"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "SEO and AI search services",
+   "items": [
+    {
+     "title": "Technical SEO",
+     "text": "Crawling, indexing, redirects, site speed, structured data, duplicate pages."
+    },
+    {
+     "title": "Search and buyer research",
+     "text": "The words people use at each stage, including the longer questions they put to AI."
+    },
+    {
+     "title": "Content and authority",
+     "text": "Pages written with your experts, so they contain something nobody else can copy."
+    },
+    {
+     "title": "Local search",
+     "text": "Business profile, reviews and location details that agree with each other."
+    },
+    {
+     "title": "Store SEO",
+     "text": "Category pages, filters, product data and out-of-stock handling."
+    },
+    {
+     "title": "International SEO",
+     "text": "Language and country targeting done with care, not with a translate button."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why your keywords should differ from your competitors’",
+   "intro": [
+    "The biggest terms attract the biggest companies, and many of those searches come from students and job seekers. We build a mix: a few competitive terms worth fighting for, more mid-volume phrases with buying intent, and specific questions where you can be the best answer this quarter. Each page gets its own topic, so your pages support each other and never compete."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The first ninety days",
+   "items": [
+    {
+     "title": "Weeks 1 to 2",
+     "text": "Technical audit, analytics repair, baseline for search and AI visibility."
+    },
+    {
+     "title": "Weeks 3 to 4",
+     "text": "Fix what blocks crawling and indexing. Assign one topic per page."
+    },
+    {
+     "title": "Weeks 5 to 8",
+     "text": "Rewrite the pages closest to revenue."
+    },
+    {
+     "title": "Weeks 9 to 12",
+     "text": "Publish new pages, build internal links, review early movement."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Common SEO myths",
+   "tap": true,
+   "list": [
+    "“AI search needs a secret file.” Google says it does not use one for its AI features",
+    "“More pages means more traffic.” Thin pages dilute good ones",
+    "“FAQ markup wins rankings.” Useful answers matter; markup only describes them",
+    "“SEO no longer matters.” The place people read the answer changed. The need to earn it did not"
+   ],
+   "negative": true
+  },
+  {
+   "type": "text",
+   "title": "How we measure AI search visibility",
+   "intro": [
+    "We keep a fixed list of questions your buyers might ask and run them on several AI tools at regular intervals. We record the date, the wording and whether you are mentioned or linked. Answers vary from one run to the next, so we report patterns and never a single screenshot."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When SEO is worth the investment",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "People already search for what you sell",
+    "You can commit to at least six months",
+    "Someone with real knowledge can give us an hour a month"
+   ],
+   "other": [
+    "You need leads next week ([paid advertising](/services/paid-ads) is faster)",
+    "Your site can’t be edited or replaced",
+    "You want guaranteed positions"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A keyword selection example",
+   "tap": true,
+   "intro": [
+    "Suppose you sell pallet racking. “Warehouse” is a huge search and nearly useless to you. “Pallet racking supplier” is competitive and worth pursuing over time. “How much weight can pallet racking hold” is searched less, but the person asking is standing in a warehouse with a decision to make. A good answer with a clear table can rank sooner, be quoted by AI tools and bring in a buyer. We look for dozens of questions like that."
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Related client projects",
+   "intro": [
+    "Projects with a direct connection to this page. See the full list on [our work](/work)."
+   ],
+   "items": [
+    {
+     "title": "Strokearts",
+     "label": "Website redesign and search",
+     "text": "A redesigned website and search work, with measured growth in organic visits. The figures, their period and their source are being confirmed."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Continuous improvement",
+   "intro": [
+    "Competitors publish, algorithms shift and pages age. Each month we refresh what is slipping, extend what is working and tell you what we would stop doing."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Try it first",
+   "items": [
+    {
+     "title": "Digital presence check",
+     "href": "/intelligence/digital-presence",
+     "text": "A short self-assessment of your site’s search and AI readiness."
+    },
+    {
+     "title": "Growth practice",
+     "href": "/seo-performance-growth",
+     "text": "How SEO fits with paid media and conversion."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "SEO and AI search questions",
+   "faqs": [
+    {
+     "question": "How do I get my business mentioned in ChatGPT?",
+     "answer": "Publish clear, specific information about what you do, keep your facts consistent across the web, and earn mentions on sites the tools already trust. No provider can place you there directly."
+    },
+    {
+     "question": "How much do SEO services cost?",
+     "answer": "Cost depends on site size, competition, languages and how much content is needed. We propose a monthly scope with named deliverables, so you can judge the value."
+    },
+    {
+     "question": "Do you build backlinks?",
+     "answer": "We earn them through useful content, real relationships and digital PR. We don’t buy links, because the risk lands on your site."
+    },
+    {
+     "question": "Can you work with our in-house content team?",
+     "answer": "Yes. We can provide research, briefs and technical work while your team writes."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your search visibility",
+  "text": "Send your website and the three things customers should find you for. We will tell you what stands in the way.",
+  "button": "Discuss Search Growth"
+ },
+ "second": {
+  "label": "Check Your Digital Presence",
+  "href": "/intelligence/digital-presence"
+ },
+ "seo": {
+  "title": "SEO & AI Search Optimization Services | Devwings",
+  "description": "SEO and AI search optimization that covers technical fixes, content and visibility in AI answers, handled by a team that can change the site itself.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/seo-ai-search#page",
+   "url": "https://devwings.com/services/seo-ai-search",
+   "name": "SEO & AI Search Optimization Services | Devwings",
+   "description": "SEO and AI search optimization that covers technical fixes, content and visibility in AI answers, handled by a team that can change the site itself.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/seo-ai-search#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/seo-ai-search#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/seo-ai-search#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/seo-ai-search#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO & Performance Growth",
+     "item": "https://devwings.com/seo-performance-growth"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "SEO & AI Search Optimization",
+     "item": "https://devwings.com/services/seo-ai-search"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/seo-ai-search#service",
+   "name": "SEO & AI Search Optimization",
+   "serviceType": "SEO and AI search optimization",
+   "description": "SEO and AI search optimization that covers technical fixes, content and visibility in AI answers, handled by a team that can change the site itself.",
+   "url": "https://devwings.com/services/seo-ai-search",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

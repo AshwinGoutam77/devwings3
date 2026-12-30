@@ -1,0 +1,203 @@
+{
+ "path": "/faq",
+ "name": "FAQ",
+ "label": "FAQ",
+ "h1": "Devwings FAQ: costs, contracts, ownership and support",
+ "intro": "Short answers to the questions we hear most often, with links to more detail. If yours is not here, ask us directly.",
+ "cta": "Ask a Specific Question",
+ "sections": [
+  {
+   "type": "overview",
+   "title": "Before you choose a software company",
+   "intro": [
+    "Most of the questions below come from first calls. We’ve kept the answers short and linked the longer version where there is one. If two suppliers give you different answers to the same question, ask both to explain. You’ll learn more from the reasoning than from the answer.",
+    "Not sure which question applies to you? Describe the problem in two sentences and send it to us. A senior engineer will reply within 24 hours on working days."
+   ],
+   "list": [
+    "Ask who will write the code, by name",
+    "Ask what is not included in the price",
+    "Ask to see something they built two years ago",
+    "Ask what happens if you want to leave"
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "faq",
+   "title": "Getting started",
+   "faqs": [
+    {
+     "question": "What do I need before contacting you?",
+     "answer": "A sentence about the problem is enough. If you have a budget range and a deadline, include them. They help us give you a useful reply."
+    },
+    {
+     "question": "Who will I speak to first?",
+     "answer": "A senior engineer, not a salesperson. That same person stays involved through technical planning."
+    },
+    {
+     "question": "Do you work with small companies?",
+     "answer": "Yes. We work with [founders](/startups-founders), [established businesses](/businesses-brands), larger teams and [agencies](/agencies-studios)."
+    },
+    {
+     "question": "How soon can you begin?",
+     "answer": "It depends on current work. We’ll give you a realistic date on the first call instead of promising tomorrow."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Cost and contracts",
+   "faqs": [
+    {
+     "question": "Is the first conversation free?",
+     "answer": "Yes, the first 30-minute call is free. A deeper assessment is paid, and you keep the result."
+    },
+    {
+     "question": "Can you work within a set budget?",
+     "answer": "Often. We shape the scope to fit and tell you what has been left out. See the [pricing guide](/pricing)."
+    },
+    {
+     "question": "Which contract type should I choose?",
+     "answer": "Fixed scope for clear work, monthly for ongoing work. Our [comparison](/engagement-models) covers the trade-offs."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "During the project",
+   "faqs": [
+    {
+     "question": "How will I know what’s going on?",
+     "answer": "You get weekly updates, a test version to open whenever you like, and direct contact with the engineers. More on [our process](/process)."
+    },
+    {
+     "question": "What if I change my mind?",
+     "answer": "People do. We show the effect on time and cost, and you choose."
+    },
+    {
+     "question": "Do you use subcontractors?",
+     "answer": "Ask us about your specific project. If anyone outside our team would be involved, we tell you first."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Ownership and safety",
+   "faqs": [
+    {
+     "question": "Is the code mine?",
+     "answer": "That is our standard intention, and your contract sets it out. See [trust, security and ownership](/trust-security)."
+    },
+    {
+     "question": "What if we stop working together?",
+     "answer": "You keep the code, accounts and documents. We help with an orderly handover."
+    },
+    {
+     "question": "Do you sign NDAs?",
+     "answer": "Yes, before you share sensitive details."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "After launch",
+   "faqs": [
+    {
+     "question": "Do you support what you build?",
+     "answer": "Yes, through [maintenance and support](/services/maintenance-support) or as agreed."
+    },
+    {
+     "question": "Will you look after something another company built?",
+     "answer": "Yes, following a health check. If it’s in serious trouble, we begin with [project recovery](/services/project-recovery)."
+    },
+    {
+     "question": "Do you guarantee results?",
+     "answer": "We stand behind the quality of our work. We don’t guarantee rankings, sales or AI mentions, because those depend on things nobody controls."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Services and technology",
+   "faqs": [
+    {
+     "question": "What services does Devwings offer?",
+     "answer": "Product engineering, websites and digital experience, SEO and performance growth, and AI automation. You can take one service or combine several. The [services page](/services) helps you choose by situation."
+    },
+    {
+     "question": "Which technologies do you use?",
+     "answer": "Mainly Laravel, React, Next.js, Node.js, React Native, Python and WordPress, along with Shopify and headless content platforms. We choose based on your needs and what your team can maintain. See [our technology approach](/technology)."
+    },
+    {
+     "question": "Can you work with our existing system?",
+     "answer": "Usually, yes. We review it first, tell you what can stay and connect new parts to it. Replacing everything is rarely the best first step."
+    },
+    {
+     "question": "Do you write website content too?",
+     "answer": "Yes. We can write, edit or structure content for your pages, articles and product descriptions. You check the facts, since you know the business best."
+    },
+    {
+     "question": "Do you work with clients in other countries?",
+     "answer": "Yes, in several. We agree overlap hours, a weekly call and written updates. More on the [where we work](/where-we-work) page."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Ask a specific question",
+  "text": "Send it in one line. A person will answer it, even if you are not ready to start a project.",
+  "button": "Ask a Specific Question"
+ },
+ "second": {
+  "label": "See Our Process",
+  "href": "/process"
+ },
+ "seo": {
+  "title": "Devwings FAQ: Working With Us, Answered | Devwings",
+  "description": "Straight answers about working with Devwings: how to begin, what it costs, who does the work, who owns the code and what happens after launch.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/faq#page",
+   "url": "https://devwings.com/faq",
+   "name": "Devwings FAQ: Working With Us, Answered | Devwings",
+   "description": "Straight answers about working with Devwings: how to begin, what it costs, who does the work, who owns the code and what happens after launch.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/faq#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/faq#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "FAQ",
+     "item": "https://devwings.com/faq"
+    }
+   ]
+  }
+ ]
+}

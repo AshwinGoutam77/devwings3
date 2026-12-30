@@ -1,0 +1,251 @@
+{
+ "path": "/engagement-models",
+ "name": "Engagement Models",
+ "label": "Engagement models",
+ "h1": "Software engagement models compared: fixed scope, hourly or dedicated team",
+ "intro": "Requirements change during most software projects. The right engagement model decides in advance how those changes are handled, so nobody is surprised.",
+ "cta": "Discuss Engagement",
+ "answer": {
+  "q": "What are software engagement models?",
+  "a": "A software engagement model is the way you and a development company agree to work and pay. The common ones are fixed price, time and materials, a dedicated team and an ongoing support agreement. They differ in how changes are handled and who carries the risk of overruns."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How to choose an engagement model",
+   "intro": [
+    "Ask how well you can describe the finished result today. If you could write it on two pages and nothing would change, a fixed scope works. If you expect to learn as you go, paying for time gives you room to change your mind without a dispute each week.",
+    "Then look at your own side. Dedicated teams need someone who sets priorities every week. Without that person, a smaller project with a clear end is the better choice. We’ll recommend the model that fits, even when it means a smaller contract for us."
+   ],
+   "list": [
+    "The price basis, explained in plain words",
+    "What counts as a change, and what it costs",
+    "How either side can end the agreement",
+    "Who owns the code at every stage"
+   ],
+   "photo": "/images/businesses-brands-hero-image.webp"
+  },
+  {
+   "type": "table",
+   "title": "Four ways to work with us",
+   "head": [
+    "",
+    "Fixed scope",
+    "Time and materials",
+    "Dedicated team",
+    "Ongoing partnership"
+   ],
+   "rows": [
+    [
+     "Best for",
+     "Clear, stable work",
+     "Work you’ll shape as you go",
+     "Continuous product work",
+     "Care and steady improvement"
+    ],
+    [
+     "You pay",
+     "Agreed price by stage",
+     "Hours used",
+     "Monthly, by team",
+     "Monthly"
+    ],
+    [
+     "Changes",
+     "Quoted separately",
+     "Simply reprioritised",
+     "Your choice, daily",
+     "Within the monthly allowance"
+    ],
+    [
+     "Who carries overrun risk",
+     "Mostly us",
+     "Mostly you",
+     "Shared",
+     "Shared"
+    ],
+    [
+     "How it goes wrong",
+     "Arguments about scope",
+     "No clear finish line",
+     "No product owner",
+     "Nobody sets priorities"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "When fixed price does not work",
+   "intro": [
+    "Fixed price feels safest. It works when both sides can describe the finished result in detail. When they can’t, the supplier adds a margin for the unknown, then defends the scope at every turn. You pay for the uncertainty and lose the flexibility. For exploratory work, a capped budget with short cycles usually gives you more for the same money."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "A simple way to choose",
+   "items": [
+    {
+     "title": "Can you describe the finished result in detail?",
+     "text": "Yes: fixed scope. No: read on."
+    },
+    {
+     "title": "Do you have someone to set priorities every week?",
+     "text": "Yes: dedicated team. No: time and materials with our lead."
+    },
+    {
+     "title": "Is the system already live?",
+     "text": "Then a partnership, beginning with [maintenance and support](/services/maintenance-support)."
+    },
+    {
+     "title": "Still unsure?",
+     "text": "Begin with a paid assessment and decide with facts in hand."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Common combinations",
+   "items": [
+    {
+     "title": "Assess, then fix the price",
+     "text": "A short study removes the unknowns. The build can then have a firm figure."
+    },
+    {
+     "title": "Build, then care",
+     "text": "Fixed scope for version one, monthly care afterwards."
+    },
+    {
+     "title": "Team, then handover",
+     "text": "A dedicated team that shrinks as you hire your own."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What you receive with every model",
+   "tap": true,
+   "list": [
+    "A named lead who was there at the assessment",
+    "Working software you can see during the project",
+    "A written record of decisions and changes",
+    "Accounts and code in your name",
+    "A clear way to end the arrangement"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "Ongoing partnership works when",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The system matters to daily business",
+    "There’s a backlog of small improvements",
+    "You want one contact who knows the history"
+   ],
+   "other": [
+    "You have a single task and no plans after it",
+    "Your in-house team already covers it"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "More help with the decision",
+   "items": [
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What drives cost in every model."
+    },
+    {
+     "title": "Our process",
+     "href": "/process",
+     "text": "What happens once you’ve chosen."
+    },
+    {
+     "title": "Dedicated teams",
+     "href": "/services/dedicated-teams",
+     "text": "The first month, week by week."
+    },
+    {
+     "title": "Agencies and studios",
+     "href": "/agencies-studios",
+     "text": "White-label arrangements."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Engagement questions",
+   "faqs": [
+    {
+     "question": "Can we change model halfway?",
+     "answer": "Yes, at a natural break such as the end of a stage. It’s common to go from fixed scope to a monthly arrangement after launch."
+    },
+    {
+     "question": "Is there a minimum commitment?",
+     "answer": "It depends on the model. A single assessment has none beyond itself. Team arrangements have a notice period so people can be planned."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Choose the right way to work together",
+  "text": "Tell us how certain your requirements are and how soon you need to begin. We will recommend a model.",
+  "button": "Discuss Engagement"
+ },
+ "second": {
+  "label": "See Dedicated Teams",
+  "href": "/services/dedicated-teams"
+ },
+ "seo": {
+  "title": "Software Engagement Models Compared | Devwings",
+  "description": "Compare software engagement models: fixed scope, time and materials, dedicated team and ongoing partnership. See who carries the risk in each.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/engagement-models#page",
+   "url": "https://devwings.com/engagement-models",
+   "name": "Software Engagement Models Compared | Devwings",
+   "description": "Compare software engagement models: fixed scope, time and materials, dedicated team and ongoing partnership. See who carries the risk in each.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/engagement-models#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/engagement-models#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Engagement Models",
+     "item": "https://devwings.com/engagement-models"
+    }
+   ]
+  }
+ ]
+}

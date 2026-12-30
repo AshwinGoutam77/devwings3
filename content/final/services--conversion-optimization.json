@@ -1,0 +1,288 @@
+{
+ "path": "/services/conversion-optimization",
+ "name": "Conversion Rate Optimization",
+ "label": "Conversion rate optimization",
+ "h1": "Conversion rate optimization services that turn more visitors into enquiries",
+ "intro": "Before you buy more traffic, look at what happens to the people already arriving. Small fixes in the right place can be worth more than another campaign.",
+ "cta": "Discuss Conversion Improvement",
+ "answer": {
+  "q": "What is conversion rate optimization?",
+  "a": "Conversion rate optimization is the practice of getting more of your existing visitors to take a useful action, such as buying, booking or sending an enquiry. It uses analytics, user observation and testing to find what stops people, then fixes those points one at a time."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What a CRO service includes",
+   "intro": [
+    "We begin where the most value is lost. Analytics show which step loses people; recordings, surveys and calls with your sales team tell us why. Often the reason is ordinary: a missing price, an unclear delivery date, a form that asks for too much.",
+    "Each finding becomes a change with a reason and an expected effect. Where there is enough traffic we test it against the old version. Where there isn’t, we make the change, compare carefully and say how sure we are."
+   ],
+   "list": [
+    "Funnel review across devices and traffic sources",
+    "Page, form and checkout problems ranked by value",
+    "Rewritten copy and redesigned layouts for key pages",
+    "Tests or before-and-after checks with honest notes"
+   ],
+   "photo": "/images/team-fixed-early.webp"
+  },
+  {
+   "type": "sample",
+   "title": "More enquiries from a page people already visit",
+   "label": "Sample project",
+   "art": "Efficiency",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A service page gets steady traffic, but few visitors reach the form and fewer still send it."
+    },
+    {
+     "title": "What we do",
+     "text": "We find the step where people leave, fix the clearest problem first and measure the change against the old page."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A record of every change, the reason for it and what the numbers did."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we find where visitors drop off",
+   "items": [
+    {
+     "title": "Measure the steps",
+     "text": "How many people move from each page to the next. The biggest drop is usually obvious."
+    },
+    {
+     "title": "Watch real sessions",
+     "text": "Where people scroll back, hesitate or tap something that isn’t a button."
+    },
+    {
+     "title": "Ask",
+     "text": "One question on the thank-you page: “What nearly stopped you?”"
+    },
+    {
+     "title": "Read the page aloud",
+     "text": "If it sounds strange spoken, it reads strangely too."
+    },
+    {
+     "title": "Fix, then compare",
+     "text": "One meaningful change at a time."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "When A/B testing is worth doing",
+   "head": [
+    "Conversions per month on that page",
+    "What we suggest"
+   ],
+   "rows": [
+    [
+     "Under 100",
+     "Don’t test. Fix clear problems and compare before and after"
+    ],
+    [
+     "100 to 500",
+     "Test only big, bold differences"
+    ],
+    [
+     "Over 500",
+     "Structured testing starts to give reliable answers"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why we do not start with button colours",
+   "intro": [
+    "Tiny changes need huge numbers of visitors to prove anything. On a normal business site the test would run for a year. The gains that matter come from clearer offers, fewer form fields, visible prices, faster pages and stronger proof. Treat the table above as a rule of thumb; the right number depends on your current rate and the size of change you hope to detect."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Common conversion problems",
+   "tap": true,
+   "list": [
+    "The headline describes the company, not the visitor’s problem",
+    "The form asks for a phone number without saying why",
+    "Shipping cost appears on the last screen",
+    "Proof sits on a separate page nobody opens",
+    "The mobile menu covers the call button"
+   ],
+   "negative": true
+  },
+  {
+   "type": "fit",
+   "title": "When conversion work is worthwhile",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You have steady, relevant traffic",
+    "You know what an enquiry or order is worth",
+    "You can change the site without a six-week queue"
+   ],
+   "other": [
+    "Almost nobody visits yet (start with [search](/services/seo-ai-search))",
+    "Visitors are the wrong people (look at targeting first)",
+    "The product itself isn’t selling anywhere"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Pages we improve first",
+   "items": [
+    {
+     "title": "Service and landing pages",
+     "text": "Match the message to the search or ad that brought the visitor."
+    },
+    {
+     "title": "Product pages",
+     "text": "Answer size, delivery, returns and trust questions beside the button."
+    },
+    {
+     "title": "Forms",
+     "text": "Ask for less, explain why, and show what happens after sending."
+    },
+    {
+     "title": "Checkout",
+     "text": "Remove surprise costs and forced accounts."
+    },
+    {
+     "title": "Pricing pages",
+     "text": "Help people choose, instead of listing everything at once."
+    },
+    {
+     "title": "Mobile menus",
+     "text": "Put the two most wanted pages within one tap."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related work",
+   "items": [
+    {
+     "title": "UI/UX design",
+     "href": "/services/ui-ux-design",
+     "text": "When the flow needs rethinking, not polishing."
+    },
+    {
+     "title": "Ecommerce development",
+     "href": "/services/ecommerce",
+     "text": "For checkout and catalogue changes."
+    },
+    {
+     "title": "Growth practice",
+     "href": "/seo-performance-growth",
+     "text": "How conversion fits with search and paid media."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "CRO questions",
+   "faqs": [
+    {
+     "question": "What is a good conversion rate?",
+     "answer": "One that beats your own last quarter. Averages mix very different businesses, prices and traffic sources, so they mislead more than they help."
+    },
+    {
+     "question": "How soon will we see a change?",
+     "answer": "Obvious fixes can show within weeks if traffic is steady. Testing programmes need a few months."
+    },
+    {
+     "question": "Should we do CRO or SEO first?",
+     "answer": "If you already have steady traffic and few enquiries, start with conversion. If hardly anyone visits, start with [SEO](/services/seo-ai-search) or [paid ads](/services/paid-ads). Many companies need a little of both."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Review your conversion path",
+  "text": "Share your monthly visitors and enquiries. We will tell you if conversion work or more traffic is the better next step.",
+  "button": "Discuss Conversion Improvement"
+ },
+ "second": {
+  "label": "Check Your Digital Presence",
+  "href": "/intelligence/digital-presence"
+ },
+ "seo": {
+  "title": "Conversion Rate Optimization Services | Devwings",
+  "description": "Conversion rate optimization that starts with evidence. Find where visitors leave, fix the biggest leak first and test only when the traffic allows it.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/conversion-optimization#page",
+   "url": "https://devwings.com/services/conversion-optimization",
+   "name": "Conversion Rate Optimization Services | Devwings",
+   "description": "Conversion rate optimization that starts with evidence. Find where visitors leave, fix the biggest leak first and test only when the traffic allows it.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/conversion-optimization#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/conversion-optimization#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/conversion-optimization#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/conversion-optimization#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Conversion Rate Optimization",
+     "item": "https://devwings.com/services/conversion-optimization"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/conversion-optimization#service",
+   "name": "Conversion Rate Optimization",
+   "serviceType": "conversion rate optimization services",
+   "description": "Conversion rate optimization that starts with evidence. Find where visitors leave, fix the biggest leak first and test only when the traffic allows it.",
+   "url": "https://devwings.com/services/conversion-optimization",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

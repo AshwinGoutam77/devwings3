@@ -1,0 +1,12 @@
+.blog-article p {
+  margin-bottom: 1.1rem;
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--color-body);
+}
+
+.blog-article section > h2 {
+  margin: 44px 0 14px;
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.25;
+}

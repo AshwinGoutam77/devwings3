@@ -1,0 +1,298 @@
+{
+ "path": "/ai-automation",
+ "name": "AI & Automation Systems",
+ "label": "AI automation systems",
+ "h1": "AI automation services that take repetitive work off your team",
+ "intro": "The best AI project is often a small one. We find the step that wastes the most time, automate it with the simplest tool that works, and keep a person in charge of the decisions that matter.",
+ "cta": "Assess an AI Opportunity",
+ "answer": {
+  "q": "What are AI automation services?",
+  "a": "AI automation services combine ordinary workflow software with AI that can read, sort, predict or draft. A provider maps your process, connects your systems, builds the automation, tests it against real cases and sets rules for when a human must step in."
+ },
+ "sections": [
+  {
+   "type": "challenge",
+   "title": "Why AI projects struggle before they start",
+   "intro": [
+    "Automation rarely fails because of the AI itself. It fails when workflows are unclear or systems aren’t connected."
+   ],
+   "list": [
+    "Your team spends too much time on repetitive tasks",
+    "Existing automation requires constant monitoring and manual fixes",
+    "Your business systems don’t communicate effectively",
+    "You’ve explored AI but aren’t sure where it can make a real difference",
+    "Your processes are becoming harder to manage as operations grow"
+   ],
+   "items": [
+    {
+     "title": "Automation that isn’t reliable",
+     "text": "Workflows break, give inconsistent results or need someone to step in."
+    },
+    {
+     "title": "Disconnected systems and data",
+     "text": "Tools and business data don’t work together, which makes automation hard."
+    },
+    {
+     "title": "AI without a clear purpose",
+     "text": "Tools arrive before anyone decides where they add value."
+    }
+   ],
+   "label": "Does this sound familiar?",
+   "banner": {
+    "title": "The right solution starts with understanding your workflows.",
+    "text": "Not with buying more tools, or adding AI for the sake of it."
+   }
+  },
+  {
+   "type": "steps",
+   "title": "Five steps, from a simpler process to an AI agent",
+   "intro": [
+    "Each step costs more and needs more care than the one before. Stop as soon as the problem is solved."
+   ],
+   "items": [
+    {
+     "title": "Fix the process",
+     "text": "Remove steps nobody needs. Free, and often enough."
+    },
+    {
+     "title": "Connect the systems",
+     "text": "Let your CRM, store and accounts share data. See [system integration](/solutions/system-integration)."
+    },
+    {
+     "title": "Automate the rules",
+     "text": "If this, then that. Reliable and inexpensive to run. See [workflow automation](/services/business-automation)."
+    },
+    {
+     "title": "Add AI judgement",
+     "text": "Reading messy text, sorting requests, spotting patterns."
+    },
+    {
+     "title": "Let an agent act",
+     "text": "Several steps in a row, inside limits you set. See [AI agents](/services/ai-agents)."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "AI and automation services",
+   "items": [
+    {
+     "title": "AI agents",
+     "href": "/services/ai-agents",
+     "text": "Handle multi-step tasks and hand over when unsure."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Search your documents and answer with sources."
+    },
+    {
+     "title": "Custom AI applications",
+     "href": "/services/ai-development",
+     "text": "Computer vision, predictive analytics and recommendation engines inside a product."
+    },
+    {
+     "title": "Workflow automation",
+     "href": "/services/business-automation",
+     "text": "Approvals, notifications and data entry without the copying."
+    },
+    {
+     "title": "AI and API integration",
+     "href": "/solutions/system-integration",
+     "text": "Adding a model to software you already run, with logging and limits."
+    }
+   ]
+  },
+  {
+   "type": "approach",
+   "title": "How we design an automation system",
+   "intro": [
+    "AI should solve a real operational problem, not add another layer of complexity."
+   ],
+   "items": [
+    {
+     "title": "Understand before automating",
+     "text": "We study your workflows, systems and pain points to find where automation helps."
+    },
+    {
+     "title": "Design the right system",
+     "text": "Architecture, data, integrations and logic come before the choice of technology."
+    },
+    {
+     "title": "Build and integrate",
+     "text": "We develop, connect existing systems and test in real working conditions."
+    },
+    {
+     "title": "Monitor, learn and improve",
+     "text": "We review performance and refine it as your usage and needs change."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "Tasks that suit AI, and tasks that do not",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "High volume, similar shape, clear right answer",
+    "Mistakes are easy to catch and correct",
+    "The information already exists somewhere digital",
+    "People find the task dull"
+   ],
+   "other": [
+    "Rare decisions with serious consequences",
+    "Work where nobody agrees what “correct” looks like",
+    "Processes that change every month",
+    "Anything you could not explain to a customer afterwards"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Safety and control in every project",
+   "items": [
+    {
+     "title": "Data readiness",
+     "text": "We check what the system may see before we check what it can do."
+    },
+    {
+     "title": "Testing on your cases",
+     "text": "A set of real examples with known answers, run again after each change."
+    },
+    {
+     "title": "Human handover",
+     "text": "Low confidence, unusual amounts or upset customers go to a person."
+    },
+    {
+     "title": "Records",
+     "text": "What the system did, when, and using which information."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Reviewing accuracy after launch",
+   "intro": [
+    "Prices change, policies change, models get replaced. We review accuracy on a schedule and adjust, because an assistant that was right in March can be wrong by September."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Assessment and examples",
+   "items": [
+    {
+     "title": "AI opportunity check",
+     "href": "/intelligence/ai-opportunity",
+     "text": "Answer eight questions and see which of your workflows to look at first."
+    },
+    {
+     "title": "Operations examples",
+     "href": "/solutions",
+     "text": "Portals, dashboards and integrations that often come before AI."
+    },
+    {
+     "title": "Our work",
+     "href": "/work",
+     "text": "Client projects, described as accurately as we can."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "AI automation questions",
+   "faqs": [
+    {
+     "question": "Is AI automation only for large companies?",
+     "answer": "No. Smaller teams often gain more because one person is doing five jobs. The project just needs to be small enough to pay for itself."
+    },
+    {
+     "question": "Will our data be used to train public AI models?",
+     "answer": "It should not be. We choose providers and settings that keep your data out of training, and write that into the plan. Check the terms of any tool your team already uses, too."
+    },
+    {
+     "question": "What does it cost to run?",
+     "answer": "There are two costs: building it, and paying for model usage each month. We estimate both before you decide."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Assess one workflow with us",
+  "text": "Pick a task that takes too many hours. We will tell you whether it needs a process change, a simple automation or AI.",
+  "button": "Assess an AI Opportunity"
+ },
+ "second": {
+  "label": "Check Whether a Task Suits AI",
+  "href": "/intelligence/ai-opportunity"
+ },
+ "seo": {
+  "title": "AI Automation Services for Business | Devwings",
+  "description": "AI automation services covering agents, knowledge assistants, machine learning and workflow automation, designed around your process with human control.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/ai-automation#page",
+   "url": "https://devwings.com/ai-automation",
+   "name": "AI Automation Services for Business | Devwings",
+   "description": "AI automation services covering agents, knowledge assistants, machine learning and workflow automation, designed around your process with human control.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/ai-automation#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/ai-automation#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/ai-automation#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/ai-automation#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI & Automation Systems",
+     "item": "https://devwings.com/ai-automation"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/ai-automation#service",
+   "name": "AI & Automation Systems",
+   "serviceType": "AI automation services",
+   "description": "AI automation services covering agents, knowledge assistants, machine learning and workflow automation, designed around your process with human control.",
+   "url": "https://devwings.com/ai-automation",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

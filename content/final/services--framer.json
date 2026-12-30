@@ -1,0 +1,279 @@
+{
+ "path": "/services/framer",
+ "name": "Framer Development",
+ "label": "Framer development",
+ "h1": "Framer website development for launches, campaigns and events",
+ "intro": "Launches, waitlists and campaigns often need a website quickly. Framer is a good choice for focused pages, and we make sure the message and structure are right too.",
+ "cta": "Discuss Framer",
+ "answer": {
+  "q": "What is Framer website development?",
+  "a": "Framer website development is the design and building of websites in Framer, a visual tool with built-in hosting, animation and a simple CMS. It suits startup sites, launches, campaigns and portfolios that need to look polished and go live quickly, with modest content needs."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Framer service covers",
+   "intro": [
+    "Launch dates don’t move, so the plan has to. We settle the message in the first few days, agree which pages are essential and leave the rest for after the announcement. Framer lets us design and build in the same place, which removes a whole handover.",
+    "You get a site with a clear story, light animation that guides the eye, working forms and basic search setup. We also show your team how to edit text, swap images and publish without disturbing the layout."
+   ],
+   "list": [
+    "Launch, campaign, event and portfolio sites",
+    "Copy and structure for one clear action",
+    "Responsive design with careful motion",
+    "Forms, analytics, domain and search setup"
+   ],
+   "photo": "/images/startups-founders-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A launch page live in a short time",
+   "label": "Sample project",
+   "art": "EarlyProduct",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A new product has a launch date, a clear message and no website."
+    },
+    {
+     "title": "What we do",
+     "text": "We shape the story, design one strong page and use motion only where it explains something."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A page in the client’s own Framer account that the team can edit."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "When Framer works well",
+   "items": [
+    {
+     "title": "Startup launch sites",
+     "text": "Five to ten pages with a clear story."
+    },
+    {
+     "title": "Campaign pages",
+     "text": "Up this week, retired next quarter."
+    },
+    {
+     "title": "Portfolios and studios",
+     "text": "Where movement is part of the message."
+    },
+    {
+     "title": "Event sites",
+     "text": "Dates, speakers, registration."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Using motion with purpose",
+   "intro": [
+    "Framer makes animation easy, so many sites overdo it. We use movement to show how something works or where to look next. We keep it short, respect visitors who switch motion off, and test on an ordinary phone. If an effect delays the headline, it goes."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our Framer process",
+   "items": [
+    {
+     "title": "Day one",
+     "text": "Agree the single action the site should lead to."
+    },
+    {
+     "title": "Then",
+     "text": "Write the words. Design follows."
+    },
+    {
+     "title": "Then",
+     "text": "Build pages, connect the form, set titles and previews."
+    },
+    {
+     "title": "Last",
+     "text": "Test on phones, publish, watch the first visitors."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "When to move beyond Framer",
+   "head": [
+    "What you notice",
+    "Where to go"
+   ],
+   "rows": [
+    [
+     "Several editors stepping on each other",
+     "Webflow"
+    ],
+    [
+     "Hundreds of articles",
+     "[WordPress](/services/wordpress)"
+    ],
+    [
+     "Visitors need to log in",
+     "[Web applications](/services/web-applications)"
+    ],
+    [
+     "Content shared with an app",
+     "[Sanity](/services/sanity)"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What to prepare",
+   "tap": true,
+   "list": [
+    "One sentence on what you do",
+    "Logo in vector format",
+    "Three to five real screenshots or photos",
+    "Someone who can approve within a day"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Framer, Webflow or WordPress",
+   "head": [
+    "Need",
+    "Framer",
+    "Webflow",
+    "WordPress"
+   ],
+   "rows": [
+    [
+     "Fast, polished launch",
+     "Strong",
+     "Good",
+     "Slower"
+    ],
+    [
+     "Large content library",
+     "Limited",
+     "Good",
+     "Strong"
+    ],
+    [
+     "Several editors",
+     "Basic",
+     "Good",
+     "Strong"
+    ],
+    [
+     "Custom functions",
+     "Limited",
+     "Moderate",
+     "Broad"
+    ]
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Framer questions",
+   "faqs": [
+    {
+     "question": "Is Framer good for SEO?",
+     "answer": "It handles titles, descriptions, sitemaps and fast hosting. It’s fine for small sites. Large content programmes are better served elsewhere."
+    },
+    {
+     "question": "Can we edit the site ourselves?",
+     "answer": "Yes. Text and image edits are simple. We record a short walk-through for your team."
+    },
+    {
+     "question": "How long does it take to build a Framer website?",
+     "answer": "A focused launch site often takes two to four weeks when the content is ready. The writing usually takes longer than the build, so begin there."
+    },
+    {
+     "question": "Can Framer handle a blog?",
+     "answer": "Yes, its CMS covers a simple blog or list of updates. If you plan hundreds of articles, several authors or advanced search features, choose a stronger content platform from the start."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your launch page",
+  "text": "Tell us the date, the message and the one action visitors should take. We will confirm what is realistic.",
+  "button": "Discuss Framer"
+ },
+ "second": {
+  "label": "Compare Webflow",
+  "href": "/services/webflow"
+ },
+ "seo": {
+  "title": "Framer Website Development for Launches | Devwings",
+  "description": "Framer website development for launches, startups and campaigns. A sharp site in little time, with a clear idea of when you'll need to move on.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/framer#page",
+   "url": "https://devwings.com/services/framer",
+   "name": "Framer Website Development for Launches | Devwings",
+   "description": "Framer website development for launches, startups and campaigns. A sharp site in little time, with a clear idea of when you'll need to move on.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/framer#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/framer#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/framer#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/framer#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Framer Development",
+     "item": "https://devwings.com/services/framer"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/framer#service",
+   "name": "Framer Development",
+   "serviceType": "Framer website development",
+   "description": "Framer website development for launches, startups and campaigns. A sharp site in little time, with a clear idea of when you'll need to move on.",
+   "url": "https://devwings.com/services/framer",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

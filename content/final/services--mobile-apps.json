@@ -1,0 +1,303 @@
+{
+ "path": "/services/mobile-apps",
+ "name": "Mobile App Development",
+ "label": "Mobile app development",
+ "h1": "Mobile app development for iOS and Android, built for daily use",
+ "intro": "A mobile app has to earn its place on someone’s phone. We help you decide whether you need one, choose the right platform and build an app people return to.",
+ "cta": "Discuss a Mobile App",
+ "answer": {
+  "q": "What does a mobile app development company do?",
+  "a": "A mobile app development company plans, designs, builds, tests and publishes apps for iPhone and Android. The work also includes the server behind the app, app store submission, crash monitoring and updates when phones and operating systems change."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What is included in mobile app development",
+   "intro": [
+    "People judge an app within the first minute. It must open quickly, explain itself without a tour and ask for permissions only when there is a reason. We design that first minute before anything else, because everything after it depends on people staying.",
+    "The service covers research, interface design, development for iOS and Android, the API behind the app, testing on real devices and store submission. After release we watch crashes and reviews, and plan updates around what people struggle with."
+   ],
+   "list": [
+    "Prototype you can hold and test on your own phone",
+    "One codebase for iOS and Android where it suits",
+    "Notifications, payments, maps and offline use as needed",
+    "Store listing, review submission and release support"
+   ],
+   "photo": "/images/core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An iPhone and Android app for customers on the move",
+   "label": "Sample project",
+   "art": "MobileApp",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Customers book through a website that is hard to use on a phone, and there is no way to tell them when something changes."
+    },
+    {
+     "title": "What we do",
+     "text": "We design the main journey for one hand, build the app for both stores and connect it to the existing system."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Store listings in the client’s own accounts, the source code and crash reports from the first test build."
+    }
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When a business needs a mobile app",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "People use it often, on the move",
+    "It needs the camera, location, Bluetooth or offline storage",
+    "Notifications carry real value, such as “your driver is here”",
+    "Staff work in places with poor signal"
+   ],
+   "other": [
+    "Customers visit once or twice a year",
+    "The content is mostly reading",
+    "You want an app because a competitor has one",
+    "The budget covers the build but not two years of updates"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Native or cross-platform development",
+   "head": [
+    "",
+    "Cross-platform (React Native, Flutter)",
+    "Native (Swift, Kotlin)"
+   ],
+   "rows": [
+    [
+     "Codebase",
+     "One, shared by both platforms",
+     "Two"
+    ],
+    [
+     "Good for",
+     "Most business and customer apps",
+     "Heavy graphics, deep device features"
+    ],
+    [
+     "Cost to build and maintain",
+     "Lower",
+     "Higher"
+    ],
+    [
+     "Risk",
+     "Some features wait for library support",
+     "Two teams can drift apart"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "The systems behind a mobile app",
+   "intro": [
+    "Behind almost every app sits a server, an admin panel, a notification service and an analytics setup. Estimates that leave those out look lower and grow later. We quote for the whole system and show each part separately, so you can compare fairly."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Types of mobile app we can build",
+   "items": [
+    {
+     "title": "Customer apps",
+     "text": "Booking, ordering, loyalty and account management."
+    },
+    {
+     "title": "Field staff apps",
+     "text": "Jobs, photos, signatures and sync when signal returns."
+    },
+    {
+     "title": "Marketplace apps",
+     "text": "Separate experiences for buyers and sellers. See [marketplaces](/solutions/marketplace-development)."
+    },
+    {
+     "title": "Companion apps",
+     "text": "A phone version of the few web app features people need away from their desk."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our mobile app development process",
+   "items": [
+    {
+     "title": "Define the return visit",
+     "text": "What brings a user back in week two?"
+    },
+    {
+     "title": "Prototype on a real phone",
+     "text": "Thumb reach, sunlight, one hand on a bus."
+    },
+    {
+     "title": "Build with test releases",
+     "text": "You install updates on your own device throughout."
+    },
+    {
+     "title": "Prepare the store listing",
+     "text": "Privacy answers, screenshots, review notes. Missing details here cause many rejections."
+    },
+    {
+     "title": "Release in stages",
+     "text": "A small share of users first, then everyone."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Included in every app project",
+   "tap": true,
+   "list": [
+    "Crash reporting from the first test build",
+    "Accessibility labels and dynamic text sizes",
+    "Analytics for the few actions that matter",
+    "Store accounts in your name, not ours"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Choosing Android, iPhone or both",
+   "intro": [
+    "Look at your own customers, not at global figures. In India and much of Asia most people carry Android phones. In the US, UK and Japan, iPhones are far more common among higher spenders. If you already have a website, analytics will tell you exactly which devices your visitors use. With a cross-platform build, launching on both costs only a little more than one, so the question matters most for native apps."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Supporting the app after release",
+   "intro": [
+    "New system versions break old assumptions. We plan yearly compatibility work and agree who watches crash reports, so the app you launch still opens in three years."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "React Native engineering",
+     "href": "/technology/react-native",
+     "text": "What one shared codebase can and can’t do."
+    },
+    {
+     "title": "Travel and transport",
+     "href": "/industries/travel-transport",
+     "text": "Apps for people and drivers on the move."
+    },
+    {
+     "title": "Maintenance and support",
+     "href": "/services/maintenance-support",
+     "text": "Yearly compatibility work and crash monitoring."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Mobile app questions",
+   "faqs": [
+    {
+     "question": "How much does it cost to build a mobile app?",
+     "answer": "The big factors are number of user types, offline use, payments, and how much of the back end already exists. Our [pricing guide](/pricing) shows how each one moves the figure."
+    },
+    {
+     "question": "How long does app store approval take?",
+     "answer": "Many reviews finish within a few days, though rejections and resubmissions add time. We leave space for that in the launch plan."
+    },
+    {
+     "question": "Can you update an app another team built?",
+     "answer": "Usually. We need the source code, store access and signing keys. If any are missing, tell us early."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your app idea",
+  "text": "Tell us who would open the app and why they would return next week. We will tell you if a mobile website would do the job.",
+  "button": "Discuss a Mobile App"
+ },
+ "second": {
+  "label": "Compare Web Applications",
+  "href": "/services/web-applications"
+ },
+ "seo": {
+  "title": "Mobile App Development for iOS & Android | Devwings",
+  "description": "Mobile app development for iOS and Android, native or cross-platform. Find out if you need an app at all, then build one people keep on their phone.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/mobile-apps#page",
+   "url": "https://devwings.com/services/mobile-apps",
+   "name": "Mobile App Development for iOS & Android | Devwings",
+   "description": "Mobile app development for iOS and Android, native or cross-platform. Find out if you need an app at all, then build one people keep on their phone.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/mobile-apps#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/mobile-apps#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/mobile-apps#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/mobile-apps#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Mobile App Development",
+     "item": "https://devwings.com/services/mobile-apps"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/mobile-apps#service",
+   "name": "Mobile App Development",
+   "serviceType": "mobile app development",
+   "description": "Mobile app development for iOS and Android, native or cross-platform. Find out if you need an app at all, then build one people keep on their phone.",
+   "url": "https://devwings.com/services/mobile-apps",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+  "path": "/",
+  "name": "Homepage",
+  "label": "Product Engineering · Digital Experience · AI · Growth",
+  "h1": "Engineering-led software, digital experiences and AI.",
+  "intro": "We help businesses turn ideas and complex challenges into meaningful digital products and experiences.",
+  "cta": "Discuss a Project",
+  "sections": [
+    {
+      "type": "proof",
+      "title": "Trusted by ambitious teams.",
+      "items": [
+        {
+          "title": "200+",
+          "text": "Digital Solutions"
+        },
+        {
+          "title": "80+",
+          "text": "Client Partnerships"
+        },
+        {
+          "title": "18+",
+          "text": "Years of Engineering Experience"
+        },
+        {
+          "title": "10+",
+          "text": "Countries Served"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore Our Work",
+          "href": "/work"
+        }
+      ]
+    },
+    {
+      "type": "capabilities",
+      "eyebrow": "What we do",
+      "title": "Four capabilities. One connected engineering partner.",
+      "intro": [
+        "We bring business understanding, thoughtful design and strong engineering together to build technology that works today and evolves with your business."
+      ],
+      "items": [
+        {
+          "title": "Product Engineering",
+          "label": "Build the right product. Build it to last.",
+          "text": "Custom software, SaaS platforms, web and mobile applications, APIs and connected systems built around real business requirements.",
+          "href": "/product-engineering",
+          "cta": "Explore Product Engineering",
+          "links": [
+            {
+              "label": "Custom Software Development",
+              "href": "/services/custom-software"
+            },
+            {
+              "label": "SaaS Product Development",
+              "href": "/services/saas-development"
+            },
+            {
+              "label": "Web Application Development",
+              "href": "/services/web-applications"
+            },
+            {
+              "label": "Mobile App Development",
+              "href": "/services/mobile-apps"
+            },
+            {
+              "label": "API Development & System Integration",
+              "href": "/solutions/system-integration"
+            }
+          ]
+        },
+        {
+          "title": "Digital Experience Systems",
+          "label": "Create digital experiences that work for your business.",
+          "text": "Websites, ecommerce platforms and digital experiences combining strategy, UX, design and development to connect brands with their audiences.",
+          "href": "/digital-experience",
+          "cta": "Explore Digital Experience",
+          "links": [
+            {
+              "label": "Website Design & Development",
+              "href": "/services/websites"
+            },
+            {
+              "label": "Ecommerce Development",
+              "href": "/services/ecommerce"
+            },
+            {
+              "label": "UI/UX Design",
+              "href": "/services/ui-ux-design"
+            },
+            {
+              "label": "WordPress Development",
+              "href": "/services/wordpress"
+            },
+            {
+              "label": "Shopify & WooCommerce Development",
+              "href": "/services/shopify"
+            }
+          ]
+        },
+        {
+          "title": "SEO & Performance Growth",
+          "label": "Build visibility. Attract the right audience. Create opportunities.",
+          "text": "Technical SEO, content strategy, search optimisation, AI search visibility, website performance and conversion improvement.",
+          "href": "/seo-performance-growth",
+          "cta": "Explore SEO & Performance Growth",
+          "links": [
+            {
+              "label": "Technical SEO",
+              "href": "/services/seo-ai-search"
+            },
+            {
+              "label": "SEO Strategy & Growth",
+              "href": "/seo-performance-growth"
+            },
+            {
+              "label": "Content Strategy & Optimisation",
+              "href": "/seo-performance-growth"
+            },
+            {
+              "label": "AI Search Optimisation (AEO)",
+              "href": "/services/seo-ai-search"
+            },
+            {
+              "label": "Website Performance & Conversion Optimisation",
+              "href": "/services/conversion-optimization"
+            }
+          ]
+        },
+        {
+          "title": "AI & Automation Systems",
+          "label": "Put AI to work where it makes a difference.",
+          "text": "LLM integrations, AI-powered applications, intelligent agents and connected workflows that reduce repetitive work and improve business operations.",
+          "href": "/ai-automation",
+          "cta": "Explore AI & Automation",
+          "links": [
+            {
+              "label": "AI Application Development",
+              "href": "/services/ai-development"
+            },
+            {
+              "label": "LLM Integration",
+              "href": "/services/llm-rag-integration"
+            },
+            {
+              "label": "AI Agents & Intelligent Assistants",
+              "href": "/services/ai-agents"
+            },
+            {
+              "label": "Business Process Automation",
+              "href": "/services/business-automation"
+            },
+            {
+              "label": "AI Workflow Integration",
+              "href": "/services/business-automation"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore All Services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "type": "challenges",
+      "eyebrow": "Start with your challenge",
+      "title": "What are you trying to solve?",
+      "intro": [
+        "Different challenges need different solutions. Let’s start with what matters to your business."
+      ],
+      "items": [
+        {
+          "title": "I have an idea and need to build the first version.",
+          "text": "Turn your idea into a digital product with the right features, architecture and technical foundation.",
+          "href": "/product-engineering",
+          "cta": "Explore: Product Engineering"
+        },
+        {
+          "title": "Our existing software is difficult to maintain.",
+          "text": "Improve, modernise or take over an existing platform and build a more reliable foundation for the future.",
+          "href": "/solutions/legacy-modernization",
+          "cta": "Explore: Legacy Modernisation"
+        },
+        {
+          "title": "Our website isn’t generating enough enquiries.",
+          "text": "Improve user experience, website performance, search visibility and conversion to make your digital presence work harder.",
+          "href": "/digital-experience",
+          "cta": "Explore: Digital Experience"
+        },
+        {
+          "title": "Our team spends too much time on repetitive work.",
+          "text": "Connect applications, automate manual processes and introduce practical AI solutions into everyday operations.",
+          "href": "/ai-automation",
+          "cta": "Explore: AI & Automation"
+        },
+        {
+          "title": "Our competitors are becoming more visible in search.",
+          "text": "Strengthen technical SEO, content and visibility across traditional search and emerging AI-driven discovery experiences.",
+          "href": "/seo-performance-growth",
+          "cta": "Explore: SEO & Performance Growth"
+        },
+        {
+          "title": "We need more engineering capacity or a dependable technology partner.",
+          "text": "Extend your team, strengthen delivery capabilities or bring in a partner to manage and evolve your technology projects.",
+          "href": "/engagement-models",
+          "cta": "Explore: Engagement Models"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore All Solutions",
+          "href": "/solutions"
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "eyebrow": "Our work, in practice",
+      "title": "Real business challenges. Thoughtful digital solutions.",
+      "intro": [
+        "Every project has a different starting point. Our work reflects how product thinking, design and engineering come together to address real business requirements."
+      ],
+      "items": [
+        {
+          "title": "KPI Digital",
+          "label": "Data & AI Services",
+          "text": "A business-focused digital platform presenting data analytics and AI services through a clear experience that helps visitors understand the offering and take the next step.",
+          "href": "/work"
+        },
+        {
+          "title": "Pip Pip Yalah",
+          "label": "Travel & Ride Sharing",
+          "text": "A travel platform with booking functionality designed to make planning journeys between cities easier.",
+          "href": "/work/pip-pip-yalah"
+        },
+        {
+          "title": "World Caregivers",
+          "label": "Care Services",
+          "text": "A digital platform connecting caregivers and employers, supported by useful information, resources and clear next steps.",
+          "href": "/work/world-caregivers"
+        },
+        {
+          "title": "Metrotest",
+          "label": "Electrical Safety · New Zealand",
+          "text": "A modern digital experience bringing electrical testing, training services and products together in one accessible platform.",
+          "href": "/work"
+        },
+        {
+          "title": "Big Bang",
+          "label": "Business Technology",
+          "text": "A website revamp focused on a modern interface, improved performance and stronger search foundations.",
+          "href": "/work/bigbang"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore All Work",
+          "href": "/work"
+        }
+      ]
+    },
+    {
+      "type": "feedback",
+      "eyebrow": "Client perspectives",
+      "title": "Good work is measured by more than what gets delivered.",
+      "sample": true,
+      "note": "DUMMY REVIEWS, asked for by the owner on 2026-12-30: these people and companies do not exist. Replace them with real, approved client feedback before the website goes live, then remove \"sample\" and this note.",
+      "items": [
+        {
+          "title": "Daniel Mercer",
+          "label": "Operations Director, Harlow Freight",
+          "text": "Before giving us a price, they asked why we needed half of the features on our list. We launched with a smaller product, and our dispatch team was using it from the first week."
+        },
+        {
+          "title": "Sofia Lindberg",
+          "label": "Head of Ecommerce, Fjordhem Living",
+          "text": "Our store had been patched for years. Devwings showed us what was worth keeping, rebuilt the rest and kept orders running through the whole move."
+        },
+        {
+          "title": "Rohan Bhatnagar",
+          "label": "Founder, Medora Care",
+          "text": "What I value most came after launch. When something needs to change, we speak to the same engineers who built it, and they already know how our clinic works."
+        }
+      ]
+    },
+    {
+      "type": "difference",
+      "eyebrow": "The Devwings difference",
+      "title": "Good technology decisions start before development.",
+      "intro": [
+        "We look beyond the immediate requirement to understand your business, challenge assumptions and build solutions that make sense today and over time."
+      ],
+      "items": [
+        {
+          "title": "We question before we build.",
+          "text": "We understand the problem, challenge assumptions and identify the right solution before development begins."
+        },
+        {
+          "title": "Engineering decisions with a reason.",
+          "text": "We choose technology and architecture based on business needs and long-term value."
+        },
+        {
+          "title": "Direct collaboration.",
+          "text": "Work directly with the people who understand, plan and engineer your solution."
+        },
+        {
+          "title": "We think beyond launch.",
+          "text": "We help improve platforms, introduce new capabilities and adapt as your business evolves."
+        }
+      ],
+      "links": [
+        {
+          "label": "Get to Know Devwings",
+          "href": "/about"
+        }
+      ],
+      "person": {
+        "label": "Leadership",
+        "name": "Prafull Gupta",
+        "role": "Co-founder, Devwings",
+        "text": "A technology and product leader focused on turning complex business challenges into practical digital solutions through thoughtful product strategy and engineering."
+      }
+    },
+    {
+      "type": "audience",
+      "eyebrow": "Who we help",
+      "title": "Different businesses. Different ambitions.",
+      "intro": [
+        "Our approach adapts to the goals, challenges and technology needs of every business."
+      ],
+      "items": [
+        {
+          "title": "Startups & Founders",
+          "text": "Turn an idea into a product with a clear direction. Make informed decisions, prioritise what matters and build the right technical foundation.",
+          "href": "/startups-founders",
+          "cta": "For Startups & Founders"
+        },
+        {
+          "title": "Businesses & Brands",
+          "text": "Strengthen your digital presence, improve business systems and create better experiences for your customers.",
+          "href": "/businesses-brands",
+          "cta": "For Businesses & Brands"
+        },
+        {
+          "title": "Scale-ups & Enterprise",
+          "text": "Modernise existing platforms, connect systems and extend engineering capabilities to support growing business complexity.",
+          "href": "/scale-ups-enterprise",
+          "cta": "For Scale-ups & Enterprise"
+        },
+        {
+          "title": "Agencies & Studios",
+          "text": "Extend your delivery capabilities with a dependable technology partner supporting your digital, creative and client projects.",
+          "href": "/agencies-studios",
+          "cta": "For Agencies & Studios"
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "eyebrow": "How we work",
+      "title": "Understand the challenge. Define the direction. Build with purpose.",
+      "intro": [
+        "Good projects need a shared understanding of the objective, clear decisions and consistent collaboration."
+      ],
+      "items": [
+        {
+          "title": "Understand",
+          "text": "Learn about your business, users, goals and challenges. Establish what the work needs to achieve."
+        },
+        {
+          "title": "Define",
+          "text": "Shape requirements, priorities, scope, user experience and technical direction into a practical plan."
+        },
+        {
+          "title": "Build",
+          "text": "Design, engineer, integrate and test, keeping communication and progress visible throughout delivery."
+        },
+        {
+          "title": "Evolve",
+          "text": "Improve performance, develop new capabilities and adapt your platform as your business needs change."
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore Our Process",
+          "href": "/process"
+        },
+        {
+          "label": "Explore Engagement Models",
+          "href": "/engagement-models"
+        }
+      ]
+    },
+    {
+      "type": "more",
+      "eyebrow": "Thinking beyond delivery",
+      "title": "Better decisions lead to better technology.",
+      "items": [
+        {
+          "title": "Pricing & Investment",
+          "text": "Understand the factors that shape project scope, complexity and investment.",
+          "href": "/pricing",
+          "cta": "Explore Pricing"
+        },
+        {
+          "title": "Engagement Models",
+          "text": "Explore ways to work with Devwings, from defined projects to ongoing engineering partnerships.",
+          "href": "/engagement-models",
+          "cta": "Explore Engagement Models"
+        },
+        {
+          "title": "Our Insights",
+          "text": "Explore practical perspectives on product engineering, digital experiences, AI, search and business technology.",
+          "href": "/insights",
+          "cta": "Explore Insights"
+        }
+      ]
+    },
+    {
+      "type": "enquiry",
+      "title": "Have something important to build, improve or figure out?",
+      "intro": [
+        "Tell us what you’re working on. Let’s work out the right next step."
+      ],
+      "links": [
+        {
+          "label": "Discuss a Project",
+          "href": "#enquiry"
+        }
+      ],
+      "formTitle": "Project Enquiry Form"
+    }
+  ],
+  "second": {
+    "label": "Explore Our Work",
+    "href": "/work"
+  },
+  "seo": {
+    "title": "Devwings | Software Development & Technology Partner",
+    "description": "Devwings plans, builds and looks after software, websites, AI workflows and search growth. We ask before we build, and we stay after we deliver.",
+    "index": true
+  },
+  "schema": [
+    {
+      "@type": "WebPage",
+      "@id": "https://devwings.com/#page",
+      "url": "https://devwings.com/",
+      "name": "Devwings | Software Development & Technology Partner",
+      "description": "Devwings plans, builds and looks after software, websites, AI workflows and search growth. We ask before we build, and we stay after we deliver.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devwings.com/#site"
+      },
+      "about": {
+        "@id": "https://devwings.com/#org"
+      },
+      "publisher": {
+        "@id": "https://devwings.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://devwings.com/assets/og.png"
+      }
+    }
+  ]
+}

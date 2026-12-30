@@ -1,0 +1,307 @@
+{
+ "path": "/seo-performance-growth",
+ "name": "SEO & Performance Growth",
+ "label": "SEO & performance growth",
+ "h1": "Performance growth agency for SEO, paid ads and conversion",
+ "intro": "We look at how people find you, what they see and why they leave. Then we fix the weakest link first, even when it is the website and not the marketing.",
+ "cta": "Discuss Growth Goals",
+ "sections": [
+  {
+   "type": "challenge",
+   "title": "When more traffic does not mean more business",
+   "intro": [
+    "Visibility alone doesn’t create growth. You need the right audience, relevant information and an easy next step."
+   ],
+   "list": [
+    "Your website isn’t attracting enough relevant organic traffic",
+    "Competitors are appearing for searches that matter to your business",
+    "Content is published without generating meaningful enquiries",
+    "Paid campaigns generate activity but inconsistent returns",
+    "You aren’t sure where your marketing budget delivers the most value"
+   ],
+   "items": [
+    {
+     "title": "Limited search visibility",
+     "text": "Your site isn’t reaching people who are actively searching for what you do."
+    },
+    {
+     "title": "Content without clear intent",
+     "text": "Articles attract visitors but don’t answer what a buyer needs to decide."
+    },
+    {
+     "title": "Performance without clear measurement",
+     "text": "Disconnected data hides which channels are contributing to growth."
+    }
+   ],
+   "label": "Does this sound familiar?",
+   "banner": {
+    "title": "Better growth starts with understanding where demand is being lost.",
+    "text": "Then improving that, before spending more."
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Four growth levers, in the order we usually work",
+   "items": [
+    {
+     "title": "Search foundations",
+     "href": "/services/seo-ai-search",
+     "text": "If Google cannot crawl it or buyers never search for it, publishing more will not help."
+    },
+    {
+     "title": "Conversion",
+     "href": "/services/conversion-optimization",
+     "text": "Doubling the share of visitors who enquire has the same effect as doubling traffic."
+    },
+    {
+     "title": "Paid demand",
+     "href": "/services/paid-ads",
+     "text": "Useful for speed and testing, once the page can convert."
+    },
+    {
+     "title": "Presence",
+     "href": "/services/social-media",
+     "text": "Social and video that support a buying decision someone is already making."
+    }
+   ]
+  },
+  {
+   "type": "approach",
+   "title": "How we build a growth plan",
+   "intro": [
+    "Growth takes more than separate SEO tactics or campaigns. We connect the right activities around measurable goals."
+   ],
+   "items": [
+    {
+     "title": "Understand before optimizing",
+     "text": "We assess search visibility, technical foundations, audience, competitors and current results."
+    },
+    {
+     "title": "Build around search intent",
+     "text": "We match technical SEO and content to what customers look for and how they decide."
+    },
+    {
+     "title": "Connect discovery and conversion",
+     "text": "Search, content, ads and landing pages work as one journey from first visit to enquiry."
+    },
+    {
+     "title": "Measure, learn and improve",
+     "text": "We track indicators that mean something and keep refining what works."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why engineering matters in growth work",
+   "intro": [
+    "SEO audits often end as a list the client’s developers never get to. We write the list and then do the work: redirects, templates, structured data, page speed, forms, tracking. The marketing plan and the codebase sit with one team, so fixes are made quickly and responsibility is clear."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The measures we use and the ones we ignore",
+   "head": [
+    "We report on",
+    "We treat as background noise"
+   ],
+   "rows": [
+    [
+     "Qualified enquiries by source",
+     "Total impressions"
+    ],
+    [
+     "Cost per sale or per booked call",
+     "Clicks alone"
+    ],
+    [
+     "Pages that start real conversations",
+     "Follower counts"
+    ],
+    [
+     "Visibility for buyer questions, with dates",
+     "A single “SEO score”"
+    ]
+   ]
+  },
+  {
+   "type": "figures",
+   "title": "A measured client result",
+   "intro": [
+    "Strokearts: SEO and web design, as published in our case notes."
+   ],
+   "items": [
+    {
+     "title": "+180%",
+     "text": "Organic traffic"
+    },
+    {
+     "title": "80%",
+     "text": "Of tracked keywords in the top 10"
+    },
+    {
+     "title": "+92%",
+     "text": "Qualified leads"
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "What we ask before recommending a channel",
+   "tap": true,
+   "list": [
+    "What is a customer worth to you over two years?",
+    "How many enquiries can your team handle well each week?",
+    "Which past campaign worked, and do you know why?",
+    "What do your best customers say when you ask how they chose you?"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When growth work is worth starting",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You sell something people already look for, or compare",
+    "You can act on site changes within weeks",
+    "Someone on your side can answer questions about customers"
+   ],
+   "other": [
+    "You need results this month from organic search",
+    "You want a fixed number of backlinks or posts",
+    "You need guaranteed rankings, which no supplier can honestly offer"
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Selected client work",
+   "intro": [
+    "Projects where better digital foundations and stronger visibility went hand in hand."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Growth questions",
+   "faqs": [
+    {
+     "question": "Should I spend on SEO or paid ads first?",
+     "answer": "Paid ads show quickly whether an offer converts. SEO builds slower and keeps working when spending stops. If your page has never converted, test with a small paid budget first, then invest in search."
+    },
+    {
+     "question": "How long until SEO shows results?",
+     "answer": "Technical fixes can show within weeks. New content in a competitive topic usually needs several months. We agree early signals to watch so you are not waiting blind."
+    },
+    {
+     "question": "Do you guarantee rankings or AI mentions?",
+     "answer": "No. We commit to the work, the reporting and the reasoning. Search engines and AI tools decide the rest."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Find the weakest point in your growth",
+  "text": "Tell us your main channel and what a good enquiry is worth. We will suggest what to examine first.",
+  "button": "Discuss Growth Goals"
+ },
+ "second": {
+  "label": "See the SEO Service",
+  "href": "/services/seo-ai-search"
+ },
+ "seo": {
+  "title": "SEO & Performance Growth Agency | Devwings",
+  "description": "Search, content, paid media and conversion planned by engineers and marketers together. Growth work judged by enquiries and sales, not traffic charts.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/seo-performance-growth#page",
+   "url": "https://devwings.com/seo-performance-growth",
+   "name": "SEO & Performance Growth Agency | Devwings",
+   "description": "Search, content, paid media and conversion planned by engineers and marketers together. Growth work judged by enquiries and sales, not traffic charts.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/seo-performance-growth#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/seo-performance-growth#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/seo-performance-growth#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/seo-performance-growth#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO & Performance Growth",
+     "item": "https://devwings.com/seo-performance-growth"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/seo-performance-growth#service",
+   "name": "SEO & Performance Growth",
+   "serviceType": "performance growth agency",
+   "description": "Search, content, paid media and conversion planned by engineers and marketers together. Growth work judged by enquiries and sales, not traffic charts.",
+   "url": "https://devwings.com/seo-performance-growth",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

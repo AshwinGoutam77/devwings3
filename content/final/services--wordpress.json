@@ -1,0 +1,265 @@
+{
+ "path": "/services/wordpress",
+ "name": "WordPress Development",
+ "label": "WordPress development",
+ "h1": "WordPress development company for fast, secure sites your team can edit",
+ "intro": "Most WordPress problems come from how a site is assembled. We build with fewer parts, so your site stays fast, secure and easy to edit.",
+ "cta": "Discuss WordPress",
+ "answer": {
+  "q": "What does a WordPress development company do?",
+  "a": "A WordPress development company designs, builds, fixes and maintains WordPress websites. The work includes custom themes and plugins, speed and security improvements, content migration, integrations and support. A good one keeps the site simple enough for your team to edit safely."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our WordPress development covers",
+   "intro": [
+    "We take on new builds, redesigns and sites that have become slow or fragile. In each case we ask the same thing: what does your team need to change every week? Those parts become simple editing blocks. Everything else is locked down so it can’t break by accident.",
+    "Our builds use a light custom theme, a short list of well-kept plugins and proper hosting. You get a site that loads quickly, updates without drama and doesn’t need us for every new page."
+   ],
+   "list": [
+    "Custom themes and editing blocks for your content",
+    "Speed, security and plugin clean-up on existing sites",
+    "Migration from other platforms, with redirects",
+    "Training, documentation and ongoing care"
+   ],
+   "photo": "/images/core-capabilities-challenge.webp"
+  },
+  {
+   "type": "text",
+   "title": "Our plugin policy",
+   "intro": [
+    "Every plugin is code from a stranger with access to your site. Before adding one we ask four things: is it maintained, does it do one job, what happens if we remove it, and could twenty lines of our own code replace it? A typical business site we would plan needs around ten, not forty."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "WordPress services",
+   "items": [
+    {
+     "title": "New sites",
+     "text": "Custom themes using the block editor, so editors get flexible sections that can’t break the design."
+    },
+    {
+     "title": "Repairs",
+     "text": "Slow, hacked or half-updated sites brought back to health."
+    },
+    {
+     "title": "Speed work",
+     "text": "Hosting, caching, images and removing what isn’t used."
+    },
+    {
+     "title": "Migrations",
+     "text": "From page builders, old themes or other systems."
+    },
+    {
+     "title": "Integrations",
+     "text": "CRM, booking, membership and payment tools."
+    },
+    {
+     "title": "Online shops",
+     "text": "Through [WooCommerce](/services/woocommerce)."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Page builder or custom theme",
+   "head": [
+    "",
+    "Page builder",
+    "Custom block theme"
+   ],
+   "rows": [
+    [
+     "Launch speed",
+     "Faster",
+     "Moderate"
+    ],
+    [
+     "Freedom for editors",
+     "Very high, including freedom to break things",
+     "High, within safe limits"
+    ],
+    [
+     "Page weight",
+     "Heavier",
+     "Lighter"
+    ],
+    [
+     "Changing later",
+     "Hard to leave",
+     "Easier"
+    ]
+   ]
+  },
+  {
+   "type": "work",
+   "title": "WordPress projects",
+   "items": [
+    {
+     "title": "Big Bang",
+     "label": "WordPress website revamp",
+     "text": "Modern interface, faster loading and SEO improvements."
+    },
+    {
+     "title": "KPI Digital",
+     "label": "WordPress platform",
+     "text": "A site presenting the company’s AI and data analytics capabilities."
+    },
+    {
+     "title": "Metrotest",
+     "label": "WordPress redesign",
+     "text": "Test and tag service provider in New Zealand."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "A quick WordPress health check",
+   "tap": true,
+   "list": [
+    "Count your active plugins, then ask who chose each one",
+    "Check when the site last had a full backup",
+    "Look for users with admin access who have left",
+    "Open your homepage on mobile data and count the seconds",
+    "Try editing a page yourself and note where you hesitate"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When WordPress is the right choice",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You publish regularly",
+    "Several people edit content",
+    "You want to own the site and move hosts freely"
+   ],
+   "other": [
+    "You need an app with complex logic ([web applications](/services/web-applications))",
+    "You sell products and nothing else ([Shopify](/services/shopify) may be simpler)",
+    "Nobody will apply updates, and you don’t want a [support plan](/services/maintenance-support)"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Headless WordPress",
+     "href": "/services/headless-wordpress",
+     "text": "When a separate front end is worth the extra work."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "WordPress questions",
+   "faqs": [
+    {
+     "question": "Can you work on our existing theme?",
+     "answer": "Usually. If the theme is abandoned or heavily patched, we’ll show you whether repair or replacement costs less."
+    },
+    {
+     "question": "How long does a WordPress site take?",
+     "answer": "Content and approvals set the pace more than code. Ready content can shorten the schedule by weeks."
+    },
+    {
+     "question": "Will we be able to edit everything ourselves?",
+     "answer": "Text, images, pages and posts, yes. We lock only the parts that would break the layout."
+    },
+    {
+     "question": "How much does a WordPress website cost?",
+     "answer": "WordPress itself is free. You pay for design, development, content, hosting, any paid plugins and upkeep. A focused company site costs much less than one with memberships, bookings or several languages. We scope it before quoting."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your WordPress site",
+  "text": "Send the address and the task that takes your team too long. We will tell you what we would check first.",
+  "button": "Discuss WordPress"
+ },
+ "second": {
+  "label": "See Maintenance & Support",
+  "href": "/services/maintenance-support"
+ },
+ "seo": {
+  "title": "WordPress Development Company in India | Devwings",
+  "description": "WordPress development with lean themes, few plugins and an editor your team enjoys. New builds, rescues, speed fixes and careful migrations.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/wordpress#page",
+   "url": "https://devwings.com/services/wordpress",
+   "name": "WordPress Development Company in India | Devwings",
+   "description": "WordPress development with lean themes, few plugins and an editor your team enjoys. New builds, rescues, speed fixes and careful migrations.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/wordpress#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/wordpress#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/wordpress#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/wordpress#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "WordPress Development",
+     "item": "https://devwings.com/services/wordpress"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/wordpress#service",
+   "name": "WordPress Development",
+   "serviceType": "WordPress development company",
+   "description": "WordPress development with lean themes, few plugins and an editor your team enjoys. New builds, rescues, speed fixes and careful migrations.",
+   "url": "https://devwings.com/services/wordpress",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "path": "/technology/laravel",
+ "name": "Laravel Engineering",
+ "label": "Laravel engineering",
+ "h1": "Laravel development company for business systems and back-office software",
+ "intro": "Laravel is well suited to quotes, approvals, invoices, stock and reporting. We build and maintain Laravel systems that the next developer can understand.",
+ "cta": "Discuss Technical Requirements",
+ "answer": {
+  "q": "What does a Laravel development company do?",
+  "a": "A Laravel development company builds and maintains web applications using Laravel, a PHP framework. Typical projects are internal systems, portals, APIs, booking tools and SaaS products. The work covers architecture, development, testing, upgrades, hosting and long-term support."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Laravel development covers",
+   "intro": [
+    "Laravel gives you login, queues, scheduled jobs, email and database tools that have been tested by a very large community. We use that head start to spend your budget on what is particular to your business: pricing rules, approvals, documents and reports.",
+    "We build new systems, extend existing ones and bring old versions up to date. Code follows Laravel’s own conventions, so another Laravel developer can pick it up without a guided tour."
+   ],
+   "list": [
+    "Business systems, portals, APIs and SaaS back ends",
+    "Admin panels and role-based access",
+    "Upgrades from unsupported versions",
+    "Tests, queues, monitoring and deployment"
+   ],
+   "photo": "/images/businesses-brands-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A business system built on Laravel",
+   "label": "Sample project",
+   "art": "Foundation",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A company needs roles, approvals, invoices and reports in one place, and expects to use it for years."
+    },
+    {
+     "title": "What we do",
+     "text": "We build it on Laravel with business rules in clear classes, automatic tests and queues for slow jobs."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A tested codebase that another Laravel developer can pick up."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Why Laravel suits business systems",
+   "items": [
+    {
+     "title": "Batteries included",
+     "text": "Login, queues, email, scheduling and validation come ready, so budget goes to your rules."
+    },
+    {
+     "title": "Readable code",
+     "text": "Strong conventions mean fewer surprises for a new developer."
+    },
+    {
+     "title": "Large talent pool",
+     "text": "Easy to hire for, in India and elsewhere."
+    },
+    {
+     "title": "Predictable releases",
+     "text": "Yearly versions with published support dates."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How to recognise a healthy Laravel codebase",
+   "list": [
+    "Controllers are short, and business rules live in their own classes",
+    "Slow work such as emails and exports runs in queues",
+    "Permission checks use policies, not scattered conditions",
+    "Database changes are in migrations, never made by hand",
+    "Tests cover money and access at the least",
+    "The version still receives security fixes"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we upgrade an older Laravel application",
+   "items": [
+    {
+     "title": "Check",
+     "text": "Current version, packages and custom changes to the framework."
+    },
+    {
+     "title": "Cover",
+     "text": "Add tests around the paths that must not break."
+    },
+    {
+     "title": "Step",
+     "text": "One major version at a time."
+    },
+    {
+     "title": "Replace",
+     "text": "Packages that were abandoned along the way."
+    },
+    {
+     "title": "Release",
+     "text": "Staged, with a quick way back."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Laravel or Node.js",
+   "head": [
+    "Laravel",
+    "Node.js"
+   ],
+   "rows": [
+    [
+     "Forms, records, reports",
+     "Live data, streaming, many connections"
+    ],
+    [
+     "Structure decided for you",
+     "Structure is yours to decide"
+    ],
+    [
+     "PHP hosting almost anywhere",
+     "One language on front and back"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Laravel performance",
+   "intro": [
+    "“PHP is slow” is an old complaint. In real applications the delay nearly always comes from the database: missing indexes, or a page that quietly runs two hundred queries. We look there first. Caching and long-running workers come after, if they’re needed at all."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Where it fits",
+   "items": [
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "The kind of system Laravel is best at."
+    },
+    {
+     "title": "Project recovery",
+     "href": "/services/project-recovery",
+     "text": "Inherited Laravel projects are common here."
+    },
+    {
+     "title": "Technology overview",
+     "href": "/technology",
+     "text": "How it compares with our other choices."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What shapes a budget and how to reduce it."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Laravel questions",
+   "faqs": [
+    {
+     "question": "Is Laravel suitable for enterprise applications?",
+     "answer": "Yes, when it’s structured well. It supports queues, caching, multiple databases and horizontal scaling. Architecture matters more than the framework’s name."
+    },
+    {
+     "question": "Can you take over our existing Laravel project?",
+     "answer": "Yes. We start with a review of version, packages, structure and tests, then give you a prioritised list."
+    },
+    {
+     "question": "Should we use a starter kit or admin package?",
+     "answer": "They save time for internal screens. We check licensing and how hard it would be to leave before adding one."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your Laravel project",
+  "text": "Tell us the Laravel version and what you need to change. We will explain what to review first.",
+  "button": "Discuss Technical Requirements"
+ },
+ "second": {
+  "label": "See Custom Software",
+  "href": "/services/custom-software"
+ },
+ "seo": {
+  "title": "Laravel Development Company for Business Systems | Devwings",
+  "description": "Laravel development for order systems, portals and admin-heavy products. Clear structure, queues, permissions and upgrades handled on schedule.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/technology/laravel#page",
+   "url": "https://devwings.com/technology/laravel",
+   "name": "Laravel Development Company for Business Systems | Devwings",
+   "description": "Laravel development for order systems, portals and admin-heavy products. Clear structure, queues, permissions and upgrades handled on schedule.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/technology/laravel#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/technology/laravel#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology approach",
+     "item": "https://devwings.com/technology"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Laravel Engineering",
+     "item": "https://devwings.com/technology/laravel"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+.toc-container {
+  width: 240px;
+}
+
+.toc-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.toc-timeline-wrapper {
+  position: relative;
+}
+
+/* Background vertical line */
+.toc-line-bg {
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  bottom: 16px;
+  width: 2px;
+  background: gray;
+  z-index: 1;
+}
+
+/* Dynamic filling line */
+.toc-line-active {
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  width: 2px;
+  background:var(--color-primary);
+  z-index: 2;
+  transition: height 0.3s ease-out;
+}
+
+.toc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.toc-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+/* Circle badges */
+.toc-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.toc-circle.active-circle {
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 0 12px #0a64bc7a;
+}
+
+/* Labels */
+.toc-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  line-height: 1.3;
+  transition: color 0.25s ease;
+}
+
+.toc-label.active-label {
+  color: #0f172a;
+  font-weight: 700;
+}

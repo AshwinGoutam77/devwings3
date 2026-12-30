@@ -1,0 +1,254 @@
+{
+ "path": "/technology/nodejs",
+ "name": "Node.js Engineering",
+ "label": "Node.js engineering",
+ "h1": "Node.js development services for APIs and live features",
+ "intro": "Most back ends spend their time waiting: for a database, a payment provider, a courier’s API. Node.js handles thousands of those waits with little fuss. That is its real strength.",
+ "cta": "Discuss Technical Requirements",
+ "answer": {
+  "q": "What are Node.js development services?",
+  "a": "Node.js development services build the server side of web and mobile products using JavaScript. Common projects are APIs, live chat and tracking, integrations and back ends for AI features. Node.js is strongest when a service handles many small requests at once."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Node.js development covers",
+   "intro": [
+    "Most of our Node.js work sits between other things. It gathers data from three systems and gives a phone app one tidy answer. It listens for a payment event and updates an order. It streams a reply from an AI model while the user watches.",
+    "That position makes reliability the main feature. We agree how each service behaves when a neighbour is slow or offline, set limits so one customer can’t crowd out the rest, and record enough to explain any failure afterwards."
+   ],
+   "list": [
+    "REST and GraphQL APIs for web and mobile apps",
+    "Live updates, chat, tracking and notifications",
+    "Integration services, webhooks and background jobs",
+    "Upgrades, tests and monitoring for existing services"
+   ],
+   "photo": "/images/startups-founders-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A live update service built with Node.js",
+   "label": "Sample project",
+   "art": "Api",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Customers refresh a page to see whether something has changed, and the main system slows down."
+    },
+    {
+     "title": "What we do",
+     "text": "We build a small Node.js service that sends updates as they happen, with time limits and retries on every outside call."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A monitored service with logs, tests and clear documentation."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Where we use Node.js",
+   "items": [
+    {
+     "title": "APIs for apps and front ends",
+     "text": "Quick responses from several sources."
+    },
+    {
+     "title": "Live features",
+     "text": "Chat, tracking, notifications, shared editing."
+    },
+    {
+     "title": "Integration services",
+     "text": "Listening for events and passing them on. See [system integration](/solutions/system-integration)."
+    },
+    {
+     "title": "Back ends for AI features",
+     "text": "Streaming answers and managing tool calls."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Where we choose something else",
+   "intro": [
+    "Long calculations block everything else in a Node.js process. For image processing, forecasting or heavy reports we use Python or a separate worker. For admin-heavy business software, [Laravel](/technology/laravel) gives you more out of the box. Two well-chosen tools beat one stretched too far."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What makes a Node.js service dependable",
+   "list": [
+    "Every outside call has a time limit",
+    "Retries are safe, so nobody is charged twice",
+    "Queues absorb sudden bursts",
+    "It shuts down cleanly during a release",
+    "Logs carry one ID through every step of a request",
+    "Memory is watched, since slow leaks bring services down at night"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Plain framework or structured framework",
+   "head": [
+    "",
+    "Express or Fastify",
+    "NestJS"
+   ],
+   "rows": [
+    [
+     "Suits",
+     "Small, focused services",
+     "Larger teams and many modules"
+    ],
+    [
+     "Structure",
+     "You decide",
+     "Decided for you"
+    ],
+    [
+     "Risk",
+     "Every service looks different",
+     "More to learn"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we plan an API",
+   "items": [
+    {
+     "title": "Agree the contract",
+     "text": "Names, shapes, errors. Front end and back end start together."
+    },
+    {
+     "title": "Set limits",
+     "text": "Who can call it, how often."
+    },
+    {
+     "title": "Build the riskiest connection first"
+    },
+    {
+     "title": "Load test with realistic traffic"
+    },
+    {
+     "title": "Document with examples that run"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What we review in an existing service",
+   "tap": true,
+   "list": [
+    "Supported Node.js version and up-to-date packages",
+    "Error handling, timeouts and retries on every outside call",
+    "Memory use over days, not minutes",
+    "Input checks, rate limits and secrets handling",
+    "Logs that let you follow one request from start to finish"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "See also",
+   "items": [
+    {
+     "title": "Technology overview",
+     "href": "/technology",
+     "text": "Our full reasoning."
+    },
+    {
+     "title": "SaaS development",
+     "href": "/services/saas-development",
+     "text": "Products that often have a Node.js back end."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What shapes a budget and how to reduce it."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Node.js questions",
+   "faqs": [
+    {
+     "question": "Is Node.js good for large applications?",
+     "answer": "Yes, with a clear structure and TypeScript. Without them, large codebases become hard to follow."
+    },
+    {
+     "question": "Can Node.js work with our SQL database?",
+     "answer": "Yes. It works with PostgreSQL, MySQL, SQL Server and others."
+    },
+    {
+     "question": "Node.js or Python for an AI product?",
+     "answer": "Many products use both: Node.js for the app and live updates, Python for models and data."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your API or service",
+  "text": "Tell us what the service must connect to and what happens if it stops. We will plan from there.",
+  "button": "Discuss Technical Requirements"
+ },
+ "second": {
+  "label": "See System Integration",
+  "href": "/solutions/system-integration"
+ },
+ "seo": {
+  "title": "Node.js Development Services & APIs | Devwings",
+  "description": "Node.js development for APIs, live features and services that talk to many systems. Built with timeouts, retries and monitoring from the start.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/technology/nodejs#page",
+   "url": "https://devwings.com/technology/nodejs",
+   "name": "Node.js Development Services & APIs | Devwings",
+   "description": "Node.js development for APIs, live features and services that talk to many systems. Built with timeouts, retries and monitoring from the start.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/technology/nodejs#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/technology/nodejs#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology approach",
+     "item": "https://devwings.com/technology"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Node.js Engineering",
+     "item": "https://devwings.com/technology/nodejs"
+    }
+   ]
+  }
+ ]
+}

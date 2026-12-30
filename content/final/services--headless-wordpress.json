@@ -1,0 +1,283 @@
+{
+ "path": "/services/headless-wordpress",
+ "name": "Headless WordPress Development",
+ "label": "Headless WordPress development",
+ "h1": "Headless WordPress development: when it pays off and how we build it",
+ "intro": "In a headless setup, WordPress stores the content and a separate application shows it. That can be excellent. It can also double your moving parts for no visible benefit. Here is how to tell.",
+ "cta": "Discuss a Headless Build",
+ "answer": {
+  "q": "What is headless WordPress?",
+  "a": "Headless WordPress uses WordPress only for editing and storing content. A separate front end, often built with Next.js, fetches that content through an API and shows it to visitors. You gain freedom and speed potential, and you take on a second system to build and maintain."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our headless WordPress service covers",
+   "intro": [
+    "The first thing we do is test whether you need it. Many sites get the speed they want from better hosting, fewer plugins and a lighter theme, at a fraction of the cost. If that is your case, we’ll say so and do that instead.",
+    "When headless is right, we keep the editor your team knows, build a fast front end and replace the plugin features that no longer work by themselves. Previews, forms, search and redirects are planned from the first week, not discovered in the last."
+   ],
+   "list": [
+    "Feasibility check against a well-built normal site",
+    "Next.js front end with WordPress as the source",
+    "Working previews, forms, menus and search",
+    "Monitoring for both systems, and one support contact"
+   ],
+   "photo": "/images/agencies-studios-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A familiar editor with a faster front end",
+   "label": "Sample project",
+   "art": "Integration",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Editors like WordPress, but the public site is slow and hard to extend."
+    },
+    {
+     "title": "What we do",
+     "text": "We keep WordPress for writing, build a separate front end and make sure preview, search and forms still work."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Two well-documented parts, and a clear note of who looks after each."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What you gain and what you lose",
+   "head": [
+    "You gain",
+    "You lose"
+   ],
+   "rows": [
+    [
+     "Freedom in design and framework",
+     "Many plugins that affect the front end"
+    ],
+    [
+     "Content for apps, screens and sites",
+     "Simple preview, unless it’s rebuilt"
+    ],
+    [
+     "A smaller public attack surface",
+     "One system to host and update"
+    ],
+    [
+     "Very fast pages when built well",
+     "Quick changes by a non-developer"
+    ]
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When headless WordPress is worth it",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The same content feeds a website and an app",
+    "You have developers comfortable with React or similar",
+    "Traffic or interaction pushes past what a theme does well"
+   ],
+   "other": [
+    "The aim is only speed (caching and a lean theme often get there)",
+    "Editors rely on a page builder",
+    "You have no one to maintain two systems"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we build a headless WordPress site",
+   "items": [
+    {
+     "title": "Audit plugins",
+     "text": "Which ones touch the front end, and what would replace them."
+    },
+    {
+     "title": "Prove preview first",
+     "text": "Editors must see drafts. If this fails, stop here."
+    },
+    {
+     "title": "Build the content API",
+     "text": "Only the fields you need, cached."
+    },
+    {
+     "title": "Build the front end",
+     "text": "Usually with [Next.js](/technology/nextjs), mostly pre-rendered pages."
+    },
+    {
+     "title": "Rebuild SEO parts",
+     "text": "Titles, sitemaps, redirects, structured data."
+    },
+    {
+     "title": "Move across",
+     "text": "Same URLs, or mapped redirects."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Features that need extra budget",
+   "items": [
+    {
+     "title": "Forms",
+     "text": "Submissions need a new route."
+    },
+    {
+     "title": "Search",
+     "text": "The built-in one no longer appears on your site."
+    },
+    {
+     "title": "Redirects",
+     "text": "Must be handled by the front end."
+    },
+    {
+     "title": "Comments and logins",
+     "text": "Need separate design."
+    },
+    {
+     "title": "Cache refresh",
+     "text": "A published edit must show within seconds."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A partly headless option",
+   "intro": [
+    "You can keep a normal WordPress site and use a modern framework for only the interactive part, such as a calculator or product finder. It delivers much of the value with far less to run. We suggest it more often than a full split."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "WordPress development",
+     "href": "/services/wordpress",
+     "text": "The conventional route, and the right one for most."
+    },
+    {
+     "title": "Website redesign and migration",
+     "href": "/services/website-redesign",
+     "text": "Protecting rankings during a rebuild."
+    },
+    {
+     "title": "Strapi",
+     "href": "/services/strapi",
+     "text": "A headless system from the start."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Headless WordPress questions",
+   "faqs": [
+    {
+     "question": "Is headless WordPress better for SEO?",
+     "answer": "Not automatically. Fast, well-structured pages help, and you can get them with or without going headless. A poor headless build can hurt if pages depend on scripts to show their content."
+    },
+    {
+     "question": "Is it more secure?",
+     "answer": "It can be, because the WordPress install is hidden from the public. It still needs updates and access control."
+    },
+    {
+     "question": "How much more does it cost?",
+     "answer": "Expect a higher build cost and two systems to maintain. We estimate both, so you can compare over three years and not just on launch day."
+    },
+    {
+     "question": "Do WordPress plugins work in a headless setup?",
+     "answer": "Plugins that manage data usually still work. Plugins that change how pages look, such as builders, sliders and many form tools, don’t, because WordPress no longer draws the page. Each one has to be checked and replaced if needed."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss a headless build",
+  "text": "Tell us what your current WordPress site cannot do. We will tell you if headless is the answer.",
+  "button": "Discuss a Headless Build"
+ },
+ "second": {
+  "label": "See Standard WordPress",
+  "href": "/services/wordpress"
+ },
+ "seo": {
+  "title": "Headless WordPress Development Services | Devwings",
+  "description": "Headless WordPress development explained without hype. See what you gain, what you lose, what it costs to run and when normal WordPress is better.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/headless-wordpress#page",
+   "url": "https://devwings.com/services/headless-wordpress",
+   "name": "Headless WordPress Development Services | Devwings",
+   "description": "Headless WordPress development explained without hype. See what you gain, what you lose, what it costs to run and when normal WordPress is better.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/headless-wordpress#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/headless-wordpress#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/headless-wordpress#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/headless-wordpress#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Headless WordPress Development",
+     "item": "https://devwings.com/services/headless-wordpress"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/headless-wordpress#service",
+   "name": "Headless WordPress Development",
+   "serviceType": "headless WordPress development",
+   "description": "Headless WordPress development explained without hype. See what you gain, what you lose, what it costs to run and when normal WordPress is better.",
+   "url": "https://devwings.com/services/headless-wordpress",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

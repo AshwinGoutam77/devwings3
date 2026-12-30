@@ -1,0 +1,268 @@
+{
+ "path": "/work",
+ "name": "Our Work",
+ "label": "Our work",
+ "h1": "Devwings portfolio: websites, platforms and products",
+ "intro": "These are projects we have worked on, described as accurately as we can. Where a result was measured, we show the number. Where it was not, we say so.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "What kind of projects does Devwings build?",
+  "a": "Devwings has built business websites, WordPress platforms, a travel booking site, an AI and software directory, search growth projects and its own digital business card product. The work covers design, development, search and support, for clients in India and abroad."
+ },
+ "sections": [
+  {
+   "type": "figures",
+   "title": "Strokearts: website redesign and search growth",
+   "intro": [
+    "The strongest measured result we have published."
+   ],
+   "items": [
+    {
+     "title": "+180%",
+     "text": "Organic traffic"
+    },
+    {
+     "title": "80%",
+     "text": "Of tracked keywords in the top 10"
+    },
+    {
+     "title": "+92%",
+     "text": "Qualified leads"
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Platforms and products",
+   "items": [
+    {
+     "title": "RightFirms",
+     "label": "AI and software directory",
+     "text": "A directory platform that helps businesses find AI tools and software providers, built with search visibility in mind."
+    },
+    {
+     "title": "Popipro",
+     "label": "Our own product",
+     "text": "NFC business cards with quick contact sharing. We design, build and run it ourselves."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel booking website",
+     "text": "Travel planning and booking features in a simple interface."
+    }
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Websites",
+   "items": [
+    {
+     "title": "Big Bang",
+     "label": "WordPress revamp",
+     "text": "A modern interface with better speed and search foundations."
+    },
+    {
+     "title": "KPI Digital",
+     "label": "WordPress platform",
+     "text": "A site that presents AI and data analytics services clearly."
+    },
+    {
+     "title": "Metrotest",
+     "label": "WordPress redesign, New Zealand",
+     "text": "Better usability and visibility for a test and tag provider."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services website",
+     "text": "A supportive place for caregivers to find resources and services."
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "How we describe our projects",
+   "intro": [
+    "Each project started with a different problem. A caregiver service needed to be found and trusted. A data consultancy needed to explain complex work. A travel company needed bookings to feel simple. The result looks different each time, because the visitor’s question was different.",
+    "We name the client, say what we did and give figures only where we can support them. If you’d like to know more about one of them, ask. We can usually explain the decisions behind it, including those we’d now make differently."
+   ],
+   "list": [
+    "Business websites and WordPress redesigns",
+    "Directories, booking sites and custom platforms",
+    "Search and content projects with measured results",
+    "Our own product, which we run every day"
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "text",
+   "title": "How we report results",
+   "intro": [
+    "A percentage without a period, a starting point and a source means little. When we publish a figure, we aim to include all three. Where a client can’t share data, we describe the change in words. And where several things happened at once, such as a redesign and a new campaign, we say so instead of taking all the credit."
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "Questions to ask about any case study",
+   "tap": true,
+   "list": [
+    "What was the starting number?",
+    "Over what period?",
+    "What else changed at the same time?",
+    "Would the client confirm it?"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What each project involved",
+   "head": [
+    "Project",
+    "Field",
+    "Type of work"
+   ],
+   "rows": [
+    [
+     "Big Bang",
+     "Business technology",
+     "WordPress revamp, speed, search foundations"
+    ],
+    [
+     "KPI Digital",
+     "Data and AI services",
+     "WordPress platform"
+    ],
+    [
+     "Metrotest",
+     "Electrical safety, New Zealand",
+     "WordPress redesign, usability"
+    ],
+    [
+     "World Caregivers",
+     "Care services",
+     "Website and resources"
+    ],
+    [
+     "Pip Pip Yalah",
+     "Travel",
+     "Booking website"
+    ],
+    [
+     "RightFirms",
+     "Software directory",
+     "Directory platform, search"
+    ],
+    [
+     "Strokearts",
+     "Creative services",
+     "Website design and SEO"
+    ],
+    [
+     "Popipro",
+     "Digital business cards",
+     "Our own product"
+    ]
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Find work related to your need",
+   "items": [
+    {
+     "title": "Industries",
+     "href": "/industries",
+     "text": "Healthcare, education, travel and industrial."
+    },
+    {
+     "title": "Services",
+     "href": "/services",
+     "text": "What we do, by problem."
+    },
+    {
+     "title": "Testimonials",
+     "href": "/testimonials",
+     "text": "Our rules for client quotes."
+    },
+    {
+     "title": "Our process",
+     "href": "/process",
+     "text": "The four stages and how long they usually take."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About our work",
+   "faqs": [
+    {
+     "question": "Can you show work that isn’t on this page?",
+     "answer": "Sometimes. Some clients prefer privacy. We can describe similar work in general terms, or ask for permission to share more."
+    },
+    {
+     "question": "Do you list work done for other agencies?",
+     "answer": "Not without the agency’s written approval."
+    },
+    {
+     "question": "Can you build something similar for us?",
+     "answer": "Yes, though we’d start with your customers and not with another client’s design. Send a link to what you like and tell us why it appeals to you. That helps more than a long specification."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss a similar project",
+  "text": "Tell us which project is closest to yours and what would be different.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "See Our Services",
+  "href": "/services"
+ },
+ "seo": {
+  "title": "Our Work: Websites, Platforms & Products | Devwings",
+  "description": "Selected Devwings work across software, websites, travel, care and search growth. What the client needed, what we did and what we can prove.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://devwings.com/work#page",
+   "url": "https://devwings.com/work",
+   "name": "Our Work: Websites, Platforms & Products | Devwings",
+   "description": "Selected Devwings work across software, websites, travel, care and search growth. What the client needed, what we did and what we can prove.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/work#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/work#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Our work",
+     "item": "https://devwings.com/work"
+    }
+   ]
+  }
+ ]
+}

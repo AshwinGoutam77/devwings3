@@ -1,0 +1,293 @@
+{
+ "path": "/solutions/system-integration",
+ "name": "System Integration & API Engineering",
+ "label": "System integration and API engineering",
+ "h1": "API integration services to connect your CRM, accounts and other systems",
+ "intro": "When the CRM and the accounts package disagree about a customer’s address, people stop trusting both. Integration starts by deciding which system is right, then making the others follow.",
+ "cta": "Discuss an Integration",
+ "answer": {
+  "q": "How do API integration services work?",
+  "a": "An API is a controlled way for one system to ask another for data or actions. Integration services map the data in both systems, build the connection, handle errors and duplicates, test with real records, and monitor it after launch so that failures are noticed and fixed."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our integration service includes",
+   "intro": [
+    "Connecting two systems is the easy half. The hard half is agreeing which one is right when they disagree, what happens when one is offline and who gets told. We settle those questions on paper before writing any code.",
+    "Then we build the connection, load it with realistic data and break it on purpose. You receive a small dashboard or log that shows what moved, what failed and what was retried, so nobody has to guess whether today’s orders arrived."
+   ],
+   "list": [
+    "Data map showing owner, format and direction",
+    "APIs, webhooks or middleware, whichever suits",
+    "Handling for duplicates, delays and partial failures",
+    "Monitoring, alerts and clear documentation"
+   ],
+   "photo": "/images/scale-ups-enterprise-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "Sales and accounts working from the same record",
+   "label": "Sample project",
+   "art": "Integration",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Sales enters an order, then accounts types it again. The two systems never quite agree."
+    },
+    {
+     "title": "What we do",
+     "text": "We decide which system owns each record, connect them and make every failed transfer visible."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A page showing each connection, alerts for failures and documentation of every field."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Deciding which system owns each record",
+   "intro": [
+    "We fill this in with you before writing any code."
+   ],
+   "head": [
+    "Fact",
+    "Usually owned by",
+    "Copied to"
+   ],
+   "rows": [
+    [
+     "Customer details",
+     "CRM",
+     "Accounts, store, support"
+    ],
+    [
+     "Price and stock",
+     "ERP or inventory",
+     "Store, marketplaces, sales app"
+    ],
+    [
+     "Order status",
+     "Order system",
+     "Portal, email, CRM"
+    ],
+    [
+     "Payment status",
+     "Accounts",
+     "CRM, portal"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Ways to connect systems",
+   "items": [
+    {
+     "title": "Direct link",
+     "text": "Two systems, one connection. Fine when there are only two."
+    },
+    {
+     "title": "Integration layer",
+     "text": "A small service in the middle. Better when you have four or more."
+    },
+    {
+     "title": "Event messages",
+     "text": "“Order paid” is announced once, and whoever cares reacts."
+    },
+    {
+     "title": "Scheduled sync",
+     "text": "Nightly or hourly. Dull, dependable and often enough."
+    },
+    {
+     "title": "New API",
+     "text": "When your own system needs to share data with apps or partners."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Costs that quotes often leave out",
+   "intro": [
+    "Connections fail. A provider changes a field, a network drops, one record has a strange character in it. Good integration work is mostly about what happens next: retrying safely, never creating the order twice, holding the bad record for review, and telling a person. If a proposal doesn’t mention this, ask."
+   ],
+   "negative": true
+  },
+  {
+   "type": "steps",
+   "title": "Our integration process",
+   "items": [
+    {
+     "title": "Inventory",
+     "text": "Systems, versions, owners, limits, contracts."
+    },
+    {
+     "title": "Ownership",
+     "text": "The table above, agreed by department heads."
+    },
+    {
+     "title": "First connection",
+     "text": "The one that removes the most retyping."
+    },
+    {
+     "title": "Reconcile",
+     "text": "Compare both sides daily until they match."
+    },
+    {
+     "title": "Extend",
+     "text": "Add systems one by one."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Monitoring you receive after launch",
+   "tap": true,
+   "list": [
+    "A page listing each connection and its last successful run",
+    "Failed records, with the reason, and a retry button",
+    "Alerts to a named person",
+    "Documentation of every field that moves"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "Integrate your systems or replace them",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Each system does its own job well",
+    "The pain is between them",
+    "They offer an API, database access or file export"
+   ],
+   "other": [
+    "One of them is being retired this year ([modernize](/solutions/legacy-modernization) first)",
+    "The two do the same job (choose one)",
+    "A built-in connector already exists and is good enough"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related services and solutions",
+   "items": [
+    {
+     "title": "Data dashboards",
+     "href": "/solutions/data-dashboards",
+     "text": "Reliable numbers need connected sources."
+    },
+    {
+     "title": "Business portals",
+     "href": "/solutions/business-portals",
+     "text": "Show customers live information."
+    },
+    {
+     "title": "Workflow automation",
+     "href": "/services/business-automation",
+     "text": "Lighter links between everyday apps."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Integration questions",
+   "faqs": [
+    {
+     "question": "What if our system has no API?",
+     "answer": "There may still be options: database access, file exchange, or a small service placed beside it. Each has limits, which we explain."
+    },
+    {
+     "question": "How long does an integration take?",
+     "answer": "One well-documented connection may take a few weeks including testing. Older systems and unclear data add time."
+    },
+    {
+     "question": "How much does API integration cost?",
+     "answer": "It depends on the quality of each system’s API, the number of data types, and how many exceptions you have. A single one-way sync is small. Two-way syncing between an ERP and a store needs more design and testing."
+    },
+    {
+     "question": "Which systems can you connect?",
+     "answer": "Most tools with an API: CRMs, accounting packages, ERPs, ecommerce platforms, payment gateways, couriers and marketing tools. We check access, limits and licence terms before we commit."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss the systems you need to connect",
+  "text": "Name the two systems that disagree most often. We will tell you what to check first.",
+  "button": "Discuss an Integration"
+ },
+ "second": {
+  "label": "See Workflow Automation",
+  "href": "/services/business-automation"
+ },
+ "seo": {
+  "title": "System Integration & API Development | Devwings",
+  "description": "API integration services that connect CRM, ERP, ecommerce and finance. One source of truth per fact, with error handling you can see and trust.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions/system-integration#page",
+   "url": "https://devwings.com/solutions/system-integration",
+   "name": "System Integration & API Development | Devwings",
+   "description": "API integration services that connect CRM, ERP, ecommerce and finance. One source of truth per fact, with error handling you can see and trust.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/solutions/system-integration#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions/system-integration#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/solutions/system-integration#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions/system-integration#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "System Integration & API Engineering",
+     "item": "https://devwings.com/solutions/system-integration"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/solutions/system-integration#service",
+   "name": "System Integration & API Engineering",
+   "serviceType": "API integration services",
+   "description": "API integration services that connect CRM, ERP, ecommerce and finance. One source of truth per fact, with error handling you can see and trust.",
+   "url": "https://devwings.com/solutions/system-integration",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

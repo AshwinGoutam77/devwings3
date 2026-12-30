@@ -1,0 +1,241 @@
+{
+ "path": "/where-we-work",
+ "name": "Where We Work",
+ "label": "Where we work",
+ "h1": "Offshore software development for international clients",
+ "intro": "We work from Jaipur, India, with clients in several countries. This page explains how we handle time zones, communication, payment and handover from a distance.",
+ "cta": "Discuss an International Project",
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What working with a team in Jaipur is like",
+   "intro": [
+    "Distance changes how you communicate more than how you build. We write more down, show working software more often and keep the same people on your calls. After a few weeks most clients stop thinking about where we sit.",
+    "You get overlap hours for live conversation, and work continues outside your working day. A question sent in your evening often has an answer by morning. The parts that need a meeting get one, at a time that is reasonable for both sides."
+   ],
+   "list": [
+    "A fixed weekly call within your working day",
+    "Written decisions, so nobody relies on memory",
+    "Demos of working software, not slides",
+    "One contact who answers when something is urgent"
+   ],
+   "photo": "/images/businesses-brands-approach.webp"
+  },
+  {
+   "type": "table",
+   "title": "Working hours by region",
+   "intro": [
+    "Our office hours are 9:30 am to 6:30 pm India time, Monday to Friday. Overlap during standard time; summer time moves it by an hour."
+   ],
+   "head": [
+    "Where you are",
+    "Your time during our working day",
+    "Overlap"
+   ],
+   "rows": [
+    [
+     "UK",
+     "4:00 am to 1:00 pm",
+     "Your whole morning"
+    ],
+    [
+     "Central Europe",
+     "5:00 am to 2:00 pm",
+     "Morning and early afternoon"
+    ],
+    [
+     "UAE",
+     "8:00 am to 5:00 pm",
+     "Nearly the full day"
+    ],
+    [
+     "Singapore",
+     "12 noon to 9:00 pm",
+     "Your afternoon"
+    ],
+    [
+     "Sydney",
+     "2:00 pm to 11:00 pm",
+     "Your afternoon"
+    ],
+    [
+     "New York",
+     "11:00 pm to 8:00 am",
+     "Agreed early or late calls"
+    ],
+    [
+     "San Francisco",
+     "8:00 pm to 5:00 am",
+     "Agreed evening calls"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What usually goes wrong at a distance",
+   "intro": [
+    "It’s seldom the code. Someone says “yes” meaning “I heard you.” A question sits overnight, and a day is lost. The person you liked on the sales call vanishes. We work against each of these: we write down what was agreed, ask questions in batches before your day ends, and keep the same lead from the first call onward."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "How we make remote work reliable",
+   "items": [
+    {
+     "title": "One daily written update",
+     "text": "Done, next, blocked. Two minutes to read."
+    },
+    {
+     "title": "Decisions in writing",
+     "text": "Calls are useful, and a written summary follows."
+    },
+    {
+     "title": "Recorded demos",
+     "text": "Watch at breakfast, comment before we start."
+    },
+    {
+     "title": "Overlap protected",
+     "text": "Agreed hours are for you and aren’t filled with internal meetings."
+    },
+    {
+     "title": "A real “no”",
+     "text": "If something is a bad idea, you’ll hear it on the day."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "A sensible way to start",
+   "items": [
+    {
+     "title": "Meet the people who will do the work"
+    },
+    {
+     "title": "Begin with a small paid piece"
+    },
+    {
+     "title": "Keep accounts in your own name"
+    },
+    {
+     "title": "Check references or work you can verify"
+    },
+    {
+     "title": "Expand when the working rhythm feels right"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Contracts, currency and payment",
+   "tap": true,
+   "list": [
+    "Contracts and invoices in English",
+    "Currency and payment method agreed in the proposal",
+    "Holidays shared in advance, including Indian public holidays",
+    "Your documents, your tools, your chat, if you prefer"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Good to read next",
+   "items": [
+    {
+     "title": "About Devwings",
+     "href": "/about",
+     "text": "Who you would be working with."
+    },
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "How code and data are protected."
+    },
+    {
+     "title": "Dedicated teams",
+     "href": "/services/dedicated-teams",
+     "text": "Longer-term arrangements."
+    },
+    {
+     "title": "Contact",
+     "href": "/contact",
+     "text": "Address, phone and hours."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Working with a team in India",
+   "faqs": [
+    {
+     "question": "Is it safe to outsource software development to India?",
+     "answer": "It’s as safe as the company and the contract. Keep accounts in your name, begin small, meet the engineers and make sure code ownership is written down."
+    },
+    {
+     "question": "Can we visit?",
+     "answer": "Yes, you’re welcome. Let us know in advance through the [contact page](/contact)."
+    },
+    {
+     "question": "How do we pay an Indian software company?",
+     "answer": "Usually by bank transfer against an invoice, in a currency we agree at the start. Your accountant may ask about tax treatment of foreign services, so involve them before the first payment."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss an international project",
+  "text": "Tell us your time zone and preferred way of working. We will suggest call times and a first step.",
+  "button": "Discuss an International Project"
+ },
+ "second": {
+  "label": "Review Security and Ownership",
+  "href": "/trust-security"
+ },
+ "seo": {
+  "title": "Offshore Software Development from India | Devwings",
+  "description": "Offshore software development from Jaipur, India, for clients abroad. Time zone overlap, communication, payments and what we do differently.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/where-we-work#page",
+   "url": "https://devwings.com/where-we-work",
+   "name": "Offshore Software Development from India | Devwings",
+   "description": "Offshore software development from Jaipur, India, for clients abroad. Time zone overlap, communication, payments and what we do differently.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/where-we-work#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/where-we-work#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Where We Work",
+     "item": "https://devwings.com/where-we-work"
+    }
+   ]
+  }
+ ]
+}

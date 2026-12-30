@@ -1,0 +1,360 @@
+{
+ "path": "/scale-ups-enterprise",
+ "name": "Scale-ups & Enterprise",
+ "label": "Scale-ups and enterprise",
+ "h1": "Enterprise software development partner for modernization and scale",
+ "intro": "Your systems work. They also slow every new idea by a month. We help engineering leaders modernize, connect and extend what exists, in steps small enough to approve and safe enough to reverse.",
+ "cta": "Discuss Your Requirements",
+ "sections": [
+  {
+   "type": "photoCards",
+   "title": "Where growing platforms need us most",
+   "intro": [
+    "What worked at an earlier stage may start limiting development, raising maintenance and slowing the business down."
+   ],
+   "items": [
+    {
+     "title": "Slower engineering delivery",
+     "text": "Development takes longer as codebases and dependencies become harder to manage."
+    },
+    {
+     "title": "Architecture limitations",
+     "text": "The current structure makes it hard to add features, integrate or adapt."
+    },
+    {
+     "title": "Complex systems and dependencies",
+     "text": "Disconnected, overlapping applications are hard to maintain and evolve."
+    },
+    {
+     "title": "Technical debt and maintenance",
+     "text": "Old workarounds make even routine changes more difficult."
+    }
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "cards",
+   "title": "What engineering leaders bring us",
+   "items": [
+    {
+     "title": "Delivery has slowed",
+     "text": "More people, fewer releases. The cause is usually structure, not effort."
+    },
+    {
+     "title": "Integrations multiply",
+     "text": "Every new tool adds another fragile link. See [system integration](/solutions/system-integration)."
+    },
+    {
+     "title": "A legacy core",
+     "text": "Too important to replace quickly, too old to ignore. See [modernization](/solutions/legacy-modernization)."
+    },
+    {
+     "title": "Gaps in the team",
+     "text": "You need specific experience for six months, not a permanent hire. See [dedicated teams](/services/dedicated-teams)."
+    },
+    {
+     "title": "Pressure to “do AI”",
+     "text": "You want a sensible first project with proper controls. See [AI agents](/services/ai-agents)."
+    }
+   ]
+  },
+  {
+   "type": "openList",
+   "title": "How Devwings helps scale and modernize platforms",
+   "intro": [
+    "Architecture, engineering and technical direction together, so existing systems improve while new capabilities arrive."
+   ],
+   "items": [
+    {
+     "title": "Application and architecture modernization",
+     "points": [
+      "Legacy application assessment and modernization",
+      "Application architecture restructuring",
+      "Modular application development",
+      "Back end and database modernization"
+     ]
+    },
+    {
+     "title": "Platform engineering and scalability",
+     "points": [
+      "Application performance and optimization",
+      "Scalable back end and system architecture",
+      "Cloud infrastructure and deployment improvements",
+      "CI/CD and release process improvements"
+     ]
+    },
+    {
+     "title": "Systems integration and data architecture",
+     "points": [
+      "API development and integration",
+      "CRM, ERP and third-party integrations",
+      "Database architecture and optimization",
+      "Connected applications and data workflows"
+     ]
+    },
+    {
+     "title": "Engineering enablement and technical direction",
+     "points": [
+      "Existing codebase and architecture assessment",
+      "Extra engineering capability for internal teams",
+      "Development workflow and quality improvements",
+      "Technical leadership and architecture guidance"
+     ]
+    }
+   ],
+   "photo": "/images/scale-ups-enterprise-hero-image.webp"
+  },
+  {
+   "type": "steps",
+   "title": "A low-risk way to begin",
+   "items": [
+    {
+     "title": "Technical review",
+     "text": "Two or three weeks on a defined area, ending in a written assessment you own."
+    },
+    {
+     "title": "Pilot",
+     "text": "One bounded piece of work with an agreed measure."
+    },
+    {
+     "title": "Decision",
+     "text": "Continue, change or stop, based on what you saw."
+    },
+    {
+     "title": "Programme",
+     "text": "Phased, with a review gate at each stage."
+    }
+   ]
+  },
+  {
+   "type": "process",
+   "title": "How we approach complex engineering work",
+   "intro": [
+    "We set a practical direction before introducing change, then deliver it in controlled steps."
+   ],
+   "items": [
+    {
+     "title": "Assess",
+     "text": "Review architecture, applications, infrastructure, workflows and performance concerns."
+    },
+    {
+     "title": "Define",
+     "text": "Set technical direction, architecture recommendations, priorities and a phased roadmap."
+    },
+    {
+     "title": "Build & integrate",
+     "text": "Implement improvements and connect systems through controlled delivery."
+    },
+    {
+     "title": "Optimize",
+     "text": "Monitor performance and keep improving the platform as the business evolves."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Working within your governance",
+   "tap": true,
+   "list": [
+    "We follow your change, access and review procedures",
+    "Work happens in your repositories and environments where possible",
+    "Named people, with access removed on their last day",
+    "Decisions recorded, with the alternatives we rejected",
+    "Security questionnaires answered in full, including the “no” answers"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Where Devwings fits and where it does not",
+   "intro": [
+    "We aren’t a thousand-person consultancy, and we won’t present ourselves as one. You will work with senior engineers who read the code themselves. If your programme needs forty people next month, choose a larger firm. If it needs a careful few who tell you the truth early, we should talk."
+   ]
+  },
+  {
+   "type": "iconList",
+   "title": "Work with experienced engineering leadership",
+   "intro": [
+    "Complex platforms need thoughtful decisions and consistent direction, from first assessment to release."
+   ],
+   "items": [
+    {
+     "title": "Senior engineering involvement",
+     "text": "Experienced engineers in architecture, planning and important delivery decisions."
+    },
+    {
+     "title": "Understanding existing systems",
+     "text": "Practical experience with inherited applications, codebases and integrations."
+    },
+    {
+     "title": "Structured, transparent delivery",
+     "text": "Clear priorities, defined milestones and visibility into progress."
+    },
+    {
+     "title": "Long-term engineering thinking",
+     "text": "Decisions that consider maintainability, performance and future requirements."
+    }
+   ],
+   "photo": "/images/scale-ups-enterprise-approch.webp"
+  },
+  {
+   "type": "table",
+   "title": "Reducing technical debt while still delivering",
+   "head": [
+    "Tactic",
+    "What it looks like"
+   ],
+   "rows": [
+    [
+     "Fix where you already work",
+     "Improve the module each feature touches"
+    ],
+    [
+     "Reserve capacity",
+     "A fixed share of each cycle, protected"
+    ],
+    [
+     "Make it visible",
+     "A short list with cost of delay beside each item"
+    ],
+    [
+     "Freeze some areas",
+     "Decide what will not be improved, and say so"
+    ]
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Keeping knowledge in your company",
+   "intro": [
+    "We pair with your engineers and document as we go, so our leaving is an administrative event and not a crisis."
+   ]
+  },
+  {
+   "type": "carousel",
+   "title": "Engineering experience across different platforms",
+   "intro": [
+    "Practical work on applications and platforms that needed to be built, improved or modernized."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Pip Pip Yalah",
+     "label": "Travel and ride sharing",
+     "text": "A travel site with booking features that make planning a trip between cities simple."
+    },
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "For your evaluation",
+   "items": [
+    {
+     "title": "Trust, security and ownership",
+     "href": "/trust-security",
+     "text": "How we handle access, code and data."
+    },
+    {
+     "title": "Technical due diligence",
+     "href": "/intelligence/technical-due-diligence",
+     "text": "An outside view before a deal or a big commitment."
+    },
+    {
+     "title": "Technology approach",
+     "href": "/technology",
+     "text": "How we choose and why."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Enterprise questions",
+   "faqs": [
+    {
+     "question": "Can you work under our contract and security terms?",
+     "answer": "Usually, yes. Send your paper early, so legal questions don’t delay the start."
+    },
+    {
+     "question": "Do you hold ISO 27001 or SOC 2?",
+     "answer": "Ask us for our current status and we will answer directly. We don’t imply certifications we don’t hold."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Start a technical conversation",
+  "text": "Tell us which system limits your plans and what approval process applies. We will respond with a small, reversible first step.",
+  "button": "Discuss Your Requirements"
+ },
+ "second": {
+  "label": "Review Security and Ownership",
+  "href": "/trust-security"
+ },
+ "seo": {
+  "title": "Enterprise Software Development Partner | Devwings",
+  "description": "Enterprise software development partner for teams that must modernize, integrate and extend systems without stopping the business. Senior-led, low drama.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/scale-ups-enterprise#page",
+   "url": "https://devwings.com/scale-ups-enterprise",
+   "name": "Enterprise Software Development Partner | Devwings",
+   "description": "Enterprise software development partner for teams that must modernize, integrate and extend systems without stopping the business. Senior-led, low drama.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/scale-ups-enterprise#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/scale-ups-enterprise#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Scale-ups & Enterprise",
+     "item": "https://devwings.com/scale-ups-enterprise"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+  "path": "/",
+  "name": "Homepage",
+  "label": "Engineering-led technology partner",
+  "h1": "Your technology partner for software, websites, SEO and AI",
+  "intro": "We ask before we build, and we stay after we deliver. Our engineers work out what your business needs, build it properly, and keep looking after it as you grow.",
+  "cta": "Discuss a Project",
+  "seo": {
+    "title": "Devwings | Software Development & Technology Partner",
+    "description": "Devwings plans, builds and looks after software, websites, AI workflows and search growth. We ask before we build, and we stay after we deliver.",
+    "index": true
+  },
+  "schema": [
+    {
+      "@type": "WebPage",
+      "@id": "https://devwings.com/#page",
+      "url": "https://devwings.com/",
+      "name": "Devwings | Software Development & Technology Partner",
+      "description": "Devwings plans, builds and looks after software, websites, AI workflows and search growth. We ask before we build, and we stay after we deliver.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devwings.com/#site"
+      },
+      "about": {
+        "@id": "https://devwings.com/#org"
+      },
+      "publisher": {
+        "@id": "https://devwings.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://devwings.com/assets/og.png"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "type": "figures and client logos",
+      "title": "Trusted by ambitious teams",
+      "intro": [
+        "From startups and founders to established businesses, we partner with teams that expect more from technology.",
+        "Client logos: KPI Mining Solutions, Big Bang, Promotex, Watec, World Caregivers, Tefron, Vetradent, Pip Pip Yalah, Metrotest."
+      ],
+      "items": [
+        {
+          "title": "200+",
+          "text": "Digital solutions delivered"
+        },
+        {
+          "title": "80+",
+          "text": "Client partnerships"
+        },
+        {
+          "title": "18+",
+          "text": "Years of engineering experience, led by our founder"
+        },
+        {
+          "title": "10+",
+          "text": "Countries served"
+        }
+      ]
+    },
+    {
+      "type": "service cards with laptop image",
+      "title": "Built around the problems platforms actually face",
+      "intro": [
+        "Technology should solve the problem, not become another one."
+      ],
+      "items": [
+        {
+          "title": "Product Engineering",
+          "href": "/product-engineering",
+          "text": "Custom software, SaaS platforms, web and mobile applications, APIs, integrations and platform modernization."
+        },
+        {
+          "title": "Websites & Digital Experience",
+          "href": "/digital-experience",
+          "text": "Websites, ecommerce platforms and digital experiences built around your customers and what you want them to do."
+        },
+        {
+          "title": "SEO & Performance Growth",
+          "href": "/seo-performance-growth",
+          "text": "Technical SEO, content and website optimization for stronger search visibility and organic growth."
+        },
+        {
+          "title": "AI & Workflow Automation",
+          "href": "/ai-automation",
+          "text": "LLM integrations, AI agents and workflows that connect your systems and take over repetitive tasks."
+        }
+      ]
+    },
+    {
+      "type": "situation list",
+      "title": "What brings you here?",
+      "intro": [
+        "Most people arrive with a situation, not a service name. Pick the one closest to yours."
+      ],
+      "items": [
+        {
+          "title": "I have an idea and need a first version",
+          "href": "/services/mvp-development",
+          "text": "Decide what to build first, what to leave out, and how to test it with real users."
+        },
+        {
+          "title": "My developer left or the project is stuck",
+          "href": "/services/project-recovery",
+          "text": "We read the code, tell you what is worth keeping, and take over from there."
+        },
+        {
+          "title": "My website looks fine but brings no enquiries",
+          "href": "/services/website-redesign",
+          "text": "Find out whether the problem is the message, the journey, the speed or the traffic."
+        },
+        {
+          "title": "My team copies data between systems all day",
+          "href": "/services/business-automation",
+          "text": "Connect the tools you already pay for before buying another one."
+        },
+        {
+          "title": "Competitors show up in Google and ChatGPT, we don’t",
+          "href": "/services/seo-ai-search",
+          "text": "Fix the technical and content gaps that keep you out of the answer."
+        },
+        {
+          "title": "We need more engineering hands we can trust",
+          "href": "/services/dedicated-teams",
+          "text": "Add senior capacity without adding a management problem."
+        }
+      ]
+    },
+    {
+      "type": "numbered points beside founder photo",
+      "title": "An engineering partner who thinks beyond code",
+      "intro": [
+        "Poor architecture and early shortcuts get expensive as a business grows. We look past the immediate request to get the technical direction right from day one.",
+        "Photo caption: Prafull Gupta, Founder, Devwings. 18+ years in software development. Led 100+ digital platforms."
+      ],
+      "items": [
+        {
+          "title": "Same engineer from assessment to architecture",
+          "text": "The senior engineer who scopes your project stays with it through technical planning."
+        },
+        {
+          "title": "Decisions grounded in business needs",
+          "text": "Technology choices based on your goals, your existing systems and where you’re heading next."
+        },
+        {
+          "title": "Direct access to the people who build",
+          "text": "No account-manager layers. Talk directly to the engineers responsible for your product."
+        }
+      ]
+    },
+    {
+      "type": "photo cards",
+      "title": "Built for every stage of growth",
+      "intro": [
+        "Different goals. Different challenges. The same engineering mindset."
+      ],
+      "items": [
+        {
+          "title": "Startups & Founders",
+          "href": "/startups-founders",
+          "text": "Turn your idea into a market-ready product on a technical foundation that won’t need rebuilding."
+        },
+        {
+          "title": "Businesses & Brands",
+          "href": "/businesses-brands",
+          "text": "Modernize your platforms, improve customer experience and strengthen digital performance."
+        },
+        {
+          "title": "Scale-Ups & Enterprise",
+          "href": "/scale-ups-enterprise",
+          "text": "Scale your platform, architecture and engineering capacity without breaking what already works."
+        },
+        {
+          "title": "Agencies & Studios",
+          "href": "/agencies-studios",
+          "text": "Extend your delivery capacity with experienced engineers who work as part of your team."
+        }
+      ]
+    },
+    {
+      "type": "dark photo banner",
+      "title": "The right technology decisions make the difference",
+      "intro": [
+        "Whether you’re starting a product, improving an existing platform or exploring AI, let’s work through the right approach.",
+        "Small line above: Building something that matters? Button: Discuss a Project."
+      ]
+    },
+    {
+      "type": "showcase",
+      "title": "Built to solve real business challenges",
+      "intro": [
+        "Digital products, business platforms and connected experiences designed around real requirements."
+      ],
+      "items": [
+        {
+          "title": "AERO-7",
+          "text": "Drone product website"
+        },
+        {
+          "title": "Delivery assistant",
+          "text": "Logistics app"
+        },
+        {
+          "title": "Vibe TRVL",
+          "text": "Travel website"
+        },
+        {
+          "title": "Solaire",
+          "text": "App identity"
+        },
+        {
+          "title": "Flaren",
+          "text": "AI product website"
+        },
+        {
+          "title": "Cognix",
+          "text": "AI learning platform"
+        },
+        {
+          "title": "Fitness coach",
+          "text": "Health and fitness app"
+        },
+        {
+          "title": "Morphos",
+          "text": "Research institute website"
+        },
+        {
+          "title": "Cubee",
+          "text": "Home energy app"
+        },
+        {
+          "title": "Wallet",
+          "text": "Finance app"
+        }
+      ]
+    },
+    {
+      "type": "carousel",
+      "title": "Client work you can look up",
+      "intro": [
+        "Real projects, with the names attached. See everything on [our work](/work)."
+      ],
+      "items": [
+        {
+          "title": "KPI Digital",
+          "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation.",
+          "label": "Data and AI services"
+        },
+        {
+          "title": "Pip Pip Yalah",
+          "text": "A travel site with booking features that make planning a trip between cities simple.",
+          "label": "Travel and ride sharing"
+        },
+        {
+          "title": "World Caregivers",
+          "text": "A supportive place where caregivers and employers can find each other, resources and next steps.",
+          "label": "Care services"
+        },
+        {
+          "title": "Metrotest",
+          "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online.",
+          "label": "Electrical safety, New Zealand"
+        },
+        {
+          "title": "Big Bang",
+          "text": "A WordPress revamp with a modern interface, faster pages and better search foundations.",
+          "label": "Business technology"
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "title": "A practical approach to getting the work right",
+      "intro": [
+        "Every engagement starts with understanding your business and defining what needs to change. Then we set the direction and move into execution. The full version is on our [process page](/process)."
+      ],
+      "items": [
+        {
+          "title": "Assessment",
+          "text": "Understand business goals, existing systems and technical constraints."
+        },
+        {
+          "title": "Blueprint",
+          "text": "Define architecture, integrations and technology choices."
+        },
+        {
+          "title": "Build",
+          "text": "Design, develop and integrate, with progress you can see throughout."
+        },
+        {
+          "title": "Optimize & grow",
+          "text": "Improve performance and evolve your platform as needs change."
+        }
+      ]
+    },
+    {
+      "type": "questions",
+      "title": "Five questions we ask before writing any code",
+      "list": [
+        "What happens if you do nothing for six months?",
+        "Who will use this every day, and have you asked them?",
+        "What do you already own that could do part of this job?",
+        "Which one result would make this project worth its cost?",
+        "Who looks after it on the Monday after launch?"
+      ],
+      "intro": [
+        "A good first call feels slightly uncomfortable. These questions stop the wrong thing getting built."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Straight answers cost less than wrong builds",
+      "intro": [
+        "Some of the most useful advice we give is “don’t build that yet.” If an off-the-shelf tool solves your problem, we will say so. If your budget covers half the feature list, we will help you choose the half that matters. You can read how we think about cost on the [pricing guide](/pricing) and how contracts work under [engagement models](/engagement-models)."
+      ]
+    },
+    {
+      "type": "related",
+      "title": "Learn before you buy",
+      "items": [
+        {
+          "title": "Insights",
+          "href": "/insights",
+          "text": "How to compare quotes, and other decisions."
+        },
+        {
+          "title": "Devwings Intelligence",
+          "href": "/intelligence",
+          "text": "Eight-question assessments with reasons, not scores."
+        },
+        {
+          "title": "Checklists",
+          "href": "/resources",
+          "text": "For starting, launching and changing suppliers."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions people ask us first",
+      "faqs": [
+        {
+          "question": "What does Devwings do?",
+          "answer": "Devwings designs, builds and maintains custom software, websites, ecommerce stores, mobile apps and AI automation, and helps businesses get found in search. The team is based in Jaipur, India, and works with clients in several countries."
+        },
+        {
+          "question": "How is Devwings different from a typical agency?",
+          "answer": "You deal directly with senior engineers from the first call. We question the brief before quoting, and we plan for the period after launch as part of the project."
+        },
+        {
+          "question": "How quickly will I hear back?",
+          "answer": "We reply to enquiries within 24 hours on working days. The first 30-minute assessment call is free and carries no commitment."
+        }
+      ]
+    },
+    {
+      "type": "contact form",
+      "title": "Have a challenge worth solving?",
+      "intro": [
+        "Whether it’s a new product, an existing platform or an opportunity to put AI to work, tell us what you’re trying to achieve.",
+        "Fields: name, email, company (optional), what do you need, what are you working on. Button: Send message."
+      ],
+      "items": [
+        {
+          "title": "Replies within 24 hours on working days"
+        },
+        {
+          "title": "Free 30-minute assessment, no commitment"
+        },
+        {
+          "title": "Speak directly with a senior engineer"
+        }
+      ]
+    }
+  ]
+}

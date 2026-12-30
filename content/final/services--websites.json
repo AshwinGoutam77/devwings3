@@ -1,0 +1,310 @@
+{
+ "path": "/services/websites",
+ "name": "Website Design & Development",
+ "label": "Website design and development",
+ "h1": "Business website design and development, built to win enquiries",
+ "intro": "Buyers arrive with doubts: is this for me, can they do it, what will it cost? We build sites that settle those doubts in order, then make the next step easy.",
+ "cta": "Discuss a Website",
+ "answer": {
+  "q": "What is included in website design and development services?",
+  "a": "Website design and development services include planning the pages, writing or structuring the content, designing the layout, building the site, testing it on phones and computers, setting up analytics and search basics, and launching it. Good services also include training and support after launch."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our website design service covers",
+   "intro": [
+    "A business website has one main job: help the right person decide to contact you. So we begin with their questions, not with colours. What do they need to believe before they write to you? What makes them hesitate? The page order, words and proof follow from those answers.",
+    "Then we design, write, build and test. You get a site your team can edit without fear, pages that load quickly on an ordinary phone, and tracking that shows which pages bring enquiries."
+   ],
+   "list": [
+    "Page plan based on buyer questions and search demand",
+    "Copywriting or editing in your own voice",
+    "Custom design on a platform your team can manage",
+    "Launch checks for speed, forms, redirects and tracking"
+   ],
+   "photo": "/images/about-building-products.webp"
+  },
+  {
+   "type": "table",
+   "title": "What each page should achieve",
+   "intro": [
+    "We agree this table before any design begins."
+   ],
+   "head": [
+    "Page",
+    "The visitor is thinking",
+    "The page must"
+   ],
+   "rows": [
+    [
+     "Home",
+     "Am I in the right place?",
+     "Say what you do in one sentence"
+    ],
+    [
+     "Service",
+     "Can they solve my exact problem?",
+     "Describe the problem better than they can"
+    ],
+    [
+     "Work",
+     "Have they done this before?",
+     "Show the situation, the work and the result"
+    ],
+    [
+     "About",
+     "Who are these people?",
+     "Put real names and faces to the claim"
+    ],
+    [
+     "Pricing",
+     "Can I afford to ask?",
+     "Give ranges or explain what drives cost"
+    ],
+    [
+     "Contact",
+     "What happens if I press send?",
+     "Say who replies and when"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our website design and development process",
+   "items": [
+    {
+     "title": "Listen",
+     "text": "We talk to you and, when possible, to three of your customers. Their words often become the headlines."
+    },
+    {
+     "title": "Write",
+     "text": "Copy comes before design. Layout should serve the message."
+    },
+    {
+     "title": "Design",
+     "text": "Real content in real screens, phone first."
+    },
+    {
+     "title": "Build",
+     "text": "Clean templates, fast pages, an editor your team can use without fear."
+    },
+    {
+     "title": "Launch",
+     "text": "Redirects, analytics, forms and search basics checked against a list."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Included in every website project",
+   "list": [
+    "Page titles, descriptions, headings and structured data",
+    "Forms that reach a person and leave a record",
+    "Privacy-friendly analytics with your key actions tracked",
+    "Image compression and caching",
+    "Accessible colours, labels and keyboard use",
+    "Training, plus a short guide for your editors"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why clear content matters as much as design",
+   "intro": [
+    "Some of the best-looking sites perform badly because nobody can tell what the company sells. We start with plain language and structure. The visual style then has something to support. If your brand itself is unclear, we may suggest settling [brand identity](/services/branding-design) first."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When this service is a good fit",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "You sell something that needs trust before a sale",
+    "You can give us access to someone who talks to customers",
+    "You want the site to be useful for years, with small updates"
+   ],
+   "other": [
+    "You need a one-page site by Friday (a [Framer](/services/framer) template may be enough)",
+    "You need user accounts and business logic ([web applications](/services/web-applications))",
+    "You already have a sound site that needs repair ([redesign](/services/website-redesign))"
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "What we ask before quoting",
+   "tap": true,
+   "list": [
+    "Which three pages would lose you money if they vanished?",
+    "What do people ask on the phone that the site should have told them?",
+    "Who will update the site, and what are they comfortable with?"
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Related client projects",
+   "intro": [
+    "Projects with a direct connection to this page. See the full list on [our work](/work)."
+   ],
+   "items": [
+    {
+     "title": "KPI Digital",
+     "label": "Data and AI services",
+     "text": "A WordPress platform that presents AI and data analytics services clearly, and makes it easy to start a conversation."
+    },
+    {
+     "title": "Metrotest",
+     "label": "Electrical safety, New Zealand",
+     "text": "A modern, search-friendly WordPress site for a test and tag provider, with courses and products online."
+    },
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Improving the site after launch",
+   "intro": [
+    "After sixty days there is real data. We review which pages work, fix the weak ones, and offer [ongoing care](/services/maintenance-support) if you want it."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "WordPress development",
+     "href": "/services/wordpress",
+     "text": "Our usual choice for content-led business sites."
+    },
+    {
+     "title": "Webflow development",
+     "href": "/services/webflow",
+     "text": "For marketing teams who publish pages often."
+    },
+    {
+     "title": "Video and content",
+     "href": "/services/video-content",
+     "text": "Demos and stories worth putting on the page."
+    },
+    {
+     "title": "Website launch checklist",
+     "href": "/resources",
+     "text": "Free to use with any supplier."
+    },
+    {
+     "title": "How to compare quotes",
+     "href": "/insights/how-to-compare-software-development-quotes",
+     "text": "A fair method for choosing between suppliers."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Website questions",
+   "faqs": [
+    {
+     "question": "How much does a business website cost?",
+     "answer": "Page count matters less than unique layouts, copywriting, languages and connections to other systems. The [pricing guide](/pricing) explains how to budget."
+    },
+    {
+     "question": "Which platform do you recommend?",
+     "answer": "WordPress suits most content-led business sites. Webflow and Framer suit small marketing teams who want design control. We recommend after we know who will run it."
+    },
+    {
+     "question": "Do you write the content?",
+     "answer": "Yes, or we edit yours. We ask for your knowledge, not your drafts."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your website",
+  "text": "Share your current site, if there is one, and the enquiry you most want to receive. We will reply with practical first thoughts.",
+  "button": "Discuss a Website"
+ },
+ "second": {
+  "label": "See Website Projects",
+  "href": "/work"
+ },
+ "seo": {
+  "title": "Website Design & Development Services | Devwings",
+  "description": "Business website design and development that explains what you do, loads fast and earns enquiries. Planned around your buyers, simple for you to edit.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/websites#page",
+   "url": "https://devwings.com/services/websites",
+   "name": "Website Design & Development Services | Devwings",
+   "description": "Business website design and development that explains what you do, loads fast and earns enquiries. Planned around your buyers, simple for you to edit.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/websites#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/websites#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/websites#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/websites#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Website Design & Development",
+     "item": "https://devwings.com/services/websites"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/websites#service",
+   "name": "Website Design & Development",
+   "serviceType": "business website design and development",
+   "description": "Business website design and development that explains what you do, loads fast and earns enquiries. Planned around your buyers, simple for you to edit.",
+   "url": "https://devwings.com/services/websites",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

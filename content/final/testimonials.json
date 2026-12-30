@@ -1,0 +1,184 @@
+{
+ "path": "/testimonials",
+ "name": "Client Testimonials",
+ "label": "Client testimonials",
+ "h1": "Devwings reviews and client testimonials",
+ "intro": "We publish a testimonial only when the client has approved the words, their name and their role.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "How can you tell if company reviews are genuine?",
+  "a": "Look for a full name, role and company you can check, details about the actual work, and some mention of what was difficult. Compare reviews across several sites. Then ask the company to put you in touch with a past client, and notice how quickly it says yes."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How to check our work today",
+   "intro": [
+    "Quotes are pleasant to read and easy to edit. While we collect approved ones, there are better ways to judge us. Look at the live projects on our work page, open them on your phone and see how they behave.",
+    "You can also ask to speak with someone we’ve worked with. We’ll check that they are happy to talk, then introduce you. Ask them what went wrong, because something always does, and how it was handled."
+   ],
+   "list": [
+    "See live projects on the [our work](/work) page",
+    "Ask us for an introduction to a past client",
+    "Read how we handle ownership and exits",
+    "Start with a small piece of paid work"
+   ],
+   "photo": "/images/core-capabilities-challenge.webp"
+  },
+  {
+   "type": "checklist",
+   "title": "Our rules for client quotes",
+   "list": [
+    "The client wrote or said it, and approved the final text",
+    "Name, role and company are shown",
+    "It links to the project it describes",
+    "We don’t edit the meaning, and we don’t pay for praise",
+    "If a client asks us to remove it, we do"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What we ask clients",
+   "intro": [
+    "“What was happening before we started?” “What nearly stopped you from hiring us?” “What changed?” “What could we have done better?” The last one is the most useful, and we include the answers when clients let us. A review with one criticism in it tells you more than ten without."
+   ]
+  },
+  {
+   "type": "quote area",
+   "title": "Approved testimonials appear here",
+   "intro": [
+    "Empty until quotes are approved."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How to check any supplier’s reviews",
+   "tap": true,
+   "list": [
+    "Look for a full name you can find elsewhere",
+    "Look for a specific problem, not only adjectives",
+    "Ask to speak to one client directly",
+    "Notice whether all the reviews arrived in the same month"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we collect a testimonial",
+   "items": [
+    {
+     "title": "Wait",
+     "text": "We ask a few months after launch, once people have used the work."
+    },
+    {
+     "title": "Ask open questions",
+     "text": "What changed, what was hard, what would you do differently?"
+    },
+    {
+     "title": "Edit lightly",
+     "text": "Only for length, and never the meaning."
+    },
+    {
+     "title": "Get approval",
+     "text": "The client confirms the words, name, role and company."
+    },
+    {
+     "title": "Date it",
+     "text": "Every quote shows when it was given."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Check the work itself",
+   "items": [
+    {
+     "title": "Our work",
+     "href": "/work",
+     "text": "Projects and what we did on them."
+    },
+    {
+     "title": "About Devwings",
+     "href": "/about",
+     "text": "Who you’d be dealing with."
+    },
+    {
+     "title": "Contact",
+     "href": "/contact",
+     "text": "Ask us for a reference."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About our reviews",
+   "faqs": [
+    {
+     "question": "Can I speak to a past client?",
+     "answer": "Ask us. If a client has agreed to take calls, we’ll introduce you once we’ve had a first conversation."
+    },
+    {
+     "question": "Why don’t you show more reviews?",
+     "answer": "We only publish what clients have approved in writing. That takes longer and leaves us with a shorter list."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Speak to us about references",
+  "text": "Tell us about your project. When a client agrees, we can arrange a reference conversation.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "See Our Work",
+  "href": "/work"
+ },
+ "seo": {
+  "title": "Client Testimonials & Reviews | Devwings",
+  "description": "Devwings client testimonials, published only with names, roles and permission. See how we collect them and where to check our work for yourself.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/testimonials#page",
+   "url": "https://devwings.com/testimonials",
+   "name": "Client Testimonials & Reviews | Devwings",
+   "description": "Devwings client testimonials, published only with names, roles and permission. See how we collect them and where to check our work for yourself.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/testimonials#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/testimonials#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Client Testimonials",
+     "item": "https://devwings.com/testimonials"
+    }
+   ]
+  }
+ ]
+}

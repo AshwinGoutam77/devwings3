@@ -1,0 +1,257 @@
+{
+ "path": "/industries/education",
+ "name": "Education & Learning",
+ "label": "Education and learning",
+ "h1": "Education website development for schools, colleges and institutes",
+ "intro": "Applicants, parents, students and staff use the same website for different reasons. We organise it so each person finds the right information quickly and departments can keep it accurate.",
+ "cta": "Discuss an Education Project",
+ "answer": {
+  "q": "What makes a good education website?",
+  "a": "A good education website helps each visitor find their path quickly: courses, fees, entry requirements, dates and how to apply. It works well on phones, stays accurate because departments can update it, and makes applying simple. It should also meet accessibility needs and load on slow connections."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we work with schools, colleges and institutes",
+   "intro": [
+    "Education websites grow by addition. Every department adds a page, few are removed, and after some years nobody can find the fee structure. We begin with what applicants search for and what staff are asked on the phone, then rebuild the structure around it.",
+    "We also plan who will keep it accurate. Each section gets an owner, a simple editor and a review date. Without that, the best design is out of date by the next intake."
+   ],
+   "list": [
+    "University, college and school websites",
+    "Course finders, fee pages and admission journeys",
+    "Learning platforms and links to existing LMS tools",
+    "Department editing with approvals and review dates"
+   ],
+   "photo": "/images/scale-ups-enterprise-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An admissions journey that starts on a phone",
+   "label": "Sample project",
+   "art": "Audience",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "Applicants cannot find fees or deadlines, so they call the office. Parents and students want different answers."
+    },
+    {
+     "title": "What we do",
+     "text": "We arrange course pages around the questions people ask, shorten the enquiry form and send each one to the right team."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A website that staff can update, and a clear view of where enquiries come from."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What each visitor needs",
+   "head": [
+    "Visitor",
+    "Top question"
+   ],
+   "rows": [
+    [
+     "Applicant",
+     "Do I qualify, and when is the deadline?"
+    ],
+    [
+     "Parent",
+     "What does it cost, and is it safe?"
+    ],
+    [
+     "Student",
+     "Where is the timetable?"
+    ],
+    [
+     "Faculty",
+     "How do I update my profile?"
+    ],
+    [
+     "Regulator or partner",
+     "Where are the approvals and reports?"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Improving the applicant journey",
+   "items": [
+    {
+     "title": "Compare",
+     "text": "Courses shown side by side: duration, eligibility, fees, outcomes."
+    },
+    {
+     "title": "Check",
+     "text": "A clear yes, no or “talk to us” on eligibility."
+    },
+    {
+     "title": "Ask",
+     "text": "A question answered by a person who knows, within a stated time."
+    },
+    {
+     "title": "Apply",
+     "text": "A form that saves progress and works on a phone."
+    },
+    {
+     "title": "Follow",
+     "text": "Status visible without calling the office."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Who owns each page",
+   "intro": [
+    "Institution sites decay because forty people can publish and nobody is responsible. We set up roles, templates and review dates, so the physics department can update its own page without breaking the menu. Old notices archive themselves. It isn’t glamorous, and it’s the difference between a site that lasts and another redesign in three years."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What we can build",
+   "items": [
+    {
+     "title": "Institution websites",
+     "text": "With departments, courses, people and events managed properly."
+    },
+    {
+     "title": "Course finders",
+     "text": "Search by interest, level and eligibility."
+    },
+    {
+     "title": "Admissions portals",
+     "text": "Documents, status and messages in one place."
+    },
+    {
+     "title": "Learning platform links",
+     "text": "Connecting your LMS so students sign in once, where the system allows it."
+    },
+    {
+     "title": "Alumni and event pages",
+     "text": "Reasons to stay in touch."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Small changes that support enquiries",
+   "tap": true,
+   "list": [
+    "Fees on the course page, not in a PDF",
+    "Dates written in full, with the year",
+    "Real student voices, used with consent",
+    "Pages that open on slow mobile data",
+    "A search box that understands abbreviations"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related services",
+   "items": [
+    {
+     "title": "Website redesign and migration",
+     "href": "/services/website-redesign",
+     "text": "Protect years of pages and links during the move."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Answer common admission questions from approved documents."
+    },
+    {
+     "title": "WordPress development",
+     "href": "/services/wordpress",
+     "text": "A common fit for multi-department publishing."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Education questions",
+   "faqs": [
+    {
+     "question": "How long does a university website redesign take?",
+     "answer": "Agreement between departments usually takes longer than development. We plan content and approvals first for that reason."
+    },
+    {
+     "question": "Can departments edit their own pages?",
+     "answer": "Yes, with roles and templates that keep the design and structure consistent."
+    },
+    {
+     "question": "How can a university website bring more applications?",
+     "answer": "Put course, fee and deadline information on one page, shorten the enquiry form, answer common questions in plain words and follow up quickly. Then make sure those pages can be found for course names and locations."
+    },
+    {
+     "question": "Can you migrate content from our old site?",
+     "answer": "Yes. We list every page, decide what to keep, merge or remove, and redirect old addresses. Large institutions usually cut the number of pages by a good margin, and search improves as a result."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss an education project",
+  "text": "Tell us when admissions open and what applicants ask most. We will plan around that date.",
+  "button": "Discuss an Education Project"
+ },
+ "second": {
+  "label": "See Website Redesign",
+  "href": "/services/website-redesign"
+ },
+ "seo": {
+  "title": "Education Website & Platform Development | Devwings",
+  "description": "Education website development for universities, institutes and training providers. Help applicants find the right course and staff keep content current.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/industries/education#page",
+   "url": "https://devwings.com/industries/education",
+   "name": "Education Website & Platform Development | Devwings",
+   "description": "Education website development for universities, institutes and training providers. Help applicants find the right course and staff keep content current.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/industries/education#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/industries/education#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All industries",
+     "item": "https://devwings.com/industries"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Education & Learning",
+     "item": "https://devwings.com/industries/education"
+    }
+   ]
+  }
+ ]
+}

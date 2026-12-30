@@ -1,0 +1,280 @@
+{
+ "path": "/services/branding-design",
+ "name": "Brand Identity & Digital Design",
+ "label": "Brand identity and digital design",
+ "h1": "Brand identity design for companies that have outgrown their logo",
+ "intro": "Businesses change faster than their logos. If your site, deck and invoices look like three different companies, buyers notice. We help you agree on who you are, then make it visible everywhere.",
+ "cta": "Discuss Brand Direction",
+ "answer": {
+  "q": "What are brand identity design services?",
+  "a": "Brand identity design services define how a company looks and sounds. They usually include positioning, a logo, colours, typefaces, image style, tone of voice and guidelines. The aim is recognition: people should know it’s you before they read the name."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we approach brand identity",
+   "intro": [
+    "A new logo won’t fix a business that explains itself differently on every page. So we start with words: who you are for, what you do better and what you refuse to be. When three people in your company give the same answer, design becomes much easier.",
+    "Then we create a visual system and test it where it will be used, such as a phone screen, an invoice, a slide and a social post. You see it working before you approve it, and you leave with files and rules your team can apply without calling us."
+   ],
+   "list": [
+    "Short interviews with leadership and customers",
+    "Two or three distinct directions, with reasons",
+    "A tested system of logo, colour, type and imagery",
+    "Guidelines written for people who aren’t designers"
+   ],
+   "photo": "/images/agencies-studios-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "sample",
+   "title": "One identity across website, email and print",
+   "label": "Sample project",
+   "art": "Direction",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A growing company looks different on its website, in its proposals and on its social pages."
+    },
+    {
+     "title": "What we do",
+     "text": "We agree on the position first, then design the logo, colours, type and voice, and try them on real items."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Source files, a short guide people will read and templates for everyday use."
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "Questions that test your positioning",
+   "tap": true,
+   "list": [
+    "What do you do, in words your customer would use?",
+    "Who is it not for?",
+    "What would people miss if you closed tomorrow?",
+    "Which competitor do you get confused with?"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why positioning comes before design",
+   "intro": [
+    "A new logo cannot fix an unclear message. We spend the first part of any identity project on positioning: who you serve, what you are better at, and the proof. It fits on one page. Every design choice after that can be checked against it, which turns “I don’t like green” into a more useful conversation."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What a brand identity project includes",
+   "items": [
+    {
+     "title": "Positioning page",
+     "text": "One page, plain language, agreed by the people who matter."
+    },
+    {
+     "title": "Name and tagline support",
+     "text": "Options with reasons and basic availability checks. A lawyer should confirm trademarks."
+    },
+    {
+     "title": "Logo and symbol",
+     "text": "Tested at the size of a browser tab and on a dark background."
+    },
+    {
+     "title": "Colour and type",
+     "text": "Chosen for contrast and for the devices your buyers use."
+    },
+    {
+     "title": "Voice",
+     "text": "How you sound in an error message, an invoice reminder and a headline."
+    },
+    {
+     "title": "Working files",
+     "text": "Templates for slides, social posts, email and documents."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Brand refresh or full rebrand",
+   "head": [
+    "Refresh",
+    "Rebrand"
+   ],
+   "rows": [
+    [
+     "Same name, same promise, tired look",
+     "New direction, merger or name conflict"
+    ],
+    [
+     "Weeks",
+     "Months, including the rollout"
+    ],
+    [
+     "Update as you go",
+     "Everything changes on one date"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Where brands become inconsistent online",
+   "list": [
+    "Automated emails that have not been reviewed for years",
+    "Chat replies in a different tone from the website",
+    "App icons squeezed out of a wide logo",
+    "Charts in whatever colours the software picked",
+    "Button text that changes from page to page"
+   ],
+   "negative": true
+  },
+  {
+   "type": "steps",
+   "title": "Our brand identity process",
+   "items": [
+    {
+     "title": "Listen",
+     "text": "Interviews, a look at competitors and a review of everything you use now."
+    },
+    {
+     "title": "Position",
+     "text": "One page that says who you serve, what you offer and why it’s believable."
+    },
+    {
+     "title": "Explore",
+     "text": "Directions shown on real items, not only as a logo on white."
+    },
+    {
+     "title": "Refine",
+     "text": "One direction developed, checked for contrast and small sizes."
+    },
+    {
+     "title": "Roll out",
+     "text": "Files, templates and a list of what to update first."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "What this feeds into",
+   "items": [
+    {
+     "title": "Website design",
+     "href": "/services/websites",
+     "text": "The first and most visible use of the new identity."
+    },
+    {
+     "title": "Social media",
+     "href": "/services/social-media",
+     "text": "Where consistency is tested every day."
+    },
+    {
+     "title": "Digital experience",
+     "href": "/digital-experience",
+     "text": "How identity connects with sites, stores and products."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Branding questions",
+   "faqs": [
+    {
+     "question": "Can you work with our existing logo?",
+     "answer": "Yes. Many projects keep the logo and fix everything around it."
+    },
+    {
+     "question": "How long does a brand identity project take?",
+     "answer": "A focused identity for a small company often takes four to eight weeks. Larger groups with many decision-makers need longer. The design itself is rarely the slow part; agreement is."
+    },
+    {
+     "question": "What files will we receive?",
+     "answer": "Logo files for print and screen, colour values, font details, editable templates and a guidelines document. You own the final artwork, subject to any font or image licences we list for you."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your brand direction",
+  "text": "Tell us what has changed in the business since the current identity was created. That usually shows how much needs to change.",
+  "button": "Discuss Brand Direction"
+ },
+ "second": {
+  "label": "See Website Design",
+  "href": "/services/websites"
+ },
+ "seo": {
+  "title": "Brand Identity Design for Growing Companies | Devwings",
+  "description": "Brand identity design for companies that have outgrown their look. Positioning, naming, logo, voice and digital guidelines your team will really use.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/branding-design#page",
+   "url": "https://devwings.com/services/branding-design",
+   "name": "Brand Identity Design for Growing Companies | Devwings",
+   "description": "Brand identity design for companies that have outgrown their look. Positioning, naming, logo, voice and digital guidelines your team will really use.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/branding-design#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/branding-design#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/branding-design#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/branding-design#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Brand Identity & Digital Design",
+     "item": "https://devwings.com/services/branding-design"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/branding-design#service",
+   "name": "Brand Identity & Digital Design",
+   "serviceType": "brand identity design",
+   "description": "Brand identity design for companies that have outgrown their look. Positioning, naming, logo, voice and digital guidelines your team will really use.",
+   "url": "https://devwings.com/services/branding-design",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

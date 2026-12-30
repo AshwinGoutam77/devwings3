@@ -1,0 +1,258 @@
+{
+ "path": "/technology/python-ai",
+ "name": "Python & AI Engineering",
+ "label": "Python and AI engineering",
+ "h1": "Python AI development for tools that run reliably every day",
+ "intro": "Python makes AI easy to test. Running it every day for customers needs clean inputs, controlled versions, quality checks and predictable costs. We build that part.",
+ "cta": "Discuss Technical Requirements",
+ "answer": {
+  "q": "What is Python AI development?",
+  "a": "Python AI development uses the Python language to build software with machine learning or language models. It covers data preparation, model selection or training, APIs, testing, deployment and monitoring. Python is popular for this work because most AI libraries and model tools support it first."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Python and AI engineering covers",
+   "intro": [
+    "A notebook can prove that something is possible. Your customers need it to work on Monday morning, with untidy data and three hundred people using it at once. We do the engineering between those two points.",
+    "That means data checks, versioned prompts and models, automatic tests, cost limits and a plan for when the model is wrong. We work beside your data scientist if you have one, or cover the whole path if you don’t."
+   ],
+   "list": [
+    "APIs and services around models you own or rent",
+    "Data pipelines with checks at every step",
+    "Test sets that catch quality drops before release",
+    "Monitoring of accuracy, speed and spending"
+   ],
+   "photo": "/images/agencies-studios-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A prototype model turned into a dependable service",
+   "label": "Sample project",
+   "art": "Foundation",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A model works in a notebook on one laptop. The business wants to use it every day."
+    },
+    {
+     "title": "What we do",
+     "text": "We rebuild it as a Python service with tested inputs, version control for the model and alerts when quality drops."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A service in the client’s own cloud account, with running costs that can be seen."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "From prototype to production",
+   "head": [
+    "In the notebook",
+    "In production"
+   ],
+   "rows": [
+    [
+     "Data loaded by hand",
+     "A pipeline that checks and logs each run"
+    ],
+    [
+     "“Looks right”",
+     "Scored against known cases"
+    ],
+    [
+     "Whichever library version you had",
+     "Locked and repeatable"
+    ],
+    [
+     "One user",
+     "Many, with limits and queues"
+    ],
+    [
+     "Errors printed on screen",
+     "Errors reported, with fallback"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Python and AI engineering services",
+   "items": [
+    {
+     "title": "Data pipelines",
+     "text": "Collect, clean, check and store, on a schedule."
+    },
+    {
+     "title": "Model services",
+     "text": "APIs with FastAPI or similar, able to scale separately."
+    },
+    {
+     "title": "Language model back ends",
+     "text": "Prompts, tools, retrieval, streaming, cost tracking."
+    },
+    {
+     "title": "Evaluation sets",
+     "text": "Test cases that run on every change."
+    },
+    {
+     "title": "Document processing",
+     "text": "Text and tables from PDFs and scans."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How we evaluate AI quality",
+   "intro": [
+    "With normal software, a test passes or fails. With AI, an answer can be mostly right. So we agree a scoring method: exact match where possible, rules where useful, human review for the rest. The scores are stored with the model and prompt version. When somebody asks “is the new one better?”, there’s an actual answer."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How we control running costs",
+   "tap": true,
+   "list": [
+    "Use the smallest model that passes the tests",
+    "Store repeated answers",
+    "Trim what is sent with each request",
+    "Set daily limits with alerts",
+    "Run non-urgent work in batches"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we take a prototype live",
+   "items": [
+    {
+     "title": "Reproduce it",
+     "text": "On a clean machine, by someone who didn’t write it."
+    },
+    {
+     "title": "Build the test set",
+     "text": "Fifty to two hundred real cases."
+    },
+    {
+     "title": "Wrap it",
+     "text": "As a service with logging and limits."
+    },
+    {
+     "title": "Shadow run",
+     "text": "Beside the current process, with no effect on users."
+    },
+    {
+     "title": "Go live gradually",
+     "text": "Watching quality as well as uptime."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "For the business view",
+   "items": [
+    {
+     "title": "Custom AI applications",
+     "href": "/services/ai-development",
+     "text": "Feasibility, data and product decisions."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Retrieval over your documents."
+    },
+    {
+     "title": "Node.js engineering",
+     "href": "/technology/nodejs",
+     "text": "Often the partner service."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What shapes a budget and how to reduce it."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Python and AI questions",
+   "faqs": [
+    {
+     "question": "Why is Python used for AI?",
+     "answer": "Most research, libraries and model tools appear in Python first, and its syntax is quick to learn. Performance-heavy parts run in faster languages underneath."
+    },
+    {
+     "question": "What is MLOps?",
+     "answer": "It is the practice of running machine learning reliably: versioning data and models, automating releases, and watching quality after launch."
+    },
+    {
+     "question": "Can you work with our data scientist?",
+     "answer": "Yes. They keep improving the model while we build the service, tests and monitoring around it."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your AI prototype",
+  "text": "Tell us what the prototype does and who needs to rely on it. We will explain what is missing for daily use.",
+  "button": "Discuss Technical Requirements"
+ },
+ "second": {
+  "label": "See Custom AI Development",
+  "href": "/services/ai-development"
+ },
+ "seo": {
+  "title": "Python AI Development & Engineering Services | Devwings",
+  "description": "Python AI development for data pipelines, model services and evaluation. The engineering that turns a promising notebook into something dependable.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/technology/python-ai#page",
+   "url": "https://devwings.com/technology/python-ai",
+   "name": "Python AI Development & Engineering Services | Devwings",
+   "description": "Python AI development for data pipelines, model services and evaluation. The engineering that turns a promising notebook into something dependable.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/technology/python-ai#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/technology/python-ai#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Technology approach",
+     "item": "https://devwings.com/technology"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Python & AI Engineering",
+     "item": "https://devwings.com/technology/python-ai"
+    }
+   ]
+  }
+ ]
+}

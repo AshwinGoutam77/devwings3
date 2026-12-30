@@ -1,0 +1,282 @@
+{
+ "path": "/solutions/marketplace-development",
+ "name": "Marketplace & Multi-vendor Platforms",
+ "label": "Marketplace and multi-vendor platforms",
+ "h1": "Marketplace development company for multi-vendor platforms",
+ "intro": "A marketplace needs buyers, sellers and trust before it needs every feature. We help you plan the first transactions, then build the platform around them.",
+ "cta": "Discuss a Marketplace",
+ "answer": {
+  "q": "What is marketplace development?",
+  "a": "Marketplace development is the building of a platform where many sellers offer products or services to many buyers. It includes seller onboarding, listings, search, payments split between parties, reviews, disputes and an admin area. The business model matters as much as the software."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our marketplace development covers",
+   "intro": [
+    "Two groups have to trust you before anything happens. Sellers want to know they’ll get paid, and buyers want to know they’ll get what they ordered. Payments, checks and disputes therefore come before clever features.",
+    "We help you run the first transactions with as little software as possible, then build what those transactions prove you need. That order protects your budget, because early marketplaces change their rules often."
+   ],
+   "list": [
+    "Seller onboarding, verification and listings",
+    "Search and filters suited to your category",
+    "Payments, commission and payouts through a provider",
+    "Admin tools for disputes, refunds and quality"
+   ],
+   "photo": "/images/businesses-brands-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A marketplace that starts with one side",
+   "label": "Sample project",
+   "art": "ComplexProject",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A company wants to connect buyers and sellers, but neither side will join an empty platform."
+    },
+    {
+     "title": "What we do",
+     "text": "We build the tools that help sellers first, then open search, booking and payments to buyers."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A live platform with seller checks, payouts, disputes and an admin area."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Build one side of the market first",
+   "items": [
+    {
+     "title": "Choose the harder side",
+     "text": "Usually supply. Sign ten excellent sellers before promoting to buyers."
+    },
+    {
+     "title": "Go narrow",
+     "text": "One city, one category, one type of job."
+    },
+    {
+     "title": "Match by hand",
+     "text": "A form, a phone and a spreadsheet teach you the rules."
+    },
+    {
+     "title": "Automate what hurts",
+     "text": "Search, booking, payouts, in the order you feel the pain."
+    },
+    {
+     "title": "Widen slowly",
+     "text": "A second category only when the first is busy."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Core parts of a marketplace platform",
+   "items": [
+    {
+     "title": "Listings and search",
+     "text": "Consistent details, so buyers can compare fairly."
+    },
+    {
+     "title": "Seller tools",
+     "text": "Joining, stock or calendar, orders and earnings."
+    },
+    {
+     "title": "Payments and payouts",
+     "text": "Collecting, holding, splitting, refunding."
+    },
+    {
+     "title": "Trust",
+     "text": "Checks on sellers, reviews tied to real orders, dispute handling."
+    },
+    {
+     "title": "Messages",
+     "text": "Enough to agree details without leaving the platform."
+    },
+    {
+     "title": "Operator console",
+     "text": "Where your team fixes what goes wrong."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Marketplace revenue models",
+   "head": [
+    "Model",
+    "Works when",
+    "Watch for"
+   ],
+   "rows": [
+    [
+     "Commission per sale",
+     "Payment passes through you",
+     "People arranging deals outside"
+    ],
+    [
+     "Seller subscription",
+     "Sellers get steady value",
+     "Hard to charge early on"
+    ],
+    [
+     "Paid listings or leads",
+     "Buyers must talk before buying",
+     "Quality of leads"
+    ],
+    [
+     "Service fee to buyer",
+     "You add protection or convenience",
+     "Surprise at checkout"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Planning seller payouts early",
+   "intro": [
+    "Holding other people’s money is regulated in many countries. Most marketplaces use a payment provider built for split payments, so funds never sit in the platform’s own account. We design around that, and you should confirm the position with a local lawyer or accountant before launch."
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When a simpler model is enough",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Many small sellers and many small buyers",
+    "Finding each other is hard today",
+    "You already know one side well"
+   ],
+   "other": [
+    "You hold the stock yourself ([ecommerce](/services/ecommerce))",
+    "There are only a few suppliers ([vendor portal](/solutions/business-portals))",
+    "You haven’t spoken to any sellers yet"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related reading",
+   "items": [
+    {
+     "title": "MVP development",
+     "href": "/services/mvp-development",
+     "text": "Test the match before building the platform."
+    },
+    {
+     "title": "Mobile apps",
+     "href": "/services/mobile-apps",
+     "text": "When buyers and sellers are on the move."
+    },
+    {
+     "title": "Travel and transport",
+     "href": "/industries/travel-transport",
+     "text": "Booking and mobility examples."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Marketplace questions",
+   "faqs": [
+    {
+     "question": "What budget does a marketplace need?",
+     "answer": "You are building three products: one for buyers, one for sellers and one for your own team. Payments and disputes add more. Starting narrow keeps the first budget sensible."
+    },
+    {
+     "question": "Should I use a ready-made marketplace script?",
+     "answer": "For testing, it can be fine. Check who maintains it, whether you can change the payment flow and what happens when you outgrow it."
+    },
+    {
+     "question": "How do marketplaces pay sellers?",
+     "answer": "A payment provider collects from the buyer, keeps the commission aside, and sends the rest to the seller after a condition is met, such as delivery."
+    },
+    {
+     "question": "How long does it take to build a marketplace?",
+     "answer": "A first version for one category often takes three to six months. Payment provider approval and seller recruitment can take as long as the development, so start both early."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your marketplace plan",
+  "text": "Tell us who sells, who buys and how a sale happens today. We will help you plan the first release.",
+  "button": "Discuss a Marketplace"
+ },
+ "second": {
+  "label": "See MVP Development",
+  "href": "/services/mvp-development"
+ },
+ "seo": {
+  "title": "Marketplace Development Company | Devwings",
+  "description": "Marketplace development for multi-vendor platforms. Solve supply, trust and payouts first, then build the features that help both sides trade.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions/marketplace-development#page",
+   "url": "https://devwings.com/solutions/marketplace-development",
+   "name": "Marketplace Development Company | Devwings",
+   "description": "Marketplace development for multi-vendor platforms. Solve supply, trust and payouts first, then build the features that help both sides trade.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/solutions/marketplace-development#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions/marketplace-development#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/solutions/marketplace-development#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions/marketplace-development#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marketplace & Multi-vendor Platforms",
+     "item": "https://devwings.com/solutions/marketplace-development"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/solutions/marketplace-development#service",
+   "name": "Marketplace & Multi-vendor Platforms",
+   "serviceType": "marketplace development company",
+   "description": "Marketplace development for multi-vendor platforms. Solve supply, trust and payouts first, then build the features that help both sides trade.",
+   "url": "https://devwings.com/solutions/marketplace-development",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

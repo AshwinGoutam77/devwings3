@@ -1,0 +1,213 @@
+{
+ "path": "/intelligence/product-investment",
+ "name": "Product Investment Intelligence",
+ "label": "Product investment planner",
+ "h1": "Software project planner: see what drives your budget",
+ "intro": "Answer eight questions to see what is driving your software budget. You can then adjust the plan before asking anyone for a quote.",
+ "cta": "Review My Product Plan",
+ "answer": {
+  "q": "How do you estimate a software project before getting quotes?",
+  "a": "List the user types, main tasks, outside systems, data to move and legal needs. Mark each as simple, unclear or difficult. The unclear and difficult items drive the budget. Sharing that list with every supplier gets you quotes you can compare."
+ },
+ "sections": [
+  {
+   "type": "assessment",
+   "title": "Check your plan for hidden cost",
+   "items": [
+    {
+     "title": "Does the first version serve only one type of user?",
+     "text": "Each extra role adds screens, permissions and testing. Launch with one if you can.",
+     "href": "/services/mvp-development"
+    },
+    {
+     "title": "Can the first version run on web alone, without separate mobile apps?",
+     "text": "Two app stores mean more work now and every year after. Consider web first.",
+     "href": "/services/mobile-apps"
+    },
+    {
+     "title": "Can you launch without connecting to other business systems?",
+     "text": "Integrations are often the least predictable part. Do one manually until it hurts.",
+     "href": "/solutions/system-integration"
+    },
+    {
+     "title": "Are your pricing and payment rules simple?",
+     "text": "Subscriptions, refunds, splits and tax add up. Start with one plan and one currency.",
+     "href": "/services/saas-development"
+    },
+    {
+     "title": "Have you spoken to at least ten likely users?",
+     "text": "Do this before spending. It’s the cheapest way to remove features.",
+     "href": "/startups-founders"
+    },
+    {
+     "title": "Do you have designs or sketches someone has tested?",
+     "text": "Rework in design costs a fraction of rework in code.",
+     "href": "/services/ui-ux-design"
+    },
+    {
+     "title": "Can the product launch without storing sensitive personal data?",
+     "text": "Health, financial or children’s data brings extra safeguards and advice. Plan for both.",
+     "href": "/trust-security"
+    },
+    {
+     "title": "Is there budget for the first year after launch?",
+     "text": "Hosting, fixes and changes continue. Set money aside now.",
+     "href": "/pricing"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "title": "What this project planner tells you",
+   "intro": [
+    "Most surprises in a software budget come from things nobody mentioned. The payment provider needs approval. The old data has three formats. The sales team expects a mobile app. Each question here points at one of these, so you find it before a supplier does.",
+    "The result is a list of cost drivers in your own project, not a price. Use it to simplify the first version, to write a better brief or to ask sharper questions when quotes arrive."
+   ],
+   "list": [
+    "User roles, permissions and approval steps",
+    "Integrations and data you need to bring across",
+    "Launch dates, legal duties and content readiness",
+    "Who will make decisions, and how quickly"
+   ],
+   "photo": "/images/about-building-products.webp"
+  },
+  {
+   "type": "text",
+   "title": "Turn your answers into a better brief",
+   "intro": [
+    "Take every point flagged above and choose: keep it, simplify it or postpone it. Write the choice down. A brief that says “one user type, web only, manual invoicing for six months” will get you quotes you can compare. A brief that says “like Uber, but for tailors” won’t."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What to include in your brief",
+   "tap": true,
+   "list": [
+    "The problem, and who has it",
+    "What the first version must do",
+    "What it won’t do yet",
+    "Existing systems it must respect",
+    "Your budget range and any fixed date",
+    "How you’ll judge success after ninety days"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What raises or lowers a software budget",
+   "head": [
+    "Driver",
+    "Raises the cost",
+    "Lowers the cost"
+   ],
+   "rows": [
+    [
+     "Users",
+     "Many roles with different rights",
+     "One main type of user first"
+    ],
+    [
+     "Integrations",
+     "Old systems without an API",
+     "Modern tools with good documentation"
+    ],
+    [
+     "Data",
+     "Years of untidy records",
+     "A fresh start, or a clean export"
+    ],
+    [
+     "Design",
+     "Every screen unique",
+     "Shared components"
+    ],
+    [
+     "Decisions",
+     "A large committee",
+     "One person who can say yes"
+    ]
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "About this planner",
+   "faqs": [
+    {
+     "question": "Why don’t you show a price?",
+     "answer": "Because it would be misleading. Two products with the same feature list can differ several times over in cost. After a short conversation we can give a range with the assumptions stated."
+    },
+    {
+     "question": "Can I send you the result?",
+     "answer": "Yes. Copy it into the enquiry form, and we’ll use it as the starting point."
+    },
+    {
+     "question": "How accurate are online software cost calculators?",
+     "answer": "Not very. They multiply features by averages and miss integrations, data and decisions, which often move the budget most. Use them for a rough sense of scale, never for a contract."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Review your product plan with us",
+  "text": "Send your answers and feature list. We will mark what drives the cost and what can wait.",
+  "button": "Review My Product Plan"
+ },
+ "second": {
+  "label": "See the Pricing Guide",
+  "href": "/pricing"
+ },
+ "seo": {
+  "title": "Software Project Planner & Cost Drivers | Devwings",
+  "description": "Software project planner for founders and product owners. See which choices push your budget up, what to postpone and what to settle before quoting.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/intelligence/product-investment#page",
+   "url": "https://devwings.com/intelligence/product-investment",
+   "name": "Software Project Planner & Cost Drivers | Devwings",
+   "description": "Software project planner for founders and product owners. See which choices push your budget up, what to postpone and what to settle before quoting.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/intelligence/product-investment#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/intelligence/product-investment#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Devwings Intelligence",
+     "item": "https://devwings.com/intelligence"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Investment Intelligence",
+     "item": "https://devwings.com/intelligence/product-investment"
+    }
+   ]
+  }
+ ]
+}

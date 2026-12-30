@@ -1,0 +1,302 @@
+{
+ "path": "/services/ui-ux-design",
+ "name": "UI/UX & Product Design",
+ "label": "UI/UX and product design",
+ "h1": "UI/UX design services for apps, websites and software products",
+ "intro": "When customers keep asking support how something works, the interface needs attention. We find where people hesitate, redesign the flow and test it before development begins.",
+ "cta": "Discuss Product Design",
+ "answer": {
+  "q": "What are UI/UX design services?",
+  "a": "UI/UX design services plan how a digital product works and how it looks. UX design covers research, user journeys, structure and testing. UI design covers layout, colour, type and components. Together they help people finish a task without confusion or help."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our UI/UX design service covers",
+   "intro": [
+    "We watch people use what you have today, even if it is a spreadsheet. The places where they pause, guess or ask a colleague become our list of problems to solve. It is a quick way to separate opinions from evidence.",
+    "From there we sketch flows, build clickable prototypes and test them with a handful of real users. Once the flow works, we design the finished screens and a set of reusable components, so developers can build quickly and stay consistent."
+   ],
+   "list": [
+    "User interviews and observation, sized to your budget",
+    "Flows and prototypes tested before development",
+    "Finished screens for phone, tablet and desktop",
+    "A component library with states and usage notes"
+   ],
+   "photo": "/images/scale-ups-enterprise-hero-image.webp"
+  },
+  {
+   "type": "sample",
+   "title": "A sign-up journey redesigned and tested",
+   "label": "Sample project",
+   "art": "Experience",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "People start an application and give up halfway. The team disagrees about why."
+    },
+    {
+     "title": "What we do",
+     "text": "We watch real people try it, redraw the steps they struggle with and test a clickable version before anything is built."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Tested screens, every state of every component and files that developers can work from."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "A simple usability test you can run today",
+   "intro": [
+    "Ask someone who has never seen your product to complete its main task. Sit beside them and say nothing. Count the pauses. Three people are enough to reveal the worst problems, and the exercise costs you an afternoon. If the results surprise you, that is where design work should begin."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "UI and UX design services",
+   "items": [
+    {
+     "title": "Research",
+     "text": "Interviews, session reviews and support tickets. Your complaints inbox is a gift."
+    },
+    {
+     "title": "Flows",
+     "text": "The shortest honest route from intention to result."
+    },
+    {
+     "title": "Wireframes and prototypes",
+     "text": "Clickable, testable and easy to change."
+    },
+    {
+     "title": "Interface design",
+     "text": "Type, colour, spacing and states, including empty, loading and error screens."
+    },
+    {
+     "title": "Design systems",
+     "text": "Reusable parts with rules, so new screens match the old ones."
+    },
+    {
+     "title": "Usability testing",
+     "text": "Real tasks, real users, short reports."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The difference between UI and UX design",
+   "head": [
+    "",
+    "UX",
+    "UI"
+   ],
+   "rows": [
+    [
+     "Asks",
+     "Is this the right step?",
+     "Is this step clear?"
+    ],
+    [
+     "Works on",
+     "Order, content, logic",
+     "Layout, type, colour, motion"
+    ],
+    [
+     "Fails when",
+     "People finish and still feel lost",
+     "People can’t find the button"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our design process",
+   "items": [
+    {
+     "title": "Two or three days",
+     "text": "Understand users, constraints and what “better” means."
+    },
+    {
+     "title": "One week",
+     "text": "Map the flow and test it as rough screens."
+    },
+    {
+     "title": "Then",
+     "text": "Design the key screens in detail, with every state."
+    },
+    {
+     "title": "Alongside build",
+     "text": "Sit with developers and adjust when reality disagrees."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Design files your developers receive",
+   "tap": true,
+   "list": [
+    "Every state of every component",
+    "Spacing and type as named values, not guesses",
+    "Copy that has been written, not “lorem ipsum”",
+    "Behaviour at small, medium and large widths",
+    "Accessibility notes for focus order and labels"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When to start with design",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Users start a task and don’t finish it",
+    "Each new screen looks like it came from another product",
+    "You are about to fund a build and want fewer surprises"
+   ],
+   "other": [
+    "The product is confusing because the business rules are confusing",
+    "You need a logo ([brand identity](/services/branding-design))",
+    "You already have designs and need a team to build them ([web applications](/services/web-applications))"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Improving a dashboard people avoid",
+   "tap": true,
+   "intro": [
+    "Most difficult dashboards share the same faults: everything is the same size, the filters are hidden, and the numbers lack comparison. Decide which single figure matters most and make it the largest thing on the page. Show it beside last week’s. Put the filter people use most in plain view. Move everything else one click away. You will be surprised how few people go looking for it."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Keeping the design consistent over time",
+   "intro": [
+    "We review the built version against the design and correct the drift. Small gaps in spacing and wording add up to a product that feels unfinished."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "React engineering",
+     "href": "/technology/react",
+     "text": "Turning designs into quick, complex interfaces."
+    },
+    {
+     "title": "Data dashboards",
+     "href": "/solutions/data-dashboards",
+     "text": "Definitions and sources behind the screen."
+    },
+    {
+     "title": "SaaS development",
+     "href": "/services/saas-development",
+     "text": "Onboarding, roles and settings screens."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Design questions",
+   "faqs": [
+    {
+     "question": "Can you redesign our app without changing the code much?",
+     "answer": "Sometimes. Wording, order and layout changes can go a long way before the logic has to move."
+    },
+    {
+     "question": "Which design tool do you use?",
+     "answer": "Figma, in most projects. The files are yours and shared from the start."
+    },
+    {
+     "question": "Do you design for accessibility?",
+     "answer": "Yes. We follow the WCAG guidelines for contrast, focus, labels and target size as a normal part of the work."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your product design",
+  "text": "Tell us which task your users find hardest. We will explain how we would study and improve it.",
+  "button": "Discuss Product Design"
+ },
+ "second": {
+  "label": "See Our Process",
+  "href": "/process"
+ },
+ "seo": {
+  "title": "UI/UX Design Services for Digital Products | Devwings",
+  "description": "UI/UX design services for apps, dashboards and websites. Research, user flows, prototypes and a design system your developers can actually build from.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/ui-ux-design#page",
+   "url": "https://devwings.com/services/ui-ux-design",
+   "name": "UI/UX Design Services for Digital Products | Devwings",
+   "description": "UI/UX design services for apps, dashboards and websites. Research, user flows, prototypes and a design system your developers can actually build from.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/ui-ux-design#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/ui-ux-design#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/ui-ux-design#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/ui-ux-design#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "UI/UX & Product Design",
+     "item": "https://devwings.com/services/ui-ux-design"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/ui-ux-design#service",
+   "name": "UI/UX & Product Design",
+   "serviceType": "UI UX design services",
+   "description": "UI/UX design services for apps, dashboards and websites. Research, user flows, prototypes and a design system your developers can actually build from.",
+   "url": "https://devwings.com/services/ui-ux-design",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

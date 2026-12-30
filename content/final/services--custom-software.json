@@ -1,0 +1,307 @@
+{
+ "path": "/services/custom-software",
+ "name": "Custom Software Development",
+ "label": "Custom software development",
+ "h1": "Custom software development company for businesses that have outgrown spreadsheets",
+ "intro": "When the business runs on spreadsheets, group chats and one person’s memory, a custom system can replace all three. It should fit your process, and not force a new one on you.",
+ "cta": "Discuss a Software Project",
+ "answer": {
+  "q": "What is custom software development?",
+  "a": "Custom software development means designing and building a program for one organisation’s needs, such as its order flow, approvals or pricing rules. You own it, you decide what changes, and you don’t pay for features you never open. In return you carry the cost of building and maintaining it."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What custom software development includes",
+   "intro": [
+    "Custom software development covers much more than writing code. It starts with watching how the work is done today, including the shortcuts people have stopped noticing. From that we agree the data the system must hold, who may see or change it, and which steps should happen without anyone pressing a button.",
+    "Then come design, development, testing, data transfer, training and support. Skipping the last three is why so many good systems end up unused. We plan them from the start, because the software only pays for itself once your team relies on it."
+   ],
+   "list": [
+    "A map of your current process and the agreed new one",
+    "Clickable screens to approve before development",
+    "Clean transfer of data from spreadsheets or old tools",
+    "Training sessions, plus short guides for new staff"
+   ],
+   "photo": "/images/businesses-brands-approach.webp"
+  },
+  {
+   "type": "sample",
+   "title": "An order and approval system built around one team",
+   "label": "Sample project",
+   "art": "CustomSoftware",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "A team runs its orders in spreadsheets and email. Two people know how it all fits together, and nobody can see what is waiting."
+    },
+    {
+     "title": "What we do",
+     "text": "We map the workflow with the people who use it, build one place for orders, approvals and stock, and run it beside the old way until the team trusts it."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "Source code, hosting and documentation in the client’s own accounts, and a trained team."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Build custom software or buy a ready-made tool?",
+   "intro": [
+    "We would sooner lose a project than build something you could rent for a monthly fee."
+   ],
+   "head": [
+    "Question",
+    "Buy a ready-made tool",
+    "Build your own"
+   ],
+   "rows": [
+    [
+     "Is the process common?",
+     "Payroll, email, basic accounts",
+     "A process that gives you an edge"
+    ],
+    [
+     "How many workarounds today?",
+     "One or two",
+     "Staff keep a “real” spreadsheet beside the tool"
+    ],
+    [
+     "Who changes the rules?",
+     "You can live with the vendor’s roadmap",
+     "You need changes on your schedule"
+    ],
+    [
+     "Cost pattern",
+     "Low at first, grows per user",
+     "Higher at first, flat per user"
+    ],
+    [
+     "Exit",
+     "Depends on what the vendor lets you export",
+     "You hold the code"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Systems businesses ask us for",
+   "items": [
+    {
+     "title": "Order and job management",
+     "text": "From enquiry to invoice in one place, with the exceptions handled."
+    },
+    {
+     "title": "Quoting and pricing engines",
+     "text": "Rules that live in one expert’s head, turned into something the sales team can use."
+    },
+    {
+     "title": "Inventory and procurement",
+     "text": "Stock across locations, suppliers and channels."
+    },
+    {
+     "title": "Scheduling and field work",
+     "text": "Who goes where, with what, and what happened when they arrived."
+    },
+    {
+     "title": "Approval systems",
+     "text": "Requests, limits and a record of who said yes."
+    },
+    {
+     "title": "Reporting",
+     "text": "Figures pulled from the source, so Monday’s meeting starts with one version of the truth. See [data dashboards](/solutions/data-dashboards)."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we turn a manual process into a working system",
+   "items": [
+    {
+     "title": "Watch the work",
+     "text": "We sit with the people who do the job. The documented process and the real one are rarely the same."
+    },
+    {
+     "title": "Draw the data",
+     "text": "What the business keeps track of, and how those things relate. Get this right and the screens follow."
+    },
+    {
+     "title": "Build the hardest part first",
+     "text": "If the pricing logic is the risk, we tackle it in week one, not week ten."
+    },
+    {
+     "title": "Run beside the old way",
+     "text": "Both systems operate together until the numbers match."
+    },
+    {
+     "title": "Switch and support",
+     "text": "Training, a fallback plan and someone to call."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What you own at the end of the project",
+   "tap": true,
+   "list": [
+    "Source code in a repository under your account",
+    "Architecture notes a new developer can follow",
+    "A list of third-party services, with who pays for each",
+    "Test coverage on calculations, permissions and money",
+    "Admin access to every environment"
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "What we discuss in the first call",
+   "list": [
+    "Which spreadsheet would hurt most to lose?",
+    "What does your best employee know that nobody has written down?",
+    "What have you tried to buy already, and why did it not stick?"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "How to choose a custom software development company",
+   "tap": true,
+   "list": [
+    "They ask about your process before they talk about technology",
+    "You can speak with the engineer who would design the system",
+    "They tell you which parts they would not build",
+    "They show how data gets out, as well as how it gets in",
+    "Past clients still use what was built, and will say so"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning for maintenance",
+   "intro": [
+    "Budget for upkeep from the start. A good structure lets you replace one part at a time as the business grows, so the system does not need a full rebuild. We offer upkeep through [maintenance and support](/services/maintenance-support), or we train your own developer to take over."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related services",
+   "items": [
+    {
+     "title": "System integration",
+     "href": "/solutions/system-integration",
+     "text": "When existing tools should stay and simply talk to each other."
+    },
+    {
+     "title": "Laravel engineering",
+     "href": "/technology/laravel",
+     "text": "The framework we often use for internal business systems."
+    },
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "How to contract for work that will evolve."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Custom software questions",
+   "faqs": [
+    {
+     "question": "How much does custom software cost?",
+     "answer": "Cost follows the number of user roles, the rules behind each action, and how many other systems must connect. Screens matter less than people expect. Our [pricing guide](/pricing) explains each driver."
+    },
+    {
+     "question": "How long does it take?",
+     "answer": "We release in parts, so useful software arrives before the whole system is finished. The assessment gives you a range and the order of releases."
+    },
+    {
+     "question": "Can it connect to Tally, Zoho, Salesforce or our ERP?",
+     "answer": "Usually, if the product offers an API or a reliable export. We check that during assessment because it can change the plan. More on [system integration](/solutions/system-integration)."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Talk through one process with our engineering team",
+  "text": "Choose the process that causes the most rework. We will help you decide whether to buy, connect or build.",
+  "button": "Discuss a Software Project"
+ },
+ "second": {
+  "label": "Compare Engagement Models",
+  "href": "/engagement-models"
+ },
+ "seo": {
+  "title": "Custom Software Development Company | Devwings",
+  "description": "Custom software built around how your business runs. Clear scope, architecture you can question, code you own, and engineers who stay after launch.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/custom-software#page",
+   "url": "https://devwings.com/services/custom-software",
+   "name": "Custom Software Development Company | Devwings",
+   "description": "Custom software built around how your business runs. Clear scope, architecture you can question, code you own, and engineers who stay after launch.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/custom-software#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/custom-software#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/custom-software#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/custom-software#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product Engineering",
+     "item": "https://devwings.com/product-engineering"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Custom Software Development",
+     "item": "https://devwings.com/services/custom-software"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/custom-software#service",
+   "name": "Custom Software Development",
+   "serviceType": "custom software development company",
+   "description": "Custom software built around how your business runs. Clear scope, architecture you can question, code you own, and engineers who stay after launch.",
+   "url": "https://devwings.com/services/custom-software",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

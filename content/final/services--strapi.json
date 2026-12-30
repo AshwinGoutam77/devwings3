@@ -1,0 +1,291 @@
+{
+ "path": "/services/strapi",
+ "name": "Strapi Development",
+ "label": "Strapi development",
+ "h1": "Strapi development services for self-hosted, headless content",
+ "intro": "Strapi is an open-source content system that feeds websites, apps and screens through an API. It suits teams who want control over hosting and code, and who accept the upkeep that comes with it.",
+ "cta": "Discuss a Headless CMS",
+ "answer": {
+  "q": "What are Strapi development services?",
+  "a": "Strapi development services set up and customise Strapi, an open-source headless CMS. The work includes content modelling, roles, API design, plugins, hosting, security, migration and connection to websites or apps. It suits teams that want control over their content and server."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What our Strapi service covers",
+   "intro": [
+    "The most important hour of a Strapi project is spent naming things. What is an article, a location, a product? How do they relate? When the model matches how your business thinks, editors learn it in minutes and developers rarely need to change it.",
+    "We set up the content model, permissions and API, build or connect the front end, and prepare hosting with backups and monitoring. You also get an upgrade plan, because self-hosted software needs someone to look after it."
+   ],
+   "list": [
+    "Content model, roles and publishing workflow",
+    "REST or GraphQL APIs for websites and apps",
+    "Custom fields, plugins and integrations",
+    "Hosting, backups, updates and security hardening"
+   ],
+   "photo": "/images/agencies-studios-approch.webp"
+  },
+  {
+   "type": "sample",
+   "title": "One content system for a website and an app",
+   "label": "Sample project",
+   "art": "Api",
+   "items": [
+    {
+     "title": "The situation",
+     "text": "The same content is entered twice, once for the website and again for the app."
+    },
+    {
+     "title": "What we do",
+     "text": "We model the content once in Strapi, set roles and approvals, and deliver it to both through an API."
+    },
+    {
+     "title": "What the client keeps",
+     "text": "A self-hosted system with backups, an upgrade plan and documentation."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "What we set up in Strapi",
+   "items": [
+    {
+     "title": "Content types",
+     "text": "Modelled on your information, not on one page’s layout."
+    },
+    {
+     "title": "Roles and approval",
+     "text": "Writers draft, editors publish, admins configure."
+    },
+    {
+     "title": "APIs",
+     "text": "REST or GraphQL, exposing only what each front end needs."
+    },
+    {
+     "title": "Custom logic",
+     "text": "Hooks and plugins for rules you can’t configure."
+    },
+    {
+     "title": "Media handling",
+     "text": "Storage, sizes and delivery."
+    },
+    {
+     "title": "Several languages",
+     "text": "Planned from the start, because adding it late hurts."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What self-hosting involves",
+   "intro": [
+    "Nobody will patch your server for you. Before choosing Strapi, decide who applies updates, who watches the database, where backups go and how major versions will be handled. We set up environments, automated deployment and an upgrade routine, and can run it under a [support plan](/services/maintenance-support). A managed cloud option also exists if you’d rather not host."
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our Strapi process",
+   "items": [
+    {
+     "title": "Model the content",
+     "text": "On paper, with your editors in the room."
+    },
+    {
+     "title": "Set permissions",
+     "text": "Before any content goes in."
+    },
+    {
+     "title": "Connect the front end",
+     "text": "Often [Next.js](/technology/nextjs) or a mobile app."
+    },
+    {
+     "title": "Add preview",
+     "text": "Editors must see a draft before it goes live."
+    },
+    {
+     "title": "Migrate",
+     "text": "Script it, rehearse it, check it by count and by eye."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Strapi or Sanity",
+   "head": [
+    "",
+    "Strapi",
+    "Sanity"
+   ],
+   "rows": [
+    [
+     "Hosting",
+     "Yours, or their cloud",
+     "Their managed content store"
+    ],
+    [
+     "Code access",
+     "Open source",
+     "Open-source editor, hosted data"
+    ],
+    [
+     "Editing",
+     "Forms",
+     "Highly customisable, live collaboration"
+    ],
+    [
+     "Best when",
+     "Data location and control matter",
+     "Editorial teams collaborate heavily"
+    ]
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When Strapi is a good choice",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "Content goes to more than one place",
+    "You have, or will hire, developers",
+    "Data must stay in a particular country or network"
+   ],
+   "other": [
+    "You run one ordinary website ([WordPress](/services/wordpress) is simpler)",
+    "Editors expect drag-and-drop pages",
+    "Nobody can own the server"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Strapi production checklist",
+   "tap": true,
+   "list": [
+    "A managed database with automatic backups",
+    "Media stored outside the server",
+    "Admin access limited and protected with strong sign-in",
+    "API permissions reviewed, with nothing public by accident",
+    "A staging copy for upgrades and model changes"
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Compare",
+   "items": [
+    {
+     "title": "Sanity development",
+     "href": "/services/sanity",
+     "text": "The managed alternative."
+    },
+    {
+     "title": "Web applications",
+     "href": "/services/web-applications",
+     "text": "When the CMS feeds a product."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Strapi questions",
+   "faqs": [
+    {
+     "question": "Is Strapi free?",
+     "answer": "The community edition is free to use. You pay for hosting, development and, if you need them, paid features."
+    },
+    {
+     "question": "How hard are Strapi upgrades?",
+     "answer": "Minor ones are routine. Major versions may need code changes, so plan time and test on a copy."
+    },
+    {
+     "question": "Can Strapi work with Next.js?",
+     "answer": "Yes, it is a common pairing. Strapi stores and manages the content, and [Next.js](/technology/nextjs) builds the pages visitors see. Previews and automatic page refreshes need planning early in the project."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your headless CMS",
+  "text": "Tell us which channels need the content and who will run the server. We will advise on the right fit.",
+  "button": "Discuss a Headless CMS"
+ },
+ "second": {
+  "label": "Compare Sanity",
+  "href": "/services/sanity"
+ },
+ "seo": {
+  "title": "Strapi Development Services & Headless CMS | Devwings",
+  "description": "Strapi development for teams that want an open-source headless CMS they can host. Content models, roles, APIs, upgrades and migration planned properly.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/strapi#page",
+   "url": "https://devwings.com/services/strapi",
+   "name": "Strapi Development Services & Headless CMS | Devwings",
+   "description": "Strapi development for teams that want an open-source headless CMS they can host. Content models, roles, APIs, upgrades and migration planned properly.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/strapi#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/strapi#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/strapi#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/strapi#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Strapi Development",
+     "item": "https://devwings.com/services/strapi"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/strapi#service",
+   "name": "Strapi Development",
+   "serviceType": "Strapi development services",
+   "description": "Strapi development for teams that want an open-source headless CMS they can host. Content models, roles, APIs, upgrades and migration planned properly.",
+   "url": "https://devwings.com/services/strapi",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

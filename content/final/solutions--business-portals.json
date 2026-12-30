@@ -1,0 +1,289 @@
+{
+ "path": "/solutions/business-portals",
+ "name": "Business Portals & Customer Platforms",
+ "label": "Business portals and customer platforms",
+ "h1": "Customer portal development for clients, vendors and partners",
+ "intro": "A customer portal lets clients, vendors and partners check orders, download documents and raise requests without calling your team. We plan it around the questions people ask most.",
+ "cta": "Discuss a Portal",
+ "answer": {
+  "q": "What is a customer portal?",
+  "a": "A customer portal is a secure website where customers log in to see orders, invoices, documents, support requests and account details. It lets them find answers and complete simple tasks at any time, and it reduces the calls and emails your team handles by hand."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What customer portal development includes",
+   "intro": [
+    "A portal earns its place by answering the questions your team hears all day. We count them first. If half of all calls ask where an order is, tracking goes into version one and the message centre can wait.",
+    "Next we connect the portal to the systems that hold the truth, such as your ERP, accounts or CRM, so customers never see stale information. We design for people who log in twice a month and won’t remember where anything is."
+   ],
+   "list": [
+    "Order, invoice, document and request pages",
+    "Roles for customers, dealers, vendors and staff",
+    "Live or scheduled links to your existing systems",
+    "Launch plan with invitations, help text and follow-up"
+   ],
+   "photo": "/images/agencies-studios-approch.webp"
+  },
+  {
+   "type": "cards",
+   "title": "Who uses a business portal",
+   "intro": [
+    "Each group gets its own view, from one system."
+   ],
+   "items": [
+    {
+     "title": "Customers",
+     "text": "Orders, documents, support requests, renewals."
+    },
+    {
+     "title": "Dealers and distributors",
+     "text": "Stock, price lists, claims and commissions."
+    },
+    {
+     "title": "Vendors",
+     "text": "Purchase orders, delivery slots, invoice status."
+    },
+    {
+     "title": "Partners and franchisees",
+     "text": "Shared leads, training, brand material."
+    },
+    {
+     "title": "Members and patients",
+     "text": "Bookings, records they may see, messages."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "What to build first",
+   "items": [
+    {
+     "title": "Read your inbox",
+     "text": "Sort last month’s emails by question. The top five are your first features."
+    },
+    {
+     "title": "Show before you collect",
+     "text": "Launch with things people can look up. Forms come second."
+    },
+    {
+     "title": "Connect to the source",
+     "text": "The portal must read from the system you trust, or it becomes one more place to be wrong."
+    },
+    {
+     "title": "Invite a small group",
+     "text": "Ten friendly customers, two weeks, honest feedback."
+    },
+    {
+     "title": "Move everyone across",
+     "text": "Reply to old-style requests with a link, politely, every time."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why some portals are not used",
+   "intro": [
+    "A portal that needs a forgotten password to show yesterday’s information will lose to WhatsApp every time. We design for the second visit: simple login, useful information on the first screen, and a message when something changes so people have a reason to return."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Portal, CRM or website",
+   "head": [
+    "",
+    "Used by",
+    "Main job"
+   ],
+   "rows": [
+    [
+     "Website",
+     "Anyone",
+     "Explain and persuade"
+    ],
+    [
+     "CRM",
+     "Your sales team",
+     "Track relationships"
+    ],
+    [
+     "Portal",
+     "People you already work with",
+     "Let them act and look things up"
+    ]
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Security decisions to settle early",
+   "tap": true,
+   "list": [
+    "Who may invite whom, and who removes people who leave",
+    "Companies seeing only their own records, tested deliberately",
+    "Two-step login for money or sensitive documents",
+    "A log of views and downloads",
+    "Clear rules for how long files are kept"
+   ]
+  },
+  {
+   "type": "fit",
+   "title": "When a portal makes sense",
+   "labels": [
+    "A good fit when",
+    "Probably not when"
+   ],
+   "good": [
+    "The same requests arrive every day",
+    "You have repeat customers or partners",
+    "The information already sits in a system"
+   ],
+   "other": [
+    "You have a dozen clients who prefer to call",
+    "The underlying data is unreliable (fix it with [integration](/solutions/system-integration))",
+    "An add-on to your current software already does this"
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Related client projects",
+   "intro": [
+    "Projects with a direct connection to this page. See the full list on [our work](/work)."
+   ],
+   "items": [
+    {
+     "title": "World Caregivers",
+     "label": "Care services",
+     "text": "A supportive place where caregivers and employers can find each other, resources and next steps."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Helping people adopt the portal",
+   "intro": [
+    "We track who logs in, who stops and why, and adjust during the first quarter."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Industrial businesses",
+     "href": "/industries/industrial",
+     "text": "Portals for distributors and technical buyers."
+    },
+    {
+     "title": "Laravel engineering",
+     "href": "/technology/laravel",
+     "text": "Well suited to roles, records and approvals."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Let customers ask questions in their own words."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Portal questions",
+   "faqs": [
+    {
+     "question": "Can a portal connect to our ERP?",
+     "answer": "In most cases, through an API or a scheduled sync. We check the ERP’s options before promising live data."
+    },
+    {
+     "question": "Should we build a portal or buy one?",
+     "answer": "If you use a major CRM or helpdesk, look at its portal module first. Build when you need several systems in one place or rules it can’t handle."
+    },
+    {
+     "question": "Can the portal carry our own branding?",
+     "answer": "Yes. It should look like part of your company, on your domain."
+    },
+    {
+     "question": "How long does it take to build a customer portal?",
+     "answer": "A first version with login, orders and documents often takes two to four months. The connection to existing systems usually decides the timeline, so we check that before giving dates."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your portal requirements",
+  "text": "List the five requests your team answers most. They usually become the first version.",
+  "button": "Discuss a Portal"
+ },
+ "second": {
+  "label": "See System Integration",
+  "href": "/solutions/system-integration"
+ },
+ "seo": {
+  "title": "Customer & Vendor Portal Development | Devwings",
+  "description": "Customer portal development for clients, dealers, vendors and partners. Give people self-service access to orders, documents and status, safely.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/solutions/business-portals#page",
+   "url": "https://devwings.com/solutions/business-portals",
+   "name": "Customer & Vendor Portal Development | Devwings",
+   "description": "Customer portal development for clients, dealers, vendors and partners. Give people self-service access to orders, documents and status, safely.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/solutions/business-portals#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/solutions/business-portals#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/solutions/business-portals#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/solutions/business-portals#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All solutions",
+     "item": "https://devwings.com/solutions"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Business Portals & Customer Platforms",
+     "item": "https://devwings.com/solutions/business-portals"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/solutions/business-portals#service",
+   "name": "Business Portals & Customer Platforms",
+   "serviceType": "customer portal development",
+   "description": "Customer portal development for clients, dealers, vendors and partners. Give people self-service access to orders, documents and status, safely.",
+   "url": "https://devwings.com/solutions/business-portals",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

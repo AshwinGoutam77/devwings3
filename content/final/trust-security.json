@@ -1,0 +1,268 @@
+{
+ "path": "/trust-security",
+ "name": "Trust, Security & Ownership",
+ "label": "Trust, security and ownership",
+ "h1": "Source code ownership, data security and a clean exit",
+ "intro": "Your code, accounts and data should belong to you from the first day. This page explains how we handle ownership, access, security and handover.",
+ "cta": "Discuss Security Requirements",
+ "answer": {
+  "q": "Who owns the source code when you hire a software company?",
+  "a": "Ownership depends on the contract. By default, rights may stay with whoever wrote the code, depending on the country. Your agreement should state that all rights pass to you, when that happens, and which third-party or open-source parts keep their own licences."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How we keep your project safe and yours",
+   "intro": [
+    "Two worries come up in almost every first call. Will my idea and data be safe? And will I be stuck with you? Both have the same answer: write it down early, keep access tight and put everything in accounts you own.",
+    "We set up code, hosting and services in your name wherever possible. Each person gets their own login with only the rights they need, and those rights end the day they leave the project. If you move to another supplier, you already hold the keys."
+   ],
+   "list": [
+    "Code and accounts registered to your company",
+    "Named logins, never shared passwords",
+    "Reviewed changes and tested backups",
+    "A written exit plan from the first contract"
+   ],
+   "photo": "/images/team-fixed-early.webp"
+  },
+  {
+   "type": "table",
+   "title": "Who owns code, accounts and data",
+   "head": [
+    "Item",
+    "Owner",
+    "Where it lives"
+   ],
+   "rows": [
+    [
+     "Source code written for you",
+     "You, as set out in your contract",
+     "A repository under your account"
+    ],
+    [
+     "Your data",
+     "You",
+     "Hosting registered to you"
+    ],
+    [
+     "Domain, hosting, store and ad accounts",
+     "You",
+     "Registered in your company’s name"
+    ],
+    [
+     "Designs and documents",
+     "You, on the same terms",
+     "Shared folders you control"
+    ],
+    [
+     "Open-source components",
+     "Their authors, under licence",
+     "Listed for you"
+    ],
+    [
+     "Our general tools and know-how",
+     "Devwings",
+     "Identified in the contract if used"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "How we manage access",
+   "items": [
+    {
+     "title": "Only who needs it",
+     "text": "Access is given by role and reviewed when roles change."
+    },
+    {
+     "title": "Named accounts",
+     "text": "No shared logins, so every action can be traced."
+    },
+    {
+     "title": "Two-step login",
+     "text": "Used wherever the service supports it."
+    },
+    {
+     "title": "Removed promptly",
+     "text": "When a person leaves the project, their access goes too."
+    },
+    {
+     "title": "Secrets kept apart",
+     "text": "Passwords and keys never belong in code or chat."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Security in daily work",
+   "items": [
+    {
+     "title": "Review before release",
+     "text": "A second engineer looks at each change."
+    },
+    {
+     "title": "Updates on a schedule",
+     "text": "Known weaknesses in libraries are checked and patched."
+    },
+    {
+     "title": "Test data",
+     "text": "We use invented or masked records where possible, not your real customers."
+    },
+    {
+     "title": "Backups",
+     "text": "Set up, then tested by restoring one."
+    },
+    {
+     "title": "Logs",
+     "text": "Enough to investigate, without storing personal details needlessly."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Confidentiality",
+   "intro": [
+    "We’ll sign an NDA before you share anything sensitive. We don’t publish your name, screens or results without written approval. When AI tools are part of the work, we agree in advance which ones, for what purpose and with which data. You can say no."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What we do not claim",
+   "intro": [
+    "We won’t describe ourselves as certified or compliant with a standard unless we can show you the document. If your project requires a specific certification, or falls under health, financial or children’s data rules, tell us at the start. We’ll be clear about what we can support and where you’ll need a specialist."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Security questions to ask any supplier",
+   "tap": true,
+   "list": [
+    "Whose name is on the hosting and domain accounts?",
+    "When does ownership of the code pass to me?",
+    "Who has access to live data today?",
+    "When did you last restore a backup?",
+    "What happens in the first hour after you discover a breach?",
+    "Which subcontractors will touch the project?"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "How we respond to a problem",
+   "items": [
+    {
+     "title": "Contain",
+     "text": "Limit the damage first."
+    },
+    {
+     "title": "Tell you",
+     "text": "Promptly, with what we know and what we don’t."
+    },
+    {
+     "title": "Investigate",
+     "text": "Using logs and evidence."
+    },
+    {
+     "title": "Fix and explain",
+     "text": "In writing, with what changes as a result."
+    }
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related",
+   "items": [
+    {
+     "title": "Engagement models",
+     "href": "/engagement-models",
+     "text": "How responsibilities differ by contract."
+    },
+    {
+     "title": "Privacy policy",
+     "href": "/privacy-policy",
+     "text": "What happens to details you send through this site."
+    },
+    {
+     "title": "Technology approach",
+     "href": "/technology",
+     "text": "How we build and review."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Ownership and security questions",
+   "faqs": [
+    {
+     "question": "Will you sign our NDA?",
+     "answer": "Yes, after a normal review. If you don’t have one, we can provide a simple version."
+    },
+    {
+     "question": "Where is our data stored?",
+     "answer": "In hosting you choose and own. If your data must stay in a certain country, tell us before the design stage."
+    },
+    {
+     "question": "Do your developers work on their own laptops?",
+     "answer": "Ask us for the current device policy during your review. We prefer to answer this with specifics instead of a marketing line."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Discuss your security requirements",
+  "text": "Send your questionnaire or main concern. We will answer in writing, including anything we cannot confirm.",
+  "button": "Discuss Security Requirements"
+ },
+ "second": {
+  "label": "See the Enterprise Approach",
+  "href": "/scale-ups-enterprise"
+ },
+ "seo": {
+  "title": "Source Code Ownership & Data Security | Devwings",
+  "description": "Who owns the source code, how access and data are handled, and what Devwings does about security and confidentiality. Written to be checked.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/trust-security#page",
+   "url": "https://devwings.com/trust-security",
+   "name": "Source Code Ownership & Data Security | Devwings",
+   "description": "Who owns the source code, how access and data are handled, and what Devwings does about security and confidentiality. Written to be checked.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/trust-security#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/trust-security#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Trust, Security & Ownership",
+     "item": "https://devwings.com/trust-security"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "path": "/privacy-policy",
+ "name": "Privacy Policy",
+ "label": "Legal",
+ "h1": "Devwings privacy policy",
+ "intro": "This page explains what we collect through this website, why, and what you can ask us to do with it. Draft for legal review before publication.",
+ "cta": "Contact Us",
+ "sections": [
+  {
+   "type": "text",
+   "title": "Who we are",
+   "intro": [
+    "Devwings is based at 366 Nemi Nagar, 200 Feet Bypass Road, Behind Sanskar Hotel, Jaipur, Rajasthan 302021, India. For privacy questions, write to info@devwings.com."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "What we collect",
+   "intro": [
+    "When you send an enquiry: your name, email address, company name, the service you’re interested in and your message. If you phone or message us, we may keep the number and our notes. When you visit the site, our hosting and analytics tools may record basic technical data such as browser type, pages viewed and approximate location. We ask you not to send sensitive personal data through the form."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why we use it",
+   "intro": [
+    "To reply to you, prepare a proposal, carry out work you’ve agreed to, keep records the law requires, and understand how the site is used. We don’t sell personal information. We don’t add enquirers to a marketing list without consent."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Self-guided assessments",
+   "intro": [
+    "Answers in our Intelligence assessments stay in your browser. They aren’t sent to us unless you choose to include them in an enquiry."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Who else may see it",
+   "intro": [
+    "Service providers who help us run the site, such as hosting, email and analytics companies, under their own terms. Authorities, where the law requires it. [List each provider here before publication.]"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How long we keep it",
+   "intro": [
+    "Enquiries that don’t become projects are deleted after a set period. [Confirm the period.] Project and accounting records are kept as long as the law or the contract requires."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Your choices",
+   "intro": [
+    "You can ask what we hold about you, have it corrected, ask us to delete it, or withdraw consent. Email info@devwings.com and we’ll respond within a reasonable time. Your rights depend on where you live. You may also complain to the data protection authority in your country."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Cookies",
+   "intro": [
+    "We use cookies needed to run the site. Analytics cookies, if used, are set only with your consent where the law requires it. [List cookies before publication.]"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Changes",
+   "intro": [
+    "If this policy changes, we’ll update this page and the date shown on it."
+   ]
+  }
+ ],
+ "seo": {
+  "title": "Privacy Policy | Devwings",
+  "description": "How Devwings collects, uses, stores and deletes personal information sent through this website, and how to ask for access, correction or removal.",
+  "index": false
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/privacy-policy#page",
+   "url": "https://devwings.com/privacy-policy",
+   "name": "Privacy Policy | Devwings",
+   "description": "How Devwings collects, uses, stores and deletes personal information sent through this website, and how to ask for access, correction or removal.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/privacy-policy#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/privacy-policy#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Privacy Policy",
+     "item": "https://devwings.com/privacy-policy"
+    }
+   ]
+  }
+ ]
+}

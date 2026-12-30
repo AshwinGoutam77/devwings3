@@ -1,0 +1,436 @@
+{
+ "path": "/services",
+ "name": "Services Overview",
+ "label": "Services",
+ "h1": "Software development services, with design, SEO and AI in the same team",
+ "intro": "The list is long, but it falls into four practices, and most projects need only one or two services. Start with your situation and we will point you to the right place.",
+ "cta": "Discuss a Project",
+ "answer": {
+  "q": "What do software development services include?",
+  "a": "Software development services cover planning, design, coding, testing, launch and support of digital products. They range from websites and mobile apps to internal systems, integrations and AI tools. A good provider also helps you decide what not to build, and looks after the result once it’s live."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "How our services fit together",
+   "intro": [
+    "You don’t need to know the name of the service before you call. Some companies come for a website and find the real problem is a slow quoting process. Others ask for an app when a better web page would do. We look at the situation first and suggest the smallest useful piece of work.",
+    "The same senior people work across engineering, design, search and AI. That means a developer can fix what the SEO audit finds, and a designer sees what support staff hear every day. You talk to one team and get one plan."
+   ],
+   "list": [
+    "One senior contact from first call to launch",
+    "Services you can take alone or combine",
+    "Clear scope, price basis and ownership in writing",
+    "Support after delivery, if you want it"
+   ],
+   "photo": "/images/team-fixed-early.webp"
+  },
+  {
+   "type": "table",
+   "title": "Find the right starting point",
+   "head": [
+    "What you notice",
+    "Where to start",
+    "What it is not"
+   ],
+   "rows": [
+    [
+     "Staff run the business from spreadsheets",
+     "Custom software",
+     "A ready-made CRM setup"
+    ],
+    [
+     "Customers keep emailing for status updates",
+     "[Business portals](/solutions/business-portals)",
+     "A new marketing website"
+    ],
+    [
+     "Your site is slow and hard to edit",
+     "[Website redesign and migration](/services/website-redesign)",
+     "A fresh coat of paint"
+    ],
+    [
+     "A half-finished app and no developer",
+     "Project recovery",
+     "A rebuild from zero by default"
+    ],
+    [
+     "A good product that is hard to find online",
+     "SEO and AI search",
+     "A promise of position one"
+    ],
+    [
+     "People retype the same data daily",
+     "Workflow automation",
+     "An AI project, usually"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Product Engineering",
+   "intro": [
+    "Software with logins, logic and data behind it. Overview: [product engineering](/product-engineering)."
+   ],
+   "items": [
+    {
+     "title": "Custom software",
+     "href": "/services/custom-software",
+     "text": "Systems shaped around how your team already works."
+    },
+    {
+     "title": "SaaS products",
+     "href": "/services/saas-development",
+     "text": "Subscription software with billing, tenants and a roadmap."
+    },
+    {
+     "title": "MVP development",
+     "href": "/services/mvp-development",
+     "text": "The smallest version that can show whether the idea works."
+    },
+    {
+     "title": "Web applications",
+     "href": "/services/web-applications",
+     "text": "Dashboards, internal tools and browser-based products."
+    },
+    {
+     "title": "Mobile apps",
+     "href": "/services/mobile-apps",
+     "text": "iOS and Android, native or cross-platform."
+    },
+    {
+     "title": "Dedicated teams",
+     "href": "/services/dedicated-teams",
+     "text": "Engineers who join your sprint and your standards."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Digital Experience Systems",
+   "intro": [
+    "What your customers see and use. Overview: [digital experience systems](/digital-experience)."
+   ],
+   "items": [
+    {
+     "title": "Websites",
+     "href": "/services/websites",
+     "text": "Sites that explain what you do and earn the enquiry."
+    },
+    {
+     "title": "Ecommerce",
+     "href": "/services/ecommerce",
+     "text": "Stores connected to stock, payments and shipping."
+    },
+    {
+     "title": "UI/UX design",
+     "href": "/services/ui-ux-design",
+     "text": "Flows and screens tested before they are built."
+    },
+    {
+     "title": "Brand identity",
+     "href": "/services/branding-design",
+     "text": "A name, look and voice people can recognise twice."
+    },
+    {
+     "title": "Platforms",
+     "id": "platforms",
+     "text": "[WordPress](/services/wordpress), [Shopify](/services/shopify), [WooCommerce](/services/woocommerce), [Webflow](/services/webflow), [Framer](/services/framer), [Strapi](/services/strapi) and [Sanity](/services/sanity)."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "SEO & Performance Growth",
+   "intro": [
+    "Getting the right people to arrive. Overview: [SEO and performance growth](/seo-performance-growth)."
+   ],
+   "items": [
+    {
+     "title": "SEO & AI search",
+     "href": "/services/seo-ai-search",
+     "text": "Technical fixes, content and visibility in AI answers."
+    },
+    {
+     "title": "Paid advertising",
+     "href": "/services/paid-ads",
+     "text": "Search and social campaigns measured by cost per sale."
+    },
+    {
+     "title": "Social media",
+     "href": "/services/social-media",
+     "text": "One plan, one voice, a calendar you can keep up with."
+    },
+    {
+     "title": "Video & content",
+     "href": "/services/video-content",
+     "text": "Footage and copy that answer real buyer questions."
+    },
+    {
+     "title": "Conversion optimization",
+     "href": "/services/conversion-optimization",
+     "text": "Turning the traffic you have into more enquiries."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "AI & Automation Systems",
+   "intro": [
+    "Less manual work, better use of data. Overview: [AI & Automation Systems](/ai-automation)."
+   ],
+   "items": [
+    {
+     "title": "AI agents",
+     "href": "/services/ai-agents",
+     "text": "Multi-step work done by software, checked by people."
+    },
+    {
+     "title": "AI applications",
+     "href": "/services/ai-development",
+     "text": "Products with prediction, vision or language at the core."
+    },
+    {
+     "title": "Knowledge assistants",
+     "href": "/services/llm-rag-integration",
+     "text": "Answers from your own documents, with sources shown."
+    },
+    {
+     "title": "Workflow automation",
+     "href": "/services/business-automation",
+     "text": "Approvals, reminders and data moves that run themselves."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Support after launch",
+   "intro": [
+    "Software needs an owner after launch. Our [maintenance and support](/services/maintenance-support) service covers updates, monitoring and small improvements, whether or not we built the original."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "What shapes a budget and how to reduce it."
+    },
+    {
+     "title": "Where we work",
+     "href": "/where-we-work",
+     "text": "Time zones, communication and payment for international clients."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Questions about choosing a service",
+   "faqs": [
+    {
+     "question": "What if my project needs more than one service?",
+     "answer": "That is common. A store build may need design, integration and SEO. We scope it as one project with one lead, so you are not coordinating three teams."
+    },
+    {
+     "question": "Can I start small?",
+     "answer": "Yes. Many clients begin with an assessment or a single fix, then decide whether to continue."
+    },
+    {
+     "question": "Do you take over work from another company?",
+     "answer": "Yes. Start with [project recovery](/services/project-recovery) if the code is in trouble, or maintenance if it is healthy and just needs care."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Not sure which service fits?",
+  "text": "Describe the situation in a few lines. We will tell you where we would start, and which services you can leave out for now.",
+  "button": "Discuss a Project"
+ },
+ "second": {
+  "label": "Browse by Business Problem",
+  "href": "/solutions"
+ },
+ "seo": {
+  "title": "Software, Web, SEO & AI Services | Devwings",
+  "description": "Find the right Devwings service for your situation: product engineering, websites and ecommerce, SEO and paid growth, AI automation, and long-term support.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://devwings.com/services#page",
+   "url": "https://devwings.com/services",
+   "name": "Software, Web, SEO & AI Services | Devwings",
+   "description": "Find the right Devwings service for your situation: product engineering, websites and ecommerce, SEO and paid growth, AI automation, and long-term support.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services#breadcrumb"
+   },
+   "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Product Engineering",
+      "url": "https://devwings.com/product-engineering"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Digital Experience Systems",
+      "url": "https://devwings.com/digital-experience"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SEO & Performance Growth",
+      "url": "https://devwings.com/seo-performance-growth"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "AI & Automation Systems",
+      "url": "https://devwings.com/ai-automation"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Custom Software Development",
+      "url": "https://devwings.com/services/custom-software"
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "SaaS Product Development",
+      "url": "https://devwings.com/services/saas-development"
+     },
+     {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "MVP & Product Development",
+      "url": "https://devwings.com/services/mvp-development"
+     },
+     {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Web Application Development",
+      "url": "https://devwings.com/services/web-applications"
+     },
+     {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Mobile App Development",
+      "url": "https://devwings.com/services/mobile-apps"
+     },
+     {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Project Recovery & Takeover",
+      "url": "https://devwings.com/services/project-recovery"
+     },
+     {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Dedicated Development Teams",
+      "url": "https://devwings.com/services/dedicated-teams"
+     },
+     {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Website Design & Development",
+      "url": "https://devwings.com/services/websites"
+     },
+     {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Website Redesign & Migration",
+      "url": "https://devwings.com/services/website-redesign"
+     },
+     {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Ecommerce Development",
+      "url": "https://devwings.com/services/ecommerce"
+     },
+     {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "UI/UX & Product Design",
+      "url": "https://devwings.com/services/ui-ux-design"
+     },
+     {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Website Maintenance & Support",
+      "url": "https://devwings.com/services/maintenance-support"
+     },
+     {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "SEO & AI Search Optimization",
+      "url": "https://devwings.com/services/seo-ai-search"
+     },
+     {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "AI Agents & Intelligent Workflows",
+      "url": "https://devwings.com/services/ai-agents"
+     },
+     {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Custom AI Application Development",
+      "url": "https://devwings.com/services/ai-development"
+     },
+     {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "LLM, RAG & Knowledge Assistants",
+      "url": "https://devwings.com/services/llm-rag-integration"
+     },
+     {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Business Workflow Automation",
+      "url": "https://devwings.com/services/business-automation"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    }
+   ]
+  }
+ ]
+}

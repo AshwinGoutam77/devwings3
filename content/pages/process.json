@@ -1,0 +1,266 @@
+{
+  "path": "/process",
+  "name": "Our Process",
+  "label": "Our process",
+  "h1": "Our software development process, step by step",
+  "intro": "Four stages. At the end of each, you hold something real and can decide whether to continue. No stage depends on trusting us blindly.",
+  "cta": "Discuss a Project",
+  "seo": {
+    "title": "Software Development Process, Step by Step | Devwings",
+    "description": "Our software development process from first call to life after launch. What happens at each stage, what we need from you and what you can hold.",
+    "index": true
+  },
+  "schema": [
+    {
+      "@type": "WebPage",
+      "@id": "https://devwings.com/process#page",
+      "url": "https://devwings.com/process",
+      "name": "Software Development Process, Step by Step | Devwings",
+      "description": "Our software development process from first call to life after launch. What happens at each stage, what we need from you and what you can hold.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://devwings.com/#site"
+      },
+      "about": {
+        "@id": "https://devwings.com/#org"
+      },
+      "publisher": {
+        "@id": "https://devwings.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://devwings.com/assets/og.png"
+      },
+      "breadcrumb": {
+        "@id": "https://devwings.com/process#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://devwings.com/process#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://devwings.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Process",
+          "item": "https://devwings.com/process"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "type": "stages",
+      "title": "Assess, blueprint, build, stay",
+      "items": [
+        {
+          "title": "Assess",
+          "text": "We ask about the business, look at existing systems and speak to the people who will use the result. You hold: a written summary, the main risks, and a clear recommendation. That may be “don’t do this yet.” We need: one or two conversations and access to what exists."
+        },
+        {
+          "title": "Blueprint",
+          "text": "We decide the structure: data, integrations, screens, technology and order of work. The costly questions get answered here. You hold: scope, architecture notes, clickable screens where useful, and a price or range. We need: decisions from someone with authority, and real sample data."
+        },
+        {
+          "title": "Build",
+          "text": "Short cycles. Each ends with software you can use, not a slide about progress. You hold: a working test version from the early weeks onwards. We need: an hour or two a week for review, and honest reactions."
+        },
+        {
+          "title": "Stay",
+          "text": "Release, watch, fix, improve. We compare results with the goals set in stage one. You hold: documentation, access to everything, and a plan for upkeep. We need: feedback from real users."
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "title": "How long each stage usually takes",
+      "intro": [
+        "Every engagement follows four connected stages. These are typical durations, and yours depends on scope and complexity."
+      ],
+      "items": [
+        {
+          "title": "Assessment",
+          "text": "3 to 5 business days. Findings, risks and prioritized next steps."
+        },
+        {
+          "title": "Blueprint",
+          "text": "1 to 2 weeks. Architecture direction, scope and delivery roadmap."
+        },
+        {
+          "title": "Build",
+          "text": "Typically 6 to 20 weeks. Validated releases against the approved plan."
+        },
+        {
+          "title": "Optimize & grow",
+          "text": "Ongoing. Better performance, automation and user experience."
+        }
+      ]
+    },
+    {
+      "type": "approach",
+      "title": "Why this approach exists",
+      "intro": [
+        "Projects get harder when decisions are made without enough clarity and risks stay hidden until work is already under way."
+      ],
+      "items": [
+        {
+          "title": "Clarity",
+          "text": "Brings key considerations forward, so decisions are made with a fuller picture."
+        },
+        {
+          "title": "Alignment",
+          "text": "Helps teams share context, set priorities and move forward together."
+        },
+        {
+          "title": "Predictability",
+          "text": "Surfaces risks early, which reduces rework and creates a more reliable path to delivery."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "How we handle change",
+      "intro": [
+        "You’ll learn things during the build that nobody knew at the start. That is normal. When something new comes up, we note its effect on time and cost and give you three choices: add it, swap it for something else or save it for later. You decide in writing. Nothing slips in quietly, and nothing is refused just because it’s new."
+      ]
+    },
+    {
+      "type": "iconList",
+      "title": "The principles behind every engagement",
+      "intro": [
+        "Our architecture-first way of working is guided by four simple principles."
+      ],
+      "items": [
+        {
+          "title": "Alignment before execution",
+          "text": "Shared understanding of goals, priorities and expectations before development starts."
+        },
+        {
+          "title": "Architecture before technology",
+          "text": "Technology should support business needs, growth and practical outcomes."
+        },
+        {
+          "title": "Clarity before speed",
+          "text": "Make informed decisions before moving quickly."
+        },
+        {
+          "title": "Partnership beyond delivery",
+          "text": "Keep improving and supporting the platform as your business grows."
+        }
+      ],
+      "photo": "/images/team-fixed-early.webp"
+    },
+    {
+      "type": "table",
+      "title": "Your weekly involvement",
+      "head": [
+        "Stage",
+        "Typical time from you"
+      ],
+      "rows": [
+        [
+          "Assess",
+          "A few hours in total"
+        ],
+        [
+          "Blueprint",
+          "Two or three working sessions"
+        ],
+        [
+          "Build",
+          "One to two hours a week"
+        ],
+        [
+          "Launch week",
+          "Be reachable"
+        ],
+        [
+          "Stay",
+          "A short review each month"
+        ]
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "What you will always be able to see",
+      "list": [
+        "What is being worked on now, and what’s next",
+        "A test version you can open at any time",
+        "Open questions waiting for your answer",
+        "Money spent against the plan",
+        "Risks, including the ones that embarrass us"
+      ]
+    },
+    {
+      "type": "questions",
+      "title": "You can hold us to these",
+      "list": [
+        "Have you told me what you’re unsure about?",
+        "What would you cut if my budget dropped by a third?",
+        "Who exactly is writing this code?",
+        "What happens if I want to stop next month?"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Launch is a date, not an ending",
+      "intro": [
+        "We release at a quiet time, with a checked way back. In the following weeks we watch errors, speed and what people actually do. Then we meet and compare it with the reason you started. Many of the best improvements come from that conversation. It continues through [maintenance and support](/services/maintenance-support), if you choose."
+      ]
+    },
+    {
+      "type": "related",
+      "title": "Before you start",
+      "items": [
+        {
+          "title": "Pricing guide",
+          "href": "/pricing",
+          "text": "How the figures are built."
+        },
+        {
+          "title": "Engagement models",
+          "href": "/engagement-models",
+          "text": "Ways to structure the work."
+        },
+        {
+          "title": "Trust, security and ownership",
+          "href": "/trust-security",
+          "text": "Who holds what."
+        },
+        {
+          "title": "Our work",
+          "href": "/work",
+          "text": "Projects that went through this process."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Process questions",
+      "faqs": [
+        {
+          "question": "Do I need a full specification before contacting you?",
+          "answer": "No. A clear description of the problem is more useful than a long document full of features."
+        },
+        {
+          "question": "How often will I hear from you?",
+          "answer": "At least weekly during a build, through a channel you already use, along with working software at the end of each cycle."
+        },
+        {
+          "question": "What happens if the project is delayed?",
+          "answer": "We tell you as soon as we know, explain why and offer options. Late surprises do more harm than late features."
+        },
+        {
+          "question": "Can we stop after the assessment?",
+          "answer": "Yes. The findings are yours to use with any supplier."
+        }
+      ]
+    }
+  ]
+}

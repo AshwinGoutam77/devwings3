@@ -1,0 +1,211 @@
+{
+ "path": "/contact",
+ "name": "Contact / Project Enquiry",
+ "label": "Contact",
+ "h1": "Contact Devwings to discuss your project",
+ "intro": "Two or three clear sentences are enough. Tell us what you need, and an engineer will read it and reply on a working day.",
+ "cta": "Submit Project Enquiry",
+ "sections": [
+  {
+   "type": "enquiry form",
+   "title": "Tell us about your project"
+  },
+  {
+   "type": "overview",
+   "title": "What to expect after you write",
+   "intro": [
+    "A senior engineer reads your message, not a sales desk. If we can help, we reply with a few questions or suggest a time to talk. If we’re the wrong company for the job, we say so and point you somewhere better when we can.",
+    "The first call takes about 30 minutes and costs nothing. We’ll ask what is happening, what you’ve tried and what a good result looks like. You don’t need slides, a specification or a final budget."
+   ],
+   "list": [
+    "A reply within 24 hours on working days",
+    "A first conversation with someone technical",
+    "An NDA before the details, if you need one",
+    "No mailing list and no chasing"
+   ],
+   "photo": "/images/agencies-studios-hero-image.webp"
+  },
+  {
+   "type": "steps",
+   "title": "What happens next",
+   "items": [
+    {
+     "title": "We read it",
+     "text": "A person does, and not an autoresponder."
+    },
+    {
+     "title": "We reply",
+     "text": "With a question or two, or a time to talk."
+    },
+    {
+     "title": "We talk for thirty minutes",
+     "text": "Free, and with no commitment."
+    },
+    {
+     "title": "We tell you what we think",
+     "text": "Including when you don’t need us."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What helps us answer well",
+   "list": [
+    "What’s happening now, and why it matters",
+    "Anything you’ve tried already",
+    "A rough budget range, even a wide one",
+    "Dates that can’t move"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What not to send yet",
+   "tap": true,
+   "list": [
+    "Passwords or access details",
+    "Personal data about your customers",
+    "Confidential documents, before an NDA"
+   ],
+   "negative": true
+  },
+  {
+   "type": "contact details",
+   "title": "Other ways to reach us",
+   "intro": [
+    "366 Nemi Nagar, 200 Feet Bypass Road, Behind Sanskar Hotel, Jaipur, Rajasthan 302021, India. info@devwings.com. +91 861 941 0788. Monday to Friday, 9:30 am to 6:30 pm IST."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "If you are not ready to write",
+   "items": [
+    {
+     "title": "FAQ",
+     "href": "/faq",
+     "text": "The questions people ask first."
+    },
+    {
+     "title": "Pricing guide",
+     "href": "/pricing",
+     "text": "How budgets are built."
+    },
+    {
+     "title": "Our process",
+     "href": "/process",
+     "text": "Each stage, and what you’ll hold at the end."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Questions before you write",
+   "faqs": [
+    {
+     "question": "Do I need a budget in mind?",
+     "answer": "It helps, but it isn’t required. A range stops us suggesting something far too large or too small."
+    },
+    {
+     "question": "Will I be added to a mailing list?",
+     "answer": "No. We use your details to answer your enquiry. See the [privacy policy](/privacy-policy)."
+    },
+    {
+     "question": "I’m looking for a job. Is this the right form?",
+     "answer": "Please see [careers](/careers) instead."
+    },
+    {
+     "question": "Can we meet in person?",
+     "answer": "Yes, at our Jaipur office by appointment. For clients elsewhere we use video calls."
+    }
+   ]
+  }
+ ],
+ "second": {
+  "label": "See Common Questions",
+  "href": "/faq"
+ },
+ "seo": {
+  "title": "Contact Devwings | Discuss Your Project",
+  "description": "Contact Devwings to discuss a software, website, AI or growth project. A senior engineer replies within 24 hours on working days. No sales script.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "ContactPage",
+   "@id": "https://devwings.com/contact#page",
+   "url": "https://devwings.com/contact",
+   "name": "Contact Devwings | Discuss Your Project",
+   "description": "Contact Devwings to discuss a software, website, AI or growth project. A senior engineer replies within 24 hours on working days. No sales script.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/#org"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/contact#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/#office"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/contact#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Contact",
+     "item": "https://devwings.com/contact"
+    }
+   ]
+  },
+  {
+   "name": "Devwings",
+   "url": "https://devwings.com/",
+   "logo": "https://devwings.com/assets/devwings-logo.png",
+   "email": "info@devwings.com",
+   "telephone": "+91-8619410788",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "366 Nemi Nagar, 200 Feet Bypass Road, Behind Sanskar Hotel",
+    "addressLocality": "Jaipur",
+    "addressRegion": "Rajasthan",
+    "postalCode": "302021",
+    "addressCountry": "IN"
+   },
+   "@type": "ProfessionalService",
+   "@id": "https://devwings.com/#office",
+   "image": "https://devwings.com/assets/og.png",
+   "parentOrganization": {
+    "@id": "https://devwings.com/#org"
+   },
+   "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "opens": "09:30",
+    "closes": "18:30"
+   }
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "path": "/services/website-redesign",
+ "name": "Website Redesign & Migration",
+ "label": "Website redesign and migration",
+ "h1": "Website redesign services with an SEO-safe migration",
+ "intro": "A redesign should improve how your site looks, works and converts without losing the traffic it already earns. We protect your rankings, content and data while we rebuild.",
+ "cta": "Discuss a Redesign",
+ "answer": {
+  "q": "How do you redesign a website without losing SEO?",
+  "a": "List every page that brings traffic or links, keep its address or redirect it to the closest new page, carry over the content that ranks, and test titles, internal links and speed before launch. Then watch Search Console closely for the first two months."
+ },
+ "sections": [
+  {
+   "type": "overview",
+   "title": "What a website redesign service should include",
+   "intro": [
+    "A redesign should start with evidence. We look at which pages bring visitors, which ones bring enquiries and which have not been read in a year. That tells us what to protect, what to rewrite and what to let go.",
+    "Design comes next, along with a migration plan that covers addresses, content, forms, tracking and data. We launch at a quiet time, check every important redirect, and keep watching while search engines process the changes."
+   ],
+   "list": [
+    "Audit of traffic, rankings, links and enquiries",
+    "New structure, design and content for key pages",
+    "Redirect map tested before the switch",
+    "Eight weeks of monitoring after launch"
+   ],
+   "photo": "/images/startups-founders-core-capabilities-challenge.webp"
+  },
+  {
+   "type": "table",
+   "title": "Redesign, refresh or repair",
+   "head": [
+    "Symptom",
+    "Likely answer"
+   ],
+   "rows": [
+    [
+     "Looks dated, performs well",
+     "Refresh the design, keep the structure"
+    ],
+    [
+     "Traffic is fine, enquiries are poor",
+     "Fix key pages. See [conversion optimization](/services/conversion-optimization)"
+    ],
+    [
+     "Slow, insecure, hard to edit",
+     "Move platform"
+    ],
+    [
+     "The business has changed direction",
+     "Full redesign with new content"
+    ],
+    [
+     "Every update breaks something",
+     "Rebuild the foundation, reuse the content"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Our SEO-safe migration plan",
+   "items": [
+    {
+     "title": "Record the baseline",
+     "text": "Rankings, traffic, enquiries and page speed, saved before anything moves."
+    },
+    {
+     "title": "List every URL",
+     "text": "From the crawl, the sitemap, analytics and the backlink report. The forgotten ones cause the damage."
+    },
+    {
+     "title": "Map old to new",
+     "text": "One relevant destination each. Sending everything to the homepage throws value away."
+    },
+    {
+     "title": "Rehearse",
+     "text": "A private copy, tested with redirects on."
+    },
+    {
+     "title": "Launch on a quiet day",
+     "text": "With people watching and a way back."
+    },
+    {
+     "title": "Watch for six weeks",
+     "text": "Errors, dropped pages and form failures fixed as they appear."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What careless migrations lose",
+   "list": [
+    "Page titles and descriptions",
+    "Image alt text",
+    "Old PDF links that other sites still point to",
+    "Tracking on thank-you pages",
+    "Structured data",
+    "An old page that still brings in many of your enquiries"
+   ],
+   "negative": true
+  },
+  {
+   "type": "text",
+   "title": "How we decide what happens to each page",
+   "intro": [
+    "We sort every existing page into one of those four groups using traffic, links, enquiries and plain usefulness. Fewer, stronger pages often do better than a long tail of thin ones. You approve the list before we touch anything."
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Platform migrations we handle",
+   "items": [
+    {
+     "title": "Builder to WordPress",
+     "text": "When Wix or Squarespace starts to limit you."
+    },
+    {
+     "title": "WordPress to headless",
+     "text": "Only when there is a clear reason. See [headless WordPress](/services/headless-wordpress)."
+    },
+    {
+     "title": "Store migrations",
+     "text": "Products, customers and order history to [Shopify](/services/shopify) or [WooCommerce](/services/woocommerce)."
+    },
+    {
+     "title": "Domain changes",
+     "text": "Rebrands and mergers, with redirects that stay in place."
+    }
+   ]
+  },
+  {
+   "type": "questions",
+   "title": "What we ask before planning a redesign",
+   "tap": true,
+   "list": [
+    "Why now? What happened that made this urgent?",
+    "Which pages does your sales team actually send to people?",
+    "Did the last redesign help, and how did you know?"
+   ]
+  },
+  {
+   "type": "work",
+   "title": "Related client projects",
+   "intro": [
+    "Projects with a direct connection to this page. See the full list on [our work](/work)."
+   ],
+   "items": [
+    {
+     "title": "Big Bang",
+     "label": "Business technology",
+     "text": "A WordPress revamp with a modern interface, faster pages and better search foundations."
+    },
+    {
+     "title": "Strokearts",
+     "label": "Website redesign and search",
+     "text": "A redesigned website and search work, with measured growth in organic visits. The figures, their period and their source are being confirmed."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Monitoring rankings after launch",
+   "intro": [
+    "Rankings often wobble for a few weeks after a move. We track it with you and separate a normal dip from a real problem."
+   ]
+  },
+  {
+   "type": "related",
+   "title": "Related pages",
+   "items": [
+    {
+     "title": "Next.js engineering",
+     "href": "/technology/nextjs",
+     "text": "A modern front end for fast public pages."
+    },
+    {
+     "title": "Education websites",
+     "href": "/industries/education",
+     "text": "Large sites with many departments and years of links."
+    },
+    {
+     "title": "SEO and AI search",
+     "href": "/services/seo-ai-search",
+     "text": "Recovering and growing traffic after a move."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "title": "Redesign and migration questions",
+   "faqs": [
+    {
+     "question": "Will a redesign hurt my SEO?",
+     "answer": "It can, if URLs change without redirects or strong content is removed. With a mapped plan, most sites see a short dip at worst. Nobody can promise zero movement."
+    },
+    {
+     "question": "How long does a website migration take?",
+     "answer": "Planning and testing take longer than the move itself. Size, content quality and integrations decide the schedule."
+    },
+    {
+     "question": "Can you redesign without changing platform?",
+     "answer": "Yes, if the platform is healthy. It is often cheaper and lower risk."
+    }
+   ]
+  }
+ ],
+ "closing": {
+  "title": "Plan a redesign without losing traffic",
+  "text": "Send your site address and the reason for the change. We will tell you what must be protected before anything moves.",
+  "button": "Discuss a Redesign"
+ },
+ "second": {
+  "label": "See the Website Launch Checklist",
+  "href": "/resources"
+ },
+ "seo": {
+  "title": "Website Redesign & Migration Services | Devwings",
+  "description": "Website redesign and migration without losing rankings, data or enquiries. We map every URL, test before launch and watch the numbers afterwards.",
+  "index": true
+ },
+ "schema": [
+  {
+   "@type": "WebPage",
+   "@id": "https://devwings.com/services/website-redesign#page",
+   "url": "https://devwings.com/services/website-redesign",
+   "name": "Website Redesign & Migration Services | Devwings",
+   "description": "Website redesign and migration without losing rankings, data or enquiries. We map every URL, test before launch and watch the numbers afterwards.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://devwings.com/#site"
+   },
+   "about": {
+    "@id": "https://devwings.com/services/website-redesign#service"
+   },
+   "publisher": {
+    "@id": "https://devwings.com/#org"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://devwings.com/assets/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://devwings.com/services/website-redesign#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://devwings.com/services/website-redesign#service"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://devwings.com/services/website-redesign#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://devwings.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "All services",
+     "item": "https://devwings.com/services"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Digital Experience Systems",
+     "item": "https://devwings.com/digital-experience"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Website Redesign & Migration",
+     "item": "https://devwings.com/services/website-redesign"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://devwings.com/services/website-redesign#service",
+   "name": "Website Redesign & Migration",
+   "serviceType": "website redesign services",
+   "description": "Website redesign and migration without losing rankings, data or enquiries. We map every URL, test before launch and watch the numbers afterwards.",
+   "url": "https://devwings.com/services/website-redesign",
+   "provider": {
+    "@id": "https://devwings.com/#org"
+   }
+  }
+ ]
+}

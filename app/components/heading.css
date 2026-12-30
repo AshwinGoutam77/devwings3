@@ -1,0 +1,67 @@
+.heading-container {
+  /* one gap between every section intro and its content, site-wide */
+  margin-bottom: var(--section-intro-gap);
+}
+
+:root {
+  --section-intro-gap: 48px;
+}
+@media (max-width: 1023px) {
+  :root { --section-intro-gap: 40px; }
+}
+@media (max-width: 767px) {
+  :root { --section-intro-gap: 32px; }
+}
+
+/* fixed space between a heading and its subheading */
+.heading-container .heading {
+  margin-bottom: 0;
+}
+.heading-container .heading + .subheading,
+.heading-container .heading + div > .subheading,
+.heading-container .subheading {
+  margin-top: var(--gap-intro);
+}
+
+.heading-container.no-gap {
+  margin-bottom: 0px;
+}
+
+
+/* keep long intro paragraphs at a readable measure */
+.heading-container .subheading {
+  max-width: 72ch;
+}
+
+.heading-container.text-center .subheading {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heading-container .highlight {
+  font-weight: inherit;
+}
+.heading-container .heading.dark .highlight { color: var(--color-lime-bg); }
+
+.heading-container .heading.dark,
+.heading-container .subheading.dark {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .heading-container .heading img {
+    display: none;
+  }
+}
+
+
+.heading-container .heading strong {
+  font-weight: unset;
+}
+
+.home-page-hro-section .heading-container .subheading {
+  max-width: 62ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+ 
